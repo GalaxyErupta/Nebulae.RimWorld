@@ -1,0 +1,54 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<GameVersion>1.7</GameVersion>
+		<LangVersion>14.0</LangVersion>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<PropertyGroup>
+		<Authors>NebulaeFlood</Authors>
+		<Copyright>Copyright (c) 2024 NebulaeFlood</Copyright>
+		<Description>A personal lib for RimWorld mods.</Description>
+		<PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+
+		<Version>1.6.0-temprary-5</Version>
+		
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+		<GeneratePackageOnBuild Condition="'$(Configuration)' == 'Release'">true</GeneratePackageOnBuild>
+
+		<PackageOutputPath>$(MSBuildThisFileDirectory)build</PackageOutputPath>
+
+		<RepositoryUrl>https://github.com/NebulaeFlood/Nebulae.RimWorld</RepositoryUrl>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Compile Remove="build\**" />
+	  <EmbeddedResource Remove="build\**" />
+	  <None Remove="build\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\..\LICENSE.txt" Pack="true" PackagePath="$(PackageLicenseFile)" Visible="false" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5028" />
+		<PackageReference Include="Lib.Harmony" Version="2.4.3" />
+		<PackageReference Include="Nebulae.Runtime.Emit.Inline" Version="2.0.3" PrivateAssets="all" />
+	</ItemGroup>
+
+	<Target Name="PreBuild" BeforeTargets="PreBuildEvent" Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+		<RemoveDir Directories="$(SolutionDir)..\$(GameVersion)\Assemblies" />
+	</Target>
+
+	<Target Name="PostBuild" AfterTargets="PostBuildEvent">
+		<ItemGroup>
+			<BuildOutput Include="$(TargetDir)$(TargetName).dll" />
+		</ItemGroup>
+		<MakeDir Directories="$(SolutionDir)..\$(GameVersion)\Assemblies" />
+		<Copy SourceFiles="@(BuildOutput)" DestinationFolder="$(SolutionDir)..\$(GameVersion)\Assemblies" SkipUnchangedFiles="true" OverwriteReadOnlyFiles="true" />
+	</Target>
+
+</Project>

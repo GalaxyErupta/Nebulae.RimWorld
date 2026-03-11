@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Items/">
+    <File Path="../.gitattributes" />
+    <File Path="../.gitignore" />
+    <File Path="../About/About.xml" />
+    <File Path="../LICENSE.txt" />
+    <File Path="../LoadFolders.xml" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Nebulae.RimWorld/Nebulae.RimWorld.csproj" />
+</Solution>

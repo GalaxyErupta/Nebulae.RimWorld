@@ -1,0 +1,1117 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Nebulae.RimWorld.UI.Data</name>
+    </assembly>
+    <members>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.Binding">
+            <summary>
+            表示对象指定成员间的绑定关系
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.Binding.Synchronize">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.Binding.OnDependencySourceChanged(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.Binding.OnDependencyTargetChanged(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.Binding.OnNotifiableSourceChanged(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.Binding.OnNotifiableTargetChanged(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.BindingBase">
+            <summary>
+            表示对象指定成员间的绑定关系的基类，定义了其共同行为
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingBase.Converter">
+            <summary>
+            绑定成员间的值转换器
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingBase.Mode">
+            <summary>
+            绑定关系的类型
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingBase.ShouldConvert">
+            <summary>
+            绑定成员间是否需要使用 <see cref="F:Nebulae.RimWorld.UI.Data.Binding.BindingBase.Converter"/>
+            </summary>
+            <remarks>若为 <see langword="false"/>，<see cref="F:Nebulae.RimWorld.UI.Data.Binding.BindingBase.Converter"/> = <see langword="null"/>。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingBase.SourceMember">
+            <summary>
+            绑定源成员的信息
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingBase.TargetMember">
+            <summary>
+            绑定目标成员的信息
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Data.Binding.BindingBase.IsBinding">
+            <summary>
+            绑定关系是否可用
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.#ctor(System.Object,System.Object,System.Object,System.Object,Nebulae.RimWorld.UI.Data.Binding.Converters.IValueConverter,Nebulae.RimWorld.UI.Data.Binding.BindingMode)">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.UI.Data.Binding.BindingBase"/> 派生类实现基本初始化
+            </summary>
+            <param name="source">绑定源</param>
+            <param name="sourcePath">绑定源的成员</param>
+            <param name="target">绑定目标</param>
+            <param name="targetPath">绑定目标的成员</param>
+            <param name="converter">成员间的值转换器</param>
+            <param name="mode">绑定关系的类型</param>
+            <exception cref="T:System.InvalidOperationException">当绑定的成员不满足绑定关系的条件时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.Equals(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.Equals(Nebulae.RimWorld.UI.Data.Binding.BindingBase)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.GetHashCode">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.Unbind">
+            <summary>
+            取消对象成员间的绑定关系
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.Synchronize">
+            <summary>
+            强制以当前绑定模式同步绑定对象的值
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.OnDependencySourceChanged(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs)">
+            <summary>
+            当 <see cref="T:Nebulae.RimWorld.UI.Data.DependencyObject"/> 绑定源成员变化执行的操作
+            </summary>
+            <param name="sender">绑定源</param>
+            <param name="e">事件数据</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.OnDependencyTargetChanged(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs)">
+            <summary>
+            当 <see cref="T:Nebulae.RimWorld.UI.Data.DependencyObject"/> 绑定目标成员变化执行的操作
+            </summary>
+            <param name="sender">绑定目标</param>
+            <param name="e">事件数据</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.OnNotifiableSourceChanged(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <summary>
+            当 <see cref="T:System.ComponentModel.INotifyPropertyChanged"/> 绑定源成员变化执行的操作
+            </summary>
+            <param name="sender">绑定源</param>
+            <param name="e">事件数据</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingBase.OnNotifiableTargetChanged(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <summary>
+            当 <see cref="T:System.ComponentModel.INotifyPropertyChanged"/> 绑定目标成员变化执行的操作
+            </summary>
+            <param name="sender">绑定目标</param>
+            <param name="e">事件数据</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.BindingManager">
+            <summary>
+            绑定关系管理器
+            </summary>
+            <remarks>注意手动回收所有绑定对象存在强引用的绑定关系，否则会造成内存泄漏。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingManager.Bind(System.Object,System.String,System.Object,System.String,Nebulae.RimWorld.UI.Data.Binding.BindingMode,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个绑定关系
+            </summary>
+            <param name="source">绑定源</param>
+            <param name="sourcePath">绑定源的成员路径</param>
+            <param name="target">绑定目标</param>
+            <param name="targetPath">绑定目标的成员路径</param>
+            <param name="mode">绑定关系的类型</param>
+            <param name="flags">搜索成员的方式</param>
+            <returns>创建的绑定关系。</returns>
+            <remarks>
+            对于静态成员，对应的 <paramref name="source"/> 或 
+            <paramref name="target"/> 传入声明该成员的 <see cref="T:System.Type"/>。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingManager.Bind(System.Object,System.String,System.Object,System.String,Nebulae.RimWorld.UI.Data.Binding.Converters.IValueConverter,Nebulae.RimWorld.UI.Data.Binding.BindingMode,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个绑定关系
+            </summary>
+            <param name="source">绑定源</param>
+            <param name="sourcePath">绑定源的成员路径</param>
+            <param name="target">绑定目标</param>
+            <param name="targetPath">绑定目标的成员路径</param>
+            <param name="converter">成员间的值转换器</param>
+            <param name="mode">绑定关系的类型</param>
+            <param name="flags">搜索成员的方式</param>
+            <returns>创建的绑定关系。</returns>
+            <remarks>
+            对于静态成员，对应的 <paramref name="source"/> 或 
+            <paramref name="target"/> 传入声明该成员的 <see cref="T:System.Type"/>。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingManager.Bind(System.Object,System.String,Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyProperty,Nebulae.RimWorld.UI.Data.Binding.BindingMode,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个绑定关系
+            </summary>
+            <param name="source">绑定源</param>
+            <param name="sourcePath">绑定源的成员路径</param>
+            <param name="target">绑定目标</param>
+            <param name="targetPath">绑定目标的成员路径</param>
+            <param name="mode">绑定关系的类型</param>
+            <param name="flags">搜索成员的方式</param>
+            <returns>创建的绑定关系。</returns>
+            <remarks>
+            对于静态成员，对应的 <paramref name="source"/> 或 
+            <paramref name="target"/> 传入声明该成员的 <see cref="T:System.Type"/>。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingManager.Bind(System.Object,System.String,Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyProperty,Nebulae.RimWorld.UI.Data.Binding.Converters.IValueConverter,Nebulae.RimWorld.UI.Data.Binding.BindingMode,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个绑定关系
+            </summary>
+            <param name="source">绑定源</param>
+            <param name="sourcePath">绑定源的成员路径</param>
+            <param name="target">绑定目标</param>
+            <param name="targetPath">绑定目标的成员路径</param>
+            <param name="converter">成员间的值转换器</param>
+            <param name="mode">绑定关系的类型</param>
+            <param name="flags">搜索成员的方式</param>
+            <returns>创建的绑定关系。</returns>
+            <remarks>
+            对于静态成员，对应的 <paramref name="source"/> 或 
+            <paramref name="target"/> 传入声明该成员的 <see cref="T:System.Type"/>。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingManager.Bind(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyProperty,System.Object,System.String,Nebulae.RimWorld.UI.Data.Binding.BindingMode,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个绑定关系
+            </summary>
+            <param name="source">绑定源</param>
+            <param name="sourcePath">绑定源的成员路径</param>
+            <param name="target">绑定目标</param>
+            <param name="targetPath">绑定目标的成员路径</param>
+            <param name="mode">绑定关系的类型</param>
+            <param name="flags">搜索成员的方式</param>
+            <returns>创建的绑定关系。</returns>
+            <remarks>
+            对于静态成员，对应的 <paramref name="source"/> 或 
+            <paramref name="target"/> 传入声明该成员的 <see cref="T:System.Type"/>。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingManager.Bind(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyProperty,System.Object,System.String,Nebulae.RimWorld.UI.Data.Binding.Converters.IValueConverter,Nebulae.RimWorld.UI.Data.Binding.BindingMode,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个绑定关系
+            </summary>
+            <param name="source">绑定源</param>
+            <param name="sourcePath">绑定源的成员路径</param>
+            <param name="target">绑定目标</param>
+            <param name="targetPath">绑定目标的成员路径</param>
+            <param name="converter">成员间的值转换器</param>
+            <param name="mode">绑定关系的类型</param>
+            <param name="flags">搜索成员的方式</param>
+            <returns>创建的绑定关系。</returns>
+            <remarks>
+            对于静态成员，对应的 <paramref name="source"/> 或 
+            <paramref name="target"/> 传入声明该成员的 <see cref="T:System.Type"/>。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingManager.Bind(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyProperty,Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyProperty,Nebulae.RimWorld.UI.Data.Binding.BindingMode)">
+            <summary>
+            创建一个绑定关系
+            </summary>
+            <param name="source">绑定源</param>
+            <param name="sourcePath">绑定源的成员路径</param>
+            <param name="target">绑定目标</param>
+            <param name="targetPath">绑定目标的成员路径</param>
+            <param name="mode">绑定关系的类型</param>
+            <returns>创建的绑定关系。</returns>
+            <remarks>
+            对于静态成员，对应的 <paramref name="source"/> 或 
+            <paramref name="target"/> 传入声明该成员的 <see cref="T:System.Type"/>。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingManager.Bind(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyProperty,Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyProperty,Nebulae.RimWorld.UI.Data.Binding.Converters.IValueConverter,Nebulae.RimWorld.UI.Data.Binding.BindingMode)">
+            <summary>
+            创建一个绑定关系
+            </summary>
+            <param name="source">绑定源</param>
+            <param name="sourcePath">绑定源的成员路径</param>
+            <param name="target">绑定目标</param>
+            <param name="targetPath">绑定目标的成员路径</param>
+            <param name="converter">成员间的值转换器</param>
+            <param name="mode">绑定关系的类型</param>
+            <returns>创建的绑定关系。</returns>
+            <remarks>
+            对于静态成员，对应的 <paramref name="source"/> 或 
+            <paramref name="target"/> 传入声明该成员的 <see cref="T:System.Type"/>。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingManager.Unbind(System.Object)">
+            <summary>
+            取消所有与指定对象关联的绑定关系
+            </summary>
+            <param name="obj">要取消绑定关系的对象</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.BindingMember">
+            <summary>
+            被绑定成员的信息
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMember._memberGetter">
+            <summary>
+            成员值获取器
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMember._memberSetter">
+            <summary>
+            成员值设置器
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMember._target">
+            <summary>
+            绑定对象
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMember.IsReadable">
+            <summary>
+            是否可获取成员的值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMember.IsStatic">
+            <summary>
+            是否为静态成员
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMember.IsWritable">
+            <summary>
+            是否可设置成员的值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMember.MemberName">
+            <summary>
+            成员名称
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMember.MemberType">
+            <summary>
+            成员类型
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Data.Binding.BindingMember.BindingTarget">
+            <summary>
+            目标对象
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Data.Binding.BindingMember.IsValid">
+            <summary>
+            该信息是否有效
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingMember.#ctor(System.Object,System.Reflection.MemberInfo)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.Binding.BindingMember"/> 的新实例
+            </summary>
+            <param name="target">绑定的对象</param>
+            <param name="member">绑定的成员，可以为 <see cref="T:System.Reflection.FieldInfo"/> 或 <see cref="T:System.Reflection.PropertyInfo"/></param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingMember.#ctor(System.Object,Nebulae.RimWorld.UI.Data.DependencyProperty)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.Binding.BindingMember"/> 的新实例
+            </summary>
+            <param name="target">绑定的对象</param>
+            <param name="property">绑定的成员</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingMember.Equals(System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingMember.Equals(Nebulae.RimWorld.UI.Data.Binding.BindingMember)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingMember.GetHashCode">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingMember.GetValue">
+            <summary>
+            获取绑定成员的值
+            </summary>
+            <returns>绑定成员的值。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingMember.Invalid">
+            <summary>
+            无效化该绑定成员
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingMember.SetValue(System.Object)">
+            <summary>
+            设置绑定成员的值
+            </summary>
+            <param name="value">要设置的值</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.BindingMode">
+            <summary>
+            表明 <see cref="T:Nebulae.RimWorld.UI.Data.Binding.BindingBase"/> 中源和目标的关系
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMode.TwoWay">
+            <summary>
+            源和目标将会同步绑定的成员的值
+            </summary>
+            <remarks>需要确保源属性和目标属性同时拥有 <see langword="get"/> 和 <see langword="set"/> 访问器。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingMode.OneWay">
+            <summary>
+            源的指定成员的值变化时，同步目标绑定的成员的值
+            </summary>
+            <remarks>需要确保源属性拥有 <see langword="get"/> 访问器且目标属性拥有 <see langword="get"/> 和 <see langword="set"/> 访问器。</remarks>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.DependencyPropertyChangedEventHandler">
+            <summary>
+            表示依赖属性的有效值更改后调用的方法
+            </summary>
+            <param name="dp">属性值更改的依赖属性</param>
+            <param name="args">有关属性更改的数据</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent">
+            <summary>
+            绑定的依赖属性的值变化时触发的事件处理器
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent.Add(Nebulae.RimWorld.UI.Data.Binding.DependencyPropertyChangedEventHandler)">
+            <summary>
+            添加事件处理器
+            </summary>
+            <param name="handler">要添加的处理器</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent.Invoke(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs)">
+            <summary>
+            引发事件，筛选并调用已有处理器
+            </summary>
+            <param name="sender">事件引发源</param>
+            <param name="args">事件参数</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent.Remove(Nebulae.RimWorld.UI.Data.Binding.DependencyPropertyChangedEventHandler)">
+            <summary>
+            移除事件处理器
+            </summary>
+            <param name="handler">要移除的处理器</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent.HandlerEntry">
+            <summary>
+            保存事件处理器的信息条目
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent.HandlerEntry.Handler">
+            <summary>
+            事件处理器
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent.HandlerEntry.Subscriber">
+            <summary>
+            订阅事件的对象
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent.HandlerEntry.#ctor(Nebulae.RimWorld.UI.Data.Binding.DependencyPropertyChangedEventHandler,Nebulae.RimWorld.UI.Data.Binding.BindingBase)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent.HandlerEntry"/> 的新实例
+            </summary>
+            <param name="handler">事件处理器</param>
+            <param name="subscriber">订阅事件的对象</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingDependencyPropertyChangedEvent.HandlerEntry.Matches(System.Delegate)">
+            <summary>
+            判断给出的信息是否与该条目匹配
+            </summary>
+            <param name="handler">事件处理器</param>
+            <returns>若匹配，返回 <see langword="true"/>，反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.BindingNotifiablePropertyChangedEvent">
+            <summary>
+            绑定 <see cref="T:System.ComponentModel.INotifyPropertyChanged"/> 类型的属性的值变化时触发的事件处理器
+            <example>
+            <para/>
+            Example:
+            <code>
+                private NotifiableBindingMemberChangedEvent _memberChanged = new NotifiableBindingMemberChangedEvent();
+                
+                public event DependencyPropertyChangedEventHandler PropertyChanged
+                {
+                    add => _memberChanger.Add(value);
+                    remove => _memberChanger.Remove(value);
+                }
+                </code>
+            </example>
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingNotifiablePropertyChangedEvent.Add(System.ComponentModel.PropertyChangedEventHandler)">
+            <summary>
+            添加事件处理器
+            </summary>
+            <param name="handler">要添加的处理器</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingNotifiablePropertyChangedEvent.Invoke(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <summary>
+            引发事件，筛选并调用已有处理器
+            </summary>
+            <param name="sender">事件引发源</param>
+            <param name="args">事件参数</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingNotifiablePropertyChangedEvent.Remove(System.ComponentModel.PropertyChangedEventHandler)">
+            <summary>
+            移除事件处理器
+            </summary>
+            <param name="handler">要移除的处理器</param>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingNotifiablePropertyChangedEvent.HandlerEntry.Handler">
+            <summary>
+            事件处理器
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Binding.BindingNotifiablePropertyChangedEvent.HandlerEntry.Subscriber">
+            <summary>
+            订阅事件的对象
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingNotifiablePropertyChangedEvent.HandlerEntry.#ctor(System.ComponentModel.PropertyChangedEventHandler,Nebulae.RimWorld.UI.Data.Binding.BindingBase)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.Binding.BindingNotifiablePropertyChangedEvent.HandlerEntry"/> 的新实例
+            </summary>
+            <param name="handler">事件处理器</param>
+            <param name="subscriber">订阅事件的对象</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.BindingNotifiablePropertyChangedEvent.HandlerEntry.Matches(System.Delegate)">
+            <summary>
+            判断给出的信息是否与该条目匹配
+            </summary>
+            <param name="handler">事件处理器</param>
+            <returns>若匹配，返回 <see langword="true"/>，反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.Converters.IValueConverter">
+            <summary>
+            綁定源和目标的成员值的转换器
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.Converters.IValueConverter.Convert(System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            将源成员的值转化为目标成员的值
+            </summary>
+            <param name="value">源成员的值</param>
+            <param name="culture">地区信息</param>
+            <returns>目标成员的值。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Binding.Converters.IValueConverter.ConvertBack(System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            将目标成员的值转化为源成员的值
+            </summary>
+            <param name="value">目标成员的值</param>
+            <param name="culture">地区信息</param>
+            <returns>源成员的值。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Binding.Converters.SystemConverter">
+            <summary>
+            支持 <see cref="T:System.Convert"/> 能够转换的类型的值转换器
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.DependencyObject">
+            <summary>
+            依赖对象
+            </summary>
+        </member>
+        <member name="E:Nebulae.RimWorld.UI.Data.DependencyObject.DependencyPropertyChanged">
+            <summary>
+            提供给 <see cref="T:Nebulae.RimWorld.UI.Data.Binding.BindingBase"/> 的当依赖属性值发生变化时触发的事件
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyObject.Type">
+            <summary>
+            依赖对象当前的类型
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyObject.#ctor">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.UI.Data.DependencyObject"/> 派生类实现基本初始化
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyObject.GetValue(Nebulae.RimWorld.UI.Data.DependencyProperty)">
+            <summary>
+            获取依赖属性的值
+            </summary>
+            <param name="property">要获取值的依赖属性</param>
+            <returns>依赖属性的值</returns>
+            <exception cref="T:System.ArgumentNullException">当 <paramref name="property"/> 为 <see langword="null"/> 时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyObject.RestoreValue(Nebulae.RimWorld.UI.Data.DependencyProperty)">
+            <summary>
+            恢复依赖属性到临时状态前的值
+            </summary>
+            <param name="property">要恢复的依赖属性</param>
+            <exception cref="T:System.ArgumentNullException">当 <paramref name="property"/> 为 <see langword="null"/> 时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyObject.SetValue(Nebulae.RimWorld.UI.Data.DependencyProperty,System.Object)">
+            <summary>
+            设置依赖属性的值
+            </summary>
+            <param name="property">要设置值的依赖属性</param>
+            <param name="value">要设置的值</param>
+            <exception cref="T:System.ArgumentNullException">当 <paramref name="property"/> 为 <see langword="null"/> 时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyObject.SetValueTemporarily(Nebulae.RimWorld.UI.Data.DependencyProperty,System.Object)">
+            <summary>
+            临时地设置依赖属性的值
+            </summary>
+            <param name="property">要设置值的依赖属性</param>
+            <param name="value">要设置的值</param>
+            <exception cref="T:System.ArgumentNullException">当 <paramref name="property"/> 为 <see langword="null"/> 时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyObject.OnPropertyChanged(Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs)">
+            <summary>
+            当前对象的依赖属性的值发生变化时执行的方法
+            </summary>
+            <param name="args">有关属性更改的数据</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.ValidateValueCallback">
+            <summary>
+            表示用于验证要设置给依赖属性的值的方法
+            </summary>
+            <param name="value">要验证的值</param>
+            <returns>如果值对于依赖属性有效，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.DependencyProperty">
+            <summary>
+            依赖属性
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyProperty.UnsetValue">
+            <summary>
+            表示一个对于依赖属性不合理的值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyProperty._registeredProperties">
+            <summary>
+            已注册的依赖属性
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyProperty._defaultMetadata">
+            <summary>
+            依赖属性的默认元数据
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyProperty._overrideInfo">
+            <summary>
+            重写了依赖属性元数据的类型
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyProperty._metadata">
+            <summary>
+            依赖属性的元数据
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyProperty._temporaryMetadata">
+            <summary>
+            临时的依赖属性元数据，存储继承的元数据
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyProperty._validateValueCallback">
+            <summary>
+            属性验证回调函数
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Data.DependencyProperty.Name">
+            <summary>
+            依赖属性名称
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Data.DependencyProperty.OwnerType">
+            <summary>
+            拥有依赖属性的对象的类型
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Data.DependencyProperty.ValueType">
+            <summary>
+            依赖属性的值的类型
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.#ctor(System.String,System.Type,System.Type,Nebulae.RimWorld.UI.Data.PropertyMetadata,Nebulae.RimWorld.UI.Data.ValidateValueCallback,System.Boolean)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.DependencyProperty"/> 的新实例
+            </summary>
+            <param name="name">依赖属性名称</param>
+            <param name="valueType">依赖属性的值的类型</param>
+            <param name="ownerType">拥有依赖属性的对象的类型</param>
+            <param name="defaultMetadata">依赖属性的默认元数据</param>
+            <param name="validateValueCallback">属性验证回调函数</param>
+            <param name="isAttached">指示该依赖属性是否为附加属性</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.Register(System.String,System.Type,System.Type,Nebulae.RimWorld.UI.Data.PropertyMetadata,Nebulae.RimWorld.UI.Data.ValidateValueCallback)">
+            <summary>
+            注册依赖属性
+            </summary>
+            <param name="name">依赖属性名称</param>
+            <param name="valueType">依赖属性的值的类型</param>
+            <param name="ownerType">拥有依赖属性的对象的类型</param>
+            <param name="defaultMetadata">依赖属性的默认元数据</param>
+            <param name="validateValueCallback">属性验证回调函数</param>
+            <returns><see cref="T:Nebulae.RimWorld.UI.Data.DependencyProperty"/> 的新实例。</returns>
+            <exception cref="T:System.ArgumentNullException">当 <paramref name="name"/>、<paramref name="valueType"/> 或 <paramref name="ownerType"/> 为 <see langword="null"/> 时发生。</exception>
+            <exception cref="T:System.InvalidOperationException">当目标依赖属性已被注册时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.RegisterAttached(System.String,System.Type,System.Type,Nebulae.RimWorld.UI.Data.PropertyMetadata,Nebulae.RimWorld.UI.Data.ValidateValueCallback)">
+            <summary>
+            注册附加属性
+            </summary>
+            <param name="name">附加属性名称</param>
+            <param name="valueType">附加属性的值的类型</param>
+            <param name="ownerType">拥有附加属性的对象的类型</param>
+            <param name="defaultMetadata">附加属性的默认元数据</param>
+            <param name="validateValueCallback">属性验证回调函数</param>
+            <returns><see cref="T:Nebulae.RimWorld.UI.Data.DependencyProperty"/> 的新实例。</returns>
+            <exception cref="T:System.ArgumentNullException">当 <paramref name="name"/>、<paramref name="valueType"/> 或 <paramref name="ownerType"/> 为 <see langword="null"/> 时发生。</exception>
+            <exception cref="T:System.InvalidOperationException">当目标附加属性已被注册时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.Equals(System.Object)">
+            <summary>
+            判断依赖属性是否与指定对象相等
+            </summary>
+            <param name="obj">要判断的对象</param>
+            <returns>如果相等，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.Equals(Nebulae.RimWorld.UI.Data.DependencyProperty)">
+            <summary>
+            判断依赖属性是否与指定依赖属性相等
+            </summary>
+            <param name="other">要判断的依赖属性</param>
+            <returns>如果相等，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.GetHashCode">
+            <summary>
+            获取依赖属性的哈希码
+            </summary>
+            <returns>依赖属性的哈希码</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.GetMetadata(System.Type)">
+            <summary>
+            获取依赖属性的元数据
+            </summary>
+            <param name="ownerType">拥有依赖属性的对象的类型</param>
+            <returns>依赖属性的元数据。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.GetMetadata(Nebulae.RimWorld.UI.Data.DependencyObject)">
+            <summary>
+            获取依赖属性与指定对象对应的元数据
+            </summary>
+            <param name="target">与要获取的元数据对应的对象。</param>
+            <returns>依赖属性的元数据。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.OverrideMetadata(System.Type,Nebulae.RimWorld.UI.Data.PropertyMetadata)">
+            <summary>
+            重写依赖属性的元数据
+            </summary>
+            <param name="ownerType">拥有依赖属性的对象的类型</param>
+            <param name="metadata">新的元数据</param>
+            <exception cref="T:System.ArgumentNullException">当任意参数为 <see langword="null"/> 时发生。</exception>
+            <exception cref="T:System.InvalidOperationException">当 <paramref name="ownerType"/> 不拥有该依赖属性时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.ToString">
+            <summary>
+            返回依赖属性的名称
+            </summary>
+            <returns>依赖属性的名称。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.ValidateValue(System.Object)">
+            <summary>
+            验证要设置给依赖属性的值
+            </summary>
+            <param name="value">要验证的值</param>
+            <returns>如果验证成功，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyProperty.GetMetadata(Nebulae.RimWorld.UI.Data.DependencyObjectType)">
+            <summary>
+            获取依赖属性的元数据
+            </summary>
+            <param name="ownerType">拥有依赖属性的对象的类型</param>
+            <returns>依赖属性的元数据。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs">
+            <summary>
+            依赖属性的值更改后的事件数据
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs.Metadata">
+            <summary>
+            属性的元数据
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs.Property">
+            <summary>
+            值被更改的属性
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs.NewValue">
+            <summary>
+            属性的新值
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs.OldValue">
+            <summary>
+            属性的旧值
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs.#ctor(Nebulae.RimWorld.UI.Data.DependencyProperty,Nebulae.RimWorld.UI.Data.PropertyMetadata,Nebulae.RimWorld.UI.Data.EffectiveValueEntry)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs"/> 的新实例
+            </summary>
+            <param name="property">更改的属性</param>
+            <param name="metadata">属性元数据</param>
+            <param name="newEntry">新的有效项</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs.#ctor(Nebulae.RimWorld.UI.Data.DependencyProperty,Nebulae.RimWorld.UI.Data.PropertyMetadata,Nebulae.RimWorld.UI.Data.EffectiveValueEntry,Nebulae.RimWorld.UI.Data.EffectiveValueEntry)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs"/> 的新实例
+            </summary>
+            <param name="property">更改的属性</param>
+            <param name="metadata">属性元数据</param>
+            <param name="oldEntry">旧的有效项</param>
+            <param name="newEntry">新的有效项</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.DependencyPropertyHelper">
+            <summary>
+            依赖属性帮助类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.DependencyPropertyHelper.IsUnsetValue(System.Object)">
+            <summary>
+            判断指定的值是否为不合理的值
+            </summary>
+            <param name="value">要判断的对象</param>
+            <returns>如果 <paramref name="value"/> 为 <see cref="F:Nebulae.RimWorld.UI.Data.DependencyProperty.UnsetValue"/>，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.EffectiveValueEntry">
+            <summary>
+            有效值条目
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.EffectiveValueEntry.IsTemporary">
+            <summary>
+            是否正在临时修改属性值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.EffectiveValueEntry.TemporaryValue">
+            <summary>
+            属性的临时值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.EffectiveValueEntry.Value">
+            <summary>
+            属性的值
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Data.EffectiveValueEntry.EffectiveValue">
+            <summary>
+            属性的有效值
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.EffectiveValueEntry.#ctor(System.Object)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.EffectiveValueEntry"/> 的新实例
+            </summary>
+            <param name="value">属性的值</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.EffectiveValueEntry.#ctor(System.Object,System.Object)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.EffectiveValueEntry"/> 的新实例
+            </summary>
+            <param name="value">属性的值</param>
+            <param name="tmpraryValue">属性的临时值</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.CoerceValueCallback">
+            <summary>
+            表示设置给依赖属性的值需要转换类型时调用的方法
+            </summary>
+            <param name="dp">属性值将要更改的依赖属性</param>
+            <param name="baseValue">将要设置的属性值</param>
+            <returns>强制转换后的值。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.PropertyChangedCallback">
+            <summary>
+            表示依赖属性的有效值更改后调用的方法
+            </summary>
+            <param name="dp">属性值更改的依赖属性</param>
+            <param name="args">有关属性更改的数据</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.MetadataFlag">
+            <summary>
+            元数据的特殊标记
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.MetadataFlag.None">
+            <summary>
+            无标记
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.MetadataFlag.InheritDefaultValue">
+            <summary>
+            继承元数据的默认值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.MetadataFlag.InheritablePropertyChangedCallback">
+            <summary>
+            允许继承 <see cref="T:Nebulae.RimWorld.UI.Data.PropertyChangedCallback"/>
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.PropertyMetadata">
+            <summary>
+            属性元数据
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.PropertyMetadata.CoerceValueCallback">
+            <summary>
+            强制转换回调函数
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.PropertyMetadata.PropertyChangedCallback">
+            <summary>
+            属性更改回调函数
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.PropertyMetadata"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.#ctor(System.Object,Nebulae.RimWorld.UI.Data.MetadataFlag)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.PropertyMetadata"/> 的新实例
+            </summary>
+            <param name="defaultValue">属性默认值</param>
+            <param name="flags">元数据的特殊标记</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.#ctor(System.Object,Nebulae.RimWorld.UI.Data.PropertyChangedCallback,Nebulae.RimWorld.UI.Data.MetadataFlag)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.PropertyMetadata"/> 的新实例
+            </summary>
+            <param name="defaultValue">属性默认值</param>
+            <param name="propertyChangedCallback">属性更改回调函数</param>
+            <param name="flags">元数据的特殊标记</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.#ctor(System.Object,Nebulae.RimWorld.UI.Data.CoerceValueCallback,Nebulae.RimWorld.UI.Data.MetadataFlag)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.PropertyMetadata"/> 的新实例
+            </summary>
+            <param name="defaultValue">属性默认值</param>
+            <param name="coerceValueCallback">强制转换回调函数</param>
+            <param name="flags">元数据的特殊标记</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.#ctor(System.Object,Nebulae.RimWorld.UI.Data.CoerceValueCallback,Nebulae.RimWorld.UI.Data.PropertyChangedCallback,Nebulae.RimWorld.UI.Data.MetadataFlag)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Data.PropertyMetadata"/> 的新实例
+            </summary>
+            <param name="defaultValue">属性默认值</param>
+            <param name="coerceValueCallback">强制转换回调函数</param>
+            <param name="propertyChangedCallback">属性更改回调函数</param>
+            <param name="flags">元数据的特殊标记</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.CoerceValue(Nebulae.RimWorld.UI.Data.DependencyObject,System.Object)">
+            <summary>
+            强制转换要设置给属性的值
+            </summary>
+            <param name="obj">请求转换属性值的对象</param>
+            <param name="baseValue">要设置给属性的值</param>
+            <returns>转换后的值。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.GetDefaultValue">
+            <summary>
+            获取属性的默认值
+            </summary>
+            <returns>属性的默认值。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.GetProperty">
+            <summary>
+            获取元数据关联的依赖属性
+            </summary>
+            <returns>元数据关联的依赖属性。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.MergeMetadata(Nebulae.RimWorld.UI.Data.PropertyMetadata)">
+            <summary>
+            合并元数据
+            </summary>
+            <param name="baseMetadata">被合并的元数据</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.NotifyPropertyChanged(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.EffectiveValueEntry)">
+            <summary>
+            通知属性更改
+            </summary>
+            <param name="obj">更改属性值的对象</param>
+            <param name="newEntry">新的有效项</param>
+            <returns>有关属性更改的数据。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.PropertyMetadata.NotifyPropertyChanged(Nebulae.RimWorld.UI.Data.DependencyObject,Nebulae.RimWorld.UI.Data.EffectiveValueEntry,Nebulae.RimWorld.UI.Data.EffectiveValueEntry)">
+            <summary>
+            通知属性更改
+            </summary>
+            <param name="obj">更改属性值的对象</param>
+            <param name="oldEntry">旧的有效项</param>
+            <param name="newEntry">新的有效项</param>
+            <returns>有关属性更改的数据。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Utilities.FieldAccesser`2">
+            <summary>
+            字段访问器
+            </summary>
+            <typeparam name="TClass">拥有字段的类型</typeparam>
+            <typeparam name="TField">字段类型</typeparam>
+            <param name="obj">拥有字段的实例</param>
+            <returns>对应的字段的值。</returns>
+            <remarks>对于静态字段，<paramref name="obj"/> 应传入 <see langword="null"/>。</remarks>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Utilities.FieldModifier`2">
+            <summary>
+            字段修改器
+            </summary>
+            <typeparam name="TClass">拥有字段的类型</typeparam>
+            <typeparam name="TField">字段类型</typeparam>
+            <param name="obj">拥有字段的实例</param>
+            <param name="value">要赋给字段的值</param>
+            <remarks>对于静态字段，<paramref name="obj"/> 应传入 <see langword="null"/>。</remarks>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility">
+            <summary>
+            字段工具类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.CreateFieldAccesser``1(System.Type,System.String,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个获取字段值的委托
+            </summary>
+            <typeparam name="T">获取的字段值将转化成的类型</typeparam>
+            <param name="type">拥有字段的类型</param>
+            <param name="name">字段名称</param>
+            <param name="flags">搜索字段的方式</param>
+            <returns>获取字段值的委托。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <paramref name="type"/> 中找到名为 <paramref name="name"/> 的字段时发生。</exception>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法将字段的类型转化为 <typeparamref name="T"/> 类型时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.CreateFieldAccesser``2(System.String,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个获取字段值的委托
+            </summary>
+            <typeparam name="TClass">拥有字段的类型</typeparam>
+            <typeparam name="TValue">获取的字段值将转化成的类型</typeparam>
+            <param name="name">字段名称</param>
+            <param name="flags">搜索字段的方式</param>
+            <returns>获取字段值的委托。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <typeparamref name="TClass"/> 中找到名为 <paramref name="name"/> 的字段时发生。</exception>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法将字段的类型转化为 <typeparamref name="TValue"/> 类型时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.CreateFieldModifier``1(System.Type,System.String,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个修改字段值的委托
+            </summary>
+            <typeparam name="T">将给字段赋的值的类型</typeparam>
+            <param name="type">拥有字段的类型</param>
+            <param name="name">字段名称</param>
+            <param name="flags">搜索字段的方式</param>
+            <returns>修改字段值的委托。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <paramref name="type"/> 中找到名为 <paramref name="name"/> 的字段时发生。</exception>
+            <exception cref="T:System.InvalidOperationException">当字段为 <see langword="readonly"/> 时发生。</exception>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法 <typeparamref name="T"/> 类型转化为将字段的类型时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.CreateFieldModifier``2(System.String,System.Reflection.BindingFlags)">
+            <summary>
+            创建一个修改字段值的委托
+            </summary>
+            <typeparam name="TClass">拥有字段的类型</typeparam>
+            <typeparam name="TValue">将给字段赋的值的类型</typeparam>
+            <param name="name">字段名称</param>
+            <param name="flags">搜索字段的方式</param>
+            <returns>修改字段值的委托。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <typeparamref name="TClass"/> 中找到名为 <paramref name="name"/> 的字段时发生。</exception>
+            <exception cref="T:System.InvalidOperationException">当字段为 <see langword="readonly"/> 时发生。</exception>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法 <typeparamref name="TValue"/> 类型转化为将字段的类型时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.GetValue``1(System.Type,System.String,System.Object,System.Reflection.BindingFlags)">
+            <summary>
+            获取字段的值
+            </summary>
+            <typeparam name="T">字段值将转化成的类型</typeparam>
+            <param name="type">拥有字段的类型</param>
+            <param name="name">字段名称</param>
+            <param name="obj">拥有字段的实例</param>
+            <param name="flags">搜索字段的方式</param>
+            <returns>转化为 <typeparamref name="T"/> 类型的字段值。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <paramref name="obj"/> 中找到名为 <paramref name="name"/> 的字段时发生。</exception>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法将字段值转化为 <typeparamref name="T"/> 类型时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.GetValue``1(System.Reflection.FieldInfo,System.Object)">
+            <summary>
+            获取字段的值
+            </summary>
+            <typeparam name="T">字段值将转化成的类型</typeparam>
+            <param name="field">字段信息</param>
+            <param name="obj">拥有字段的实例</param>
+            <returns>转化为 <typeparamref name="T"/> 类型的字段值。</returns>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法将字段值转化为 <typeparamref name="T"/> 类型时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.GetValue``1(System.Object,System.String,System.Reflection.BindingFlags)">
+            <summary>
+            获取字段的值
+            </summary>
+            <typeparam name="T">字段值将转化成的类型</typeparam>
+            <param name="obj">拥有字段的实例</param>
+            <param name="name">字段名称</param>
+            <param name="flags">搜索字段的方式</param>
+            <returns>转化为 <typeparamref name="T"/> 类型的字段值。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <paramref name="obj"/> 中找到名为 <paramref name="name"/> 的字段时发生。</exception>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法将字段值转化为 <typeparamref name="T"/> 类型时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.SetValue``1(System.Type,System.String,System.Object,``0,System.Reflection.BindingFlags)">
+            <summary>
+            设置字段的值
+            </summary>
+            <typeparam name="T">赋给字段的值的类型</typeparam>
+            <param name="type">拥有字段的类型</param>
+            <param name="name">字段名称</param>
+            <param name="obj">拥有字段的实例</param>
+            <param name="value">要赋给字段的值</param>
+            <param name="flags">搜索字段的方式</param>
+            <returns>转化为 <typeparamref name="T"/> 类型的字段值。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <paramref name="obj"/> 中找到名为 <paramref name="name"/> 的字段时发生。</exception>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法将 <paramref name="value"/> 转化为字段的类型时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.SetValue``1(System.Reflection.FieldInfo,System.Object,``0)">
+            <summary>
+            设置字段的值
+            </summary>
+            <typeparam name="T">赋给字段的值的类型</typeparam>
+            <param name="field">字段信息</param>
+            <param name="obj">拥有字段的实例</param>
+            <param name="value">要赋给字段的值</param>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法将 <paramref name="value"/> 转化为字段的类型时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Data.Utilities.FieldUtility.SetValue``1(System.Object,System.String,``0,System.Reflection.BindingFlags)">
+            <summary>
+            设置字段的值
+            </summary>
+            <typeparam name="T">赋给字段的值的类型</typeparam>
+            <param name="obj">拥有字段的实例</param>
+            <param name="name">字段名称</param>
+            <param name="value">要赋给字段的值</param>
+            <param name="flags">搜索字段的方式</param>
+            <returns>转化为 <typeparamref name="T"/> 类型的字段值。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <paramref name="obj"/> 中找到名为 <paramref name="name"/> 的字段时发生。</exception>
+            <exception cref="T:System.InvalidCastException">当 <see cref="T:System.Convert"/> 无法将 <paramref name="value"/> 转化为字段的类型时发生。</exception>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Data.Utilities.SystemConvertUtility.CharSupportedTypes">
+            <summary>
+            <see cref="T:System.Convert"/> 支持转换的 <see cref="T:System.Char"/> 类型
+            </summary>
+        </member>
+    </members>
+</doc>

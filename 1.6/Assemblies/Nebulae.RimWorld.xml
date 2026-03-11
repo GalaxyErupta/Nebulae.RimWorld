@@ -1,0 +1,1769 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Nebulae.RimWorld</name>
+    </assembly>
+    <members>
+        <member name="T:Nebulae.RimWorld.Collections.ArrayStorageBase`1">
+            <summary>
+            数组列表存储
+            </summary>
+            <typeparam name="T">元素类型</typeparam>
+            <remarks>名称以 <c>Raw</c> 开头的方法不检查参数、索引或集合状态，调用方必须保证所有前置条件成立。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.ArrayStorageBase`1.count">
+            <summary>
+            列表元素数量
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.ArrayStorageBase`1.items">
+            <summary>
+            列表元素数组
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.ArrayStorageBase`1.Count">
+            <summary>
+            获取该列表中包含元素的数量
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.ArrayStorageBase`1.IsEmpty">
+            <summary>
+            获取一个值，该值指示此列表是否为空
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.#ctor">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.Collections.ArrayStorageBase`1"/> 派生类实现基本初始化
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.#ctor(System.Int32)">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.Collections.ArrayStorageBase`1"/> 派生类实现基本初始化
+            </summary>
+            <param name="capacity">列表的初始容量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.CopyTo(`0[])">
+            <summary>
+            复制列表内的元素到目标数组
+            </summary>
+            <param name="array">接收列表内元素的数组</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.CopyTo(`0[],System.Int32)">
+            <summary>
+            从目标数组的指定索引处开始，复制列表内的元素
+            </summary>
+            <param name="array">接收列表内元素的数组</param>
+            <param name="arrayIndex">开始复制的索引</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.CopyTo(System.Int32,`0[],System.Int32,System.Int32)">
+            <summary>
+            从目标数组的指定索引处开始，复制列表内指定索引处开始的元素
+            </summary>
+            <param name="index">列表中开始复制的索引</param>
+            <param name="array">接收列表内元素的数组</param>
+            <param name="arrayIndex">开始复制的索引</param>
+            <param name="count">要复制的元素数量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>可用于循环访问集合的枚举器。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.ToArray">
+            <summary>
+            将列表的元素复制到新数组中
+            </summary>
+            <returns>一个包含列表中所有元素的数组。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.ToArray(System.Int32,System.Int32)">
+            <summary>
+            将列表中指定索引处开始的元素复制到新数组中
+            </summary>
+            <param name="index">列表中开始复制的索引</param>
+            <param name="count">要复制的元素数量</param>
+            <returns>一个包含指定范围内元素的数组。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.RawAddAfter(System.Int32,`0)">
+            <summary>
+            将元素添加到指定索引之后
+            </summary>
+            <param name="index">目标索引</param>
+            <param name="item">要添加的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.RawAddBefore(System.Int32,`0)">
+            <summary>
+            将元素添加到指定索引之前
+            </summary>
+            <param name="index">目标索引</param>
+            <param name="item">要添加的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.RawAddFirst(`0)">
+            <summary>
+            将元素添加到列表的头部
+            </summary>
+            <param name="item">要添加的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.RawAddLast(`0)">
+            <summary>
+            将元素添加到列表的尾部
+            </summary>
+            <param name="item">要添加的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.RawMoveToHead(System.Int32)">
+            <summary>
+            将指定索引处的元素移动到列表的头部
+            </summary>
+            <param name="index">目标索引</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.RawMoveToTail(System.Int32)">
+            <summary>
+            将指定索引处的元素移动到列表的尾部
+            </summary>
+            <param name="index">目标索引</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.RawRemoveAt(System.Int32)">
+            <summary>
+            移除列表指定索引处的元素
+            </summary>
+            <param name="index">目标索引</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.RawReset">
+            <summary>
+            清空列表中的元素
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.ArrayStorageBase`1.Enumerator">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.Collections.ArrayStorageBase`1"/> 子类的枚举器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.ArrayStorageBase`1.Enumerator.Current">
+            <summary>
+            获取枚举器当前指向的元素
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.Enumerator.Dispose">
+            <summary>
+            释放枚举器占用的非托管资源
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.Enumerator.MoveNext">
+            <summary>
+            令枚举器指向下一个元素
+            </summary>
+            <returns>若枚举器成功指向下一个元素，返回 <see langword="true"/>；若将要指向集合末尾，返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ArrayStorageBase`1.Enumerator.Reset">
+            <summary>
+            重置枚举器到初始位置
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.CollectionHelpers">
+            <summary>
+            提供集合操作的工具类
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.CollectionHelpers.GoldenRatio">
+            <summary>
+            黄金比例的近似值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.CollectionHelpers.MaxSize">
+            <summary>
+            <see cref="T:System.Array"/> 的最大长度
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.Grow``1(``0[]@)">
+            <summary>
+            以一定的算法增长数组的尺寸
+            </summary>
+            <typeparam name="T">元素类型</typeparam>
+            <param name="array">要增长的数组</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.EnsureCapacity``1(``0[]@,System.Int32)">
+            <summary>
+            以一定的算法增长数组的尺寸并保证其容量
+            </summary>
+            <typeparam name="T">元素类型</typeparam>
+            <param name="array">要增长的数组</param>
+            <param name="capacity">目标容量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.TryGrow(System.Int32,System.Int32@)">
+            <summary>
+            尝试以一定的算法增长数组的尺寸
+            </summary>
+            <param name="size">要增长的尺寸</param>
+            <param name="newSize">新的尺寸</param>
+            <returns>若 <paramref name="newSize"/> 大于 <paramref name="size"/>，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+            <remarks>若 <paramref name="size"/> 为负数，直接返回 <see langword="false"/>。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.TryGrow(System.Int32,System.Int32,System.Int32@)">
+            <summary>
+            尝试以一定的算法增长数组的尺寸
+            </summary>
+            <param name="size">要增长的尺寸</param>
+            <param name="maxSize">最大尺寸</param>
+            <param name="newSize">新的尺寸</param>
+            <returns>若 <paramref name="newSize"/> 大于 <paramref name="size"/>，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+            <remarks>若 <paramref name="size"/> 为负数，直接返回 <see langword="false"/>。</remarks>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.CollectionHelpers.DebugView`1">
+            <summary>
+            集合调试视图
+            </summary>
+            <typeparam name="T">集合元素类型</typeparam>
+            <param name="collection">目标集合</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.DebugView`1.#ctor(System.Collections.Generic.IEnumerable{`0})">
+            <summary>
+            集合调试视图
+            </summary>
+            <typeparam name="T">集合元素类型</typeparam>
+            <param name="collection">目标集合</param>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.CollectionHelpers.DebugView`1.Items">
+            <summary>
+            获取包含集合中元素的数组
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.CollectionHelpers.ThrowHelpers">
+            <summary>
+            集合异常抛出的工具类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.ThrowHelpers.ThrowArrayCapacityReachAbility``1(System.Int32)">
+            <summary>
+            抛出数组容量达到最大值时的异常
+            </summary>
+            <typeparam name="T">元素类型</typeparam>
+            <param name="maxSize">最大尺寸</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.ThrowHelpers.ThrowOperateEmptyCollection``1(System.String)">
+            <summary>
+            抛出对空集合执行操作时的异常
+            </summary>
+            <typeparam name="T">集合类型</typeparam>
+            <param name="operation">操作名称</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.ThrowHelpers.ThrowIfArrayNotLongEnough(System.Int32,System.Int32,System.String)">
+            <summary>
+            当数组索引大于数组长度时引发异常
+            </summary>
+            <param name="arrayIndex">数组索引</param>
+            <param name="arrayLength">数组长度</param>
+            <param name="paramName">参数名称</param>
+            <remarks><b>数组参数应命名为 <see langword="array"/>。</b></remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.ThrowHelpers.ThrowIfArrayNotLongEnough(System.Int32,System.Int32,System.Int32,System.String)">
+            <summary>
+            当数组在索引后的可用长度不足时引发异常
+            </summary>
+            <param name="arrayIndex">数组索引</param>
+            <param name="arrayLength">数组长度</param>
+            <param name="requiredLength">所需长度</param>
+            <param name="paramName">参数名称</param>
+            <remarks><b>数组参数应命名为 <see langword="array"/>。</b></remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.ThrowHelpers.ThrowIfCollectionElementNotEnough(System.Int32,System.Int32,System.String)">
+            <summary>
+            当集合中的元素数量不足时引发异常
+            </summary>
+            <param name="collectionCount">集合中的元素数量</param>
+            <param name="requiredCount">所需元素数量</param>
+            <param name="paramName">参数名称</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.ThrowHelpers.ThrowIfCollectionElementNotEnough(System.Int32,System.Int32,System.Int32,System.String)">
+            <summary>
+            当集合中从指定索引开始的元素数量不足时引发异常
+            </summary>
+            <param name="collectionCount">集合中的元素数量</param>
+            <param name="index">起始索引</param>
+            <param name="requiredCount">所需元素数量</param>
+            <param name="paramName">参数名称</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.CollectionHelpers.Unsafe">
+            <summary>
+            集合不安全操作的工具类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.Unsafe.Ref``1(``0[])">
+            <summary>
+            获取数组的第一个元素的引用
+            </summary>
+            <typeparam name="T">数组元素类型</typeparam>
+            <param name="array">目标数组</param>
+            <returns>数组第一个元素的引用。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.Unsafe.Ref``1(``0[],System.Int32)">
+            <summary>
+            获取数组中指定索引处元素的引用
+            </summary>
+            <typeparam name="T">数组元素类型</typeparam>
+            <param name="array">目标数组</param>
+            <param name="index">索引位置</param>
+            <returns>指定索引处元素的引用。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.CollectionHelpers.Unsafe.Ref``1(``0[],System.UIntPtr)">
+            <summary>
+            获取数组中指定索引处元素的引用
+            </summary>
+            <typeparam name="T">数组元素类型</typeparam>
+            <param name="array">目标数组</param>
+            <param name="index">索引位置</param>
+            <returns>指定索引处元素的引用。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.Collector`1">
+            <summary>
+            收集器
+            </summary>
+            <typeparam name="T">收集的元素类型</typeparam>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.Collector`1.Count">
+            <summary>
+            获取元素数量
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.Collector`1.IsEmpty">
+            <summary>
+            获取一个值，该值指示此列表是否为空
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.Collector`1.Item(System.UIntPtr)">
+            <summary>
+            获取指定索引处的元素
+            </summary>
+            <param name="index">目标索引</param>
+            <returns>指定索引处的元素。</returns>
+            <remarks>使用 <see cref="T:Nebulae.RimWorld.Collections.CollectionHelpers.Unsafe"/> 访问内部数组，需自行保证索引的有效性。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Collector`1"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.#ctor(System.UInt32)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Collector`1"/> 的新实例
+            </summary>
+            <param name="capacity">初始容量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.AsMemory">
+            <summary>
+            创建一个包含所有收集的元素的 <see cref="T:System.Memory`1"/>
+            </summary>
+            <returns>包含所有此 <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 收集的元素的 <see cref="T:System.Memory`1"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.AsSpan">
+            <summary>
+            创建一个包含所有收集的元素的 <see cref="T:System.Span`1"/>
+            </summary>
+            <returns>包含所有此 <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 收集的元素的 <see cref="T:System.Span`1"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.Capture(`0)">
+            <summary>
+            收集元素
+            </summary>
+            <param name="item">要收集的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.Clear">
+            <summary>
+            清除收集的元素
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.Collect(System.ReadOnlySpan{`0})">
+            <summary>
+            收集一组元素
+            </summary>
+            <param name="items">要收集的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.Collect(System.Collections.Generic.ICollection{`0})">
+            <summary>
+            收集一组元素
+            </summary>
+            <param name="items">要收集的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.Collect``1(``0)">
+            <summary>
+            收集一组元素
+            </summary>
+            <param name="items">要收集的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.CopyTo(`0[],System.Int32)">
+            <summary>
+            将收集的元素复制到指定数组
+            </summary>
+            <param name="array">目标数组</param>
+            <param name="arrayIndex">目标数组中的起始索引</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>可用于循环访问集合的枚举器。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.ToArray">
+            <summary>
+            将 <see cref="T:Nebulae.RimWorld.Collections.Collector`1"/> 转换为数组
+            </summary>
+            <returns>包含此 <see cref="T:Nebulae.RimWorld.Collections.Collector`1"/> 收集的元素的数组。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.Collector`1.Enumerator">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.Collections.Collector`1"/> 的枚举器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.Collector`1.Enumerator.Current">
+            <summary>
+            获取枚举器当前指向的元素
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.Enumerator.Dispose">
+            <summary>
+            释放枚举器占用的非托管资源
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.Enumerator.MoveNext">
+            <summary>
+            令枚举器指向下一个元素
+            </summary>
+            <returns>若枚举器成功指向下一个元素，返回 <see langword="true"/>；若将要指向集合末尾，返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Collector`1.Enumerator.Reset">
+            <summary>
+            重置枚举器到初始位置
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1">
+            <summary>
+            可由多个线程同时访问的线程安全集
+            </summary>
+            <typeparam name="T">集合元素类型</typeparam>
+            <remarks>
+            <para>
+            <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 在枚举期间不会阻止其他线程对集合进行修改，因此枚举结果是弱一致的：
+            它可能观察到枚举开始后发生的部分修改，也可能不观察到这些修改；
+            枚举结果不保证是枚举器创建时的快照，也不保证反映集合的最新状态。
+            </para>
+            <para>
+            <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 为了性能平衡，未实现 <see cref="T:System.Collections.Generic.ISet`1"/> 接口。
+            </para>
+            <para>
+            <b><see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 中的所有公共成员都是线程安全的。</b>
+            </para>
+            </remarks>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.Comparer">
+            <summary>
+            获取用于查找元素的 <see cref="T:System.Collections.Generic.IEqualityComparer`1"/> 实现
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.Count">
+            <summary>
+            获取并发集中元素的数量
+            </summary>
+            <remarks>若是为了判断并发集是否为空，使用 <see cref="P:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.IsEmpty"/> 以提高性能。</remarks>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.IsEmpty">
+            <summary>
+            获取一个值，该值指示并发集是否为空
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.#ctor(System.Collections.Generic.IEnumerable{`0})">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 的新实例
+            </summary>
+            <param name="items">要添加到并发集中的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.#ctor(System.Collections.Generic.IEnumerable{`0},System.Collections.Generic.IEqualityComparer{`0})">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 的新实例
+            </summary>
+            <param name="items">要添加到并发集中的元素</param>
+            <param name="comparer">集合内用于查找的 <see cref="T:System.Collections.Generic.IEqualityComparer`1"/> 实现</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.#ctor(System.Collections.Generic.IEqualityComparer{`0})">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 的新实例
+            </summary>
+            <param name="comparer">集合内用于查找的 <see cref="T:System.Collections.Generic.IEqualityComparer`1"/> 实现</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.#ctor(System.Int32,System.Int32)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 的新实例
+            </summary>
+            <param name="concurrencyLevel">估计将同时更新并发集的线程数</param>
+            <param name="capacity">并发集的初始容量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.#ctor(System.Int32,System.Collections.Generic.IEnumerable{`0},System.Collections.Generic.IEqualityComparer{`0})">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 的新实例
+            </summary>
+            <param name="concurrencyLevel">估计将同时更新并发集的线程数</param>
+            <param name="items">要添加到并发集中的元素</param>
+            <param name="comparer">集合内用于查找的 <see cref="T:System.Collections.Generic.IEqualityComparer`1"/> 实现</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.#ctor(System.Int32,System.Int32,System.Collections.Generic.IEqualityComparer{`0})">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 的新实例
+            </summary>
+            <param name="concurrencyLevel">估计将同时更新并发集的线程数</param>
+            <param name="capacity">并发集的初始容量</param>
+            <param name="comparer">集合内用于查找的 <see cref="T:System.Collections.Generic.IEqualityComparer`1"/> 实现</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.#ctor(System.Int32,System.Int32,System.Collections.Generic.IEnumerable{`0})">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 的新实例
+            </summary>
+            <param name="concurrencyLevel">估计将同时更新并发集的线程数</param>
+            <param name="capacity">并发集的初始容量</param>
+            <param name="items">要添加到并发集中的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.#ctor(System.Int32,System.Int32,System.Collections.Generic.IEnumerable{`0},System.Collections.Generic.IEqualityComparer{`0})">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1"/> 的新实例
+            </summary>
+            <param name="concurrencyLevel">估计将同时更新并发集的线程数</param>
+            <param name="capacity">并发集的初始容量</param>
+            <param name="items">要添加到并发集中的元素</param>
+            <param name="comparer">集合内用于查找的 <see cref="T:System.Collections.Generic.IEqualityComparer`1"/> 实现</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.Add(`0)">
+            <summary>
+            将元素添加到并发集
+            </summary>
+            <param name="item">要添加的元素</param>
+            <returns>若 <paramref name="item"/> 成功添加到并发集，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.Clear">
+            <summary>
+            移除所有元素
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.Contains(`0)">
+            <summary>
+            确定并发集是否包含指定的元素
+            </summary>
+            <param name="item">要查找的元素</param>
+            <returns>若并发集包含 <paramref name="item"/>，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.CopyTo(`0[],System.Int32)">
+            <summary>
+            从目标数组的指定索引处开始，复制并发集内的元素
+            </summary>
+            <param name="array">接收并发集内元素的数组</param>
+            <param name="arrayIndex">开始复制的索引</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>可用于循环访问集合的枚举器。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.Remove(`0)">
+            <summary>
+            在并发集中移除指定元素
+            </summary>
+            <param name="item">要移除的元素</param>
+            <returns>若在并发集中找到并删除了 <paramref name="item"/>，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.ToArray">
+            <summary>
+            将并发集的元素复制到新数组中
+            </summary>
+            <returns>一个包含并发集中所有元素的数组。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.Concurrent.ConcurrentHashSet`1.TryGetValue(`0@,`0@)">
+            <summary>
+            在并发集中查找指定元素
+            </summary>
+            <param name="equalValue">要查找的元素</param>
+            <param name="actualValue">并发集中与 <paramref name="equalValue"/> 相等的元素</param>
+            <returns>若在并发集中找到了 <paramref name="actualValue"/>，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.HashHelpers">
+            <summary>
+            哈希值相关操作的工具类
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.HashHelpers.Bit64">
+            <summary>
+            是否为 64 位进程
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.HashHelpers.CalculateMultiplier(System.UInt32)">
+            <summary>
+            计算用于快速取模运算的乘数
+            </summary>
+            <param name="divisor">除数</param>
+            <returns>快速取模运算的乘数。</returns>
+            <remarks>仅适用于 64 位系统。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.HashHelpers.EnsurePrime(System.Int32)">
+            <summary>
+            确保哈希表尺寸为合适的质数
+            </summary>
+            <param name="size">哈希表当前的尺寸</param>
+            <returns>大于或等于 <paramref name="size"/> 的适合哈希表的质数。</returns>
+            <remarks>当找不到适合的质数时，返回 <see cref="F:Nebulae.RimWorld.Collections.CollectionHelpers.MaxSize"/>。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.HashHelpers.GetPrime(System.Int32)">
+            <summary>
+            获取适合作为哈希表尺寸的质数
+            </summary>
+            <param name="min">最小值</param>
+            <returns>大于 <paramref name="min"/> 的适合作为哈希表尺寸的质数。</returns>
+            <remarks>当找不到适合的质数时，返回 <see cref="F:Nebulae.RimWorld.Collections.CollectionHelpers.MaxSize"/>。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.HashHelpers.IsPrime(System.Int32)">
+            <summary>
+            判断一个数是否为质数
+            </summary>
+            <param name="candidate">要判断的数</param>
+            <returns>若 <paramref name="candidate"/> 是质数，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.HashHelpers.Modulo(System.UInt32,System.UInt32,System.UInt64)">
+            <summary>
+            快速取模运算
+            </summary>
+            <param name="value">要取模的值</param>
+            <param name="divisor">除数</param>
+            <param name="multiplier">快速取模运算的乘数</param>
+            <returns>对 <paramref name="value"/> 取模后的结果。</returns>
+            <remarks>仅适用于 64 位系统。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.HashHelpers.TryGrow(System.Int32,System.Int32@)">
+            <summary>
+            尝试以一定的算法增长哈希表尺寸
+            </summary>
+            <param name="size">当前尺寸</param>
+            <param name="newSize">新的哈希表尺寸</param>
+            <returns>若 <paramref name="newSize"/> 大于 <paramref name="size"/>，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+            <remarks>若 <paramref name="size"/> 为负数，直接返回 <see langword="false"/>。</remarks>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1">
+            <summary>
+            双向链表存储
+            </summary>
+            <typeparam name="T">元素类型</typeparam>
+            <remarks>名称以 <c>Raw</c> 开头的方法不检查参数、索引、节点归属或集合状态，用方必须保证所有前置条件成立。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.LinkedStorageBase`1.count">
+            <summary>
+            链表元素数量
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.LinkedStorageBase`1.head">
+            <summary>
+            链表的头节点
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.LinkedStorageBase`1.tail">
+            <summary>
+            链表的尾节点
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Count">
+            <summary>
+            获取该链表中包含元素的数量
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.LinkedStorageBase`1.IsEmpty">
+            <summary>
+            获取一个值，该值指示此链表是否为空
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.#ctor">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1"/> 派生类实现基本初始化
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.CopyTo(`0[],System.Int32)">
+            <summary>
+            从目标数组的指定索引处开始，复制链表内的元素
+            </summary>
+            <param name="array">接收链表内元素的数组</param>
+            <param name="arrayIndex">开始复制的索引</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>可用于循环访问集合的枚举器。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.ToArray">
+            <summary>
+            将链表的元素复制到新数组中
+            </summary>
+            <returns>一个包含链表中所有元素的数组。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawAddAfter(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node,`0)">
+            <summary>
+            将元素添加到指定节点之后
+            </summary>
+            <param name="index">目标节点</param>
+            <param name="item">要添加的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawAddAfter(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node,Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            将节点添加到指定节点之后
+            </summary>
+            <param name="index">作为索引的节点</param>
+            <param name="node">要添加的节点</param>
+            <remarks>需保证 <paramref name="node"/> 不在该链表中。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawAddBefore(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node,`0)">
+            <summary>
+            将元素添加到指定节点之前
+            </summary>
+            <param name="node">目标节点</param>
+            <param name="item">要添加的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawAddBefore(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node,Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            将节点添加到指定节点之前
+            </summary>
+            <param name="index">作为索引的节点</param>
+            <param name="node">要添加的节点</param>
+            <remarks>需保证 <paramref name="node"/> 不在该链表中。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawAddFirst(`0)">
+            <summary>
+            将元素添加到链表的头部
+            </summary>
+            <param name="item">要添加的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawAddFirst(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            将节点添加到链表的头部
+            </summary>
+            <param name="node">要添加的节点</param>
+            <remarks>需保证 <paramref name="node"/> 不在该链表中。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawAddLast(`0)">
+            <summary>
+            将元素添加到链表的尾部
+            </summary>
+            <param name="item">要添加的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawAddLast(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            将节点添加到链表的尾部
+            </summary>
+            <param name="node">要添加的节点</param>
+            <remarks>需保证 <paramref name="node"/> 不在该链表中。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawDetach(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            将节点从链表中移除
+            </summary>
+            <param name="node">要移除的节点</param>
+            <remarks>需保证链表包含 <paramref name="node"/>。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawReset">
+            <summary>
+            清空链表中的元素
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawSort(System.Comparison{`0})">
+            <summary>
+            使用指定的方法对链表中的元素排序
+            </summary>
+            <param name="comparison">比较元素时使用的方法</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.RawSort(System.Collections.Generic.IComparer{`0})">
+            <summary>
+            使用指定的比较器对链表中的元素排序
+            </summary>
+            <param name="comparer">比较元素时使用的比较器</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Enumerator">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1"/> 子类的枚举器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Enumerator.Current">
+            <summary>
+            获取枚举器当前指向的元素
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Enumerator.Dispose">
+            <summary>
+            释放枚举器占用的非托管资源
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Enumerator.MoveNext">
+            <summary>
+            令枚举器指向下一个元素
+            </summary>
+            <returns>若枚举器成功指向下一个元素，返回 <see langword="true"/>；若将要指向集合末尾，返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Enumerator.Reset">
+            <summary>
+            重置枚举器到初始位置
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1"/> 的节点
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.Item">
+            <summary>
+            节点元素
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.Prev">
+            <summary>
+            前驱节点
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.Next">
+            <summary>
+            后继节点
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.#ctor(`0)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node"/> 的新实例
+            </summary>
+            <param name="item">节点元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.Equals(System.Object)">
+            <summary>
+            判断指定对象是否等于当前对象
+            </summary>
+            <param name="obj">要比较的对象</param>
+            <returns>若指定的对象等于当前对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.Equals(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            判断指定对象是否等于当前对象
+            </summary>
+            <param name="other">要比较的对象</param>
+            <returns>若指定的对象等于当前对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.GetHashCode">
+            <summary>
+            获取当前对象的哈希代码
+            </summary>
+            <returns>当前对象的哈希代码。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.ToString">
+            <summary>
+            获取表示当前对象的字符串
+            </summary>
+            <returns>表示当前对象的字符串。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.After(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            判断该节点是否在另一个节点之后
+            </summary>
+            <param name="node">要比较的节点</param>
+            <returns>若该节点位于 <paramref name="node"/> 之后，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.Before(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            判断该节点是否在另一个节点之前
+            </summary>
+            <param name="node">要比较的节点</param>
+            <returns>若该节点位于 <paramref name="node"/> 之前，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.op_Equality(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node,Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            判断两个 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node"/> 是否相等
+            </summary>
+            <param name="left">要比较的第一个 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node"/></param>
+            <param name="right">要比较的第二个 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node"/></param>
+            <returns>若两个 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node"/> 相等，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node.op_Inequality(Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node,Nebulae.RimWorld.Collections.LinkedStorageBase{`0}.Node)">
+            <summary>
+            判断两个 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node"/> 是否不等
+            </summary>
+            <param name="left">要比较的第一个 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node"/></param>
+            <param name="right">要比较的第二个 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node"/></param>
+            <returns>若两个 <see cref="T:Nebulae.RimWorld.Collections.LinkedStorageBase`1.Node"/> 不等，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.ValueCollector`1">
+            <summary>
+            收集器
+            </summary>
+            <typeparam name="T">收集的元素类型</typeparam>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.ValueCollector`1.Count">
+            <summary>
+            获取元素数量
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.ValueCollector`1.IsEmpty">
+            <summary>
+            获取一个值，该值指示此列表是否为空
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.ValueCollector`1.IsNull">
+            <summary>
+            获取一个值，该值指示此列表是否为 <see langword="null"/>
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.ValueCollector`1.Item(System.UIntPtr)">
+            <summary>
+            获取指定索引处的元素
+            </summary>
+            <param name="index">目标索引</param>
+            <returns>指定索引处的元素。</returns>
+            <remarks>使用 <see cref="T:Nebulae.RimWorld.Collections.CollectionHelpers.Unsafe"/> 访问内部数组，需自行保证索引的有效性。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.#ctor(System.UInt32)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 的新实例
+            </summary>
+            <param name="capacity">初始容量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.AsMemory">
+            <summary>
+            创建一个包含所有收集的元素的 <see cref="T:System.Memory`1"/>
+            </summary>
+            <returns>包含所有此 <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 收集的元素的 <see cref="T:System.Memory`1"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.AsSpan">
+            <summary>
+            创建一个包含所有收集的元素的 <see cref="T:System.Span`1"/>
+            </summary>
+            <returns>包含所有此 <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 收集的元素的 <see cref="T:System.Span`1"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.Capture(`0)">
+            <summary>
+            收集元素
+            </summary>
+            <param name="item">要收集的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.Clear">
+            <summary>
+            清除收集的元素
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.Collect(System.ReadOnlySpan{`0})">
+            <summary>
+            收集一组元素
+            </summary>
+            <param name="items">要收集的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.Collect(System.Collections.Generic.ICollection{`0})">
+            <summary>
+            收集一组元素
+            </summary>
+            <param name="items">要收集的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.Collect``1(``0)">
+            <summary>
+            收集一组元素
+            </summary>
+            <param name="items">要收集的元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.CopyTo(`0[],System.Int32)">
+            <summary>
+            将收集的元素复制到指定数组
+            </summary>
+            <param name="array">目标数组</param>
+            <param name="arrayIndex">目标数组中的起始索引</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.Escape">
+            <summary>
+            创建一个使用此 <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 内部状态的 <see cref="T:Nebulae.RimWorld.Collections.Collector`1"/>
+            </summary>
+            <returns>一个包含当前收集元素的 <see cref="T:Nebulae.RimWorld.Collections.Collector`1"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>可用于循环访问集合的枚举器。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.ToArray">
+            <summary>
+            将 <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 转换为数组
+            </summary>
+            <returns>包含此 <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 收集的元素的数组。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Collections.ValueCollector`1.Enumerator">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.Collections.ValueCollector`1"/> 的枚举器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Collections.ValueCollector`1.Enumerator.Current">
+            <summary>
+            获取枚举器当前指向的元素
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.Enumerator.Dispose">
+            <summary>
+            释放枚举器占用的非托管资源
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.Enumerator.MoveNext">
+            <summary>
+            令枚举器指向下一个元素
+            </summary>
+            <returns>若枚举器成功指向下一个元素，返回 <see langword="true"/>；若将要指向集合末尾，返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Collections.ValueCollector`1.Enumerator.Reset">
+            <summary>
+            重置枚举器到初始位置
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers">
+            <summary>
+            分析日志生成的工具类
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Null">
+            <summary>
+            <see langword="null"/> 对象的日志文本表示
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog``1(``0)">
+            <summary>
+            将对象转换为日志文本
+            </summary>
+            <typeparam name="T">对象的类型</typeparam>
+            <param name="obj">要转换的对象</param>
+            <returns>由 <paramref name="obj"/> 转换的日志文本。</returns>
+            <remarks>
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog(System.String)">
+            <summary>
+            将字符串转换为日志文本
+            </summary>
+            <param name="str">要转换的字符串</param>
+            <returns>由 <paramref name="str"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog(System.WeakReference)">
+            <summary>
+            将弱引用转换为日志文本
+            </summary>
+            <param name="reference">要转换的弱引用</param>
+            <returns>由 <paramref name="reference"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog``1(System.WeakReference{``0})">
+            <summary>
+            将弱引用转换为日志文本
+            </summary>
+            <typeparam name="T">弱引用的目标类型</typeparam>
+            <param name="reference">要转换的弱引用</param>
+            <returns>由 <paramref name="reference"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog(System.Type)">
+            <summary>
+            将类型转换为日志文本
+            </summary>
+            <param name="type">要转换的类型</param>
+            <returns>由 <paramref name="type"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLogShort(System.Type)">
+            <summary>
+            将类型转换为短格式的日志文本
+            </summary>
+            <param name="type">要转换的类型</param>
+            <returns>由 <paramref name="type"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog(System.Type[])">
+            <summary>
+            将类型数组转换为日志文本
+            </summary>
+            <param name="types">要转换的类型数组</param>
+            <returns>由 <paramref name="types"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog(System.Reflection.ParameterInfo)">
+            <summary>
+            将参数信息转换为日志文本
+            </summary>
+            <param name="parameter">要转换的参数信息</param>
+            <returns>由 <paramref name="parameter"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog(System.Reflection.ParameterInfo[])">
+            <summary>
+            将参数信息数组转换为日志文本
+            </summary>
+            <param name="parameters">要转换的参数信息数组数组</param>
+            <returns>由 <paramref name="parameters"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog(System.Delegate)">
+            <summary>
+            将委托转换为日志文本
+            </summary>
+            <param name="delegate">要转换的委托</param>
+            <returns>由 <paramref name="delegate"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog(System.Reflection.MethodInfo)">
+            <summary>
+            将方法转换为日志文本
+            </summary>
+            <param name="method">要转换的方法</param>
+            <returns>由 <paramref name="method"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.AsLog(System.Reflection.MemberInfo)">
+            <summary>
+            将成员转换为日志文本
+            </summary>
+            <param name="member">要转换的成员</param>
+            <returns>由 <paramref name="member"/> 转换的日志文本。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format``1(System.Text.StringBuilder,``0)">
+            <summary>
+            将对象的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <typeparam name="T">对象的类型</typeparam>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="obj">格式对象</param>
+            <returns>添加了格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format(System.Text.StringBuilder,System.String)">
+            <summary>
+            将字符串的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="str">目标字符串</param>
+            <returns>添加了字符串格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format(System.Text.StringBuilder,System.WeakReference)">
+            <summary>
+            将弱引用的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="reference">弱引用</param>
+            <returns>添加了弱引用格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format``1(System.Text.StringBuilder,System.WeakReference{``0})">
+            <summary>
+            将弱引用的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <typeparam name="T">弱引用的目标类型</typeparam>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="reference">弱引用</param>
+            <returns>添加了弱引用格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format(System.Text.StringBuilder,System.Type)">
+            <summary>
+            将类型的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="type">类型信息</param>
+            <returns>添加了类型格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.FormatShort(System.Text.StringBuilder,System.Type)">
+            <summary>
+            将类型的格式化<b>短</b>日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="type">类型信息</param>
+            <returns>添加了类型格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format(System.Text.StringBuilder,System.ReadOnlySpan{System.Type})">
+            <summary>
+            将类型数组的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="types">类型信息数组</param>
+            <returns>添加了类型格式化信息数组的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format(System.Text.StringBuilder,System.Reflection.ParameterInfo)">
+            <summary>
+            将参数的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="parameter">参数信息</param>
+            <returns>添加了参数格式化信息的 <see cref="T:System.Text.StringBuilder"/></returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format(System.Text.StringBuilder,System.ReadOnlySpan{System.Reflection.ParameterInfo})">
+            <summary>
+            将参数数组的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="parameters">参数信息数组</param>
+            <returns>添加了参数数组格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format(System.Text.StringBuilder,System.Delegate)">
+            <summary>
+            将委托的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="delegate">委托对象</param>
+            <returns>添加了委托格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format(System.Text.StringBuilder,System.Reflection.MethodInfo)">
+            <summary>
+            将方法的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="method">方法信息</param>
+            <returns>添加了方法格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Format(System.Text.StringBuilder,System.Reflection.MemberInfo)">
+            <summary>
+            将成员的格式化日志追加到 <see cref="T:System.Text.StringBuilder"/>
+            </summary>
+            <param name="builder">目标 <see cref="T:System.Text.StringBuilder"/></param>
+            <param name="member">成员信息</param>
+            <returns>添加了成员格式化信息的 <see cref="T:System.Text.StringBuilder"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Dump``1(``0,System.String)">
+            <summary>
+            将对象转储到日志输出
+            </summary>
+            <param name="obj">要转换的对象</param>
+            <param name="subject">日志主语</param>
+            <returns>返回传入的 <paramref name="obj"/>。</returns>
+            <remarks>此方法主要在调试时使用，以便在开发过程中查看对象的当前状态。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Dump``1(``0,System.Diagnostics.StackTrace,System.String)">
+            <summary>
+            将对象转储到日志输出
+            </summary>
+            <param name="obj">要转换的对象</param>
+            <param name="stackTrace">调用堆栈</param>
+            <param name="subject">日志主语</param>
+            <returns>返回传入的 <paramref name="obj"/>。</returns>
+            <remarks>此方法主要在调试时使用，以便在开发过程中查看对象的当前状态。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.DiagnosticHelpers.Inspect``1(``0,System.String)">
+            <summary>
+            将对象的详细详细按格式转储到日志输出
+            </summary>
+            <param name="obj">要转换的对象</param>
+            <param name="subject">日志主语</param>
+            <returns>返回传入的 <paramref name="obj"/>。</returns>
+            <remarks>此方法主要在调试时使用，以便在开发过程中查看对象的当前状态。</remarks>
+        </member>
+        <member name="T:Nebulae.RimWorld.Diagnostics.LogHelpers">
+            <summary>
+            日志写入的工具类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Error(System.String,System.String,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交错误
+            </summary>
+            <param name="subject">主语</param>
+            <param name="message">错误内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Error(System.String,System.String,System.Object,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交错误
+            </summary>
+            <param name="subject">主语</param>
+            <param name="message">错误内容</param>
+            <param name="additionalContent">附加内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Error(System.String,System.Object,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交错误
+            </summary>
+            <param name="subject">主语</param>
+            <param name="content">错误内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Error(System.String,System.Object,System.Object,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交错误
+            </summary>
+            <param name="subject">主语</param>
+            <param name="content">错误内容</param>
+            <param name="additionalContent">附加内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Message(System.String,System.String,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交日志
+            </summary>
+            <param name="subject">主语</param>
+            <param name="message">日志内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Message(System.String,System.String,System.Object,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交日志
+            </summary>
+            <param name="subject">主语</param>
+            <param name="message">日志内容</param>
+            <param name="additionalContent">附加内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Message(System.String,System.Object,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交日志
+            </summary>
+            <param name="subject">主语</param>
+            <param name="content">日志内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Message(System.String,System.Object,System.Object,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交日志
+            </summary>
+            <param name="subject">主语</param>
+            <param name="content">日志内容</param>
+            <param name="additionalContent">附加内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Succeed(System.String,System.String,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交成功信息
+            </summary>
+            <param name="subject">主语</param>
+            <param name="message">日志内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Success(System.String,System.String,System.Object,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交成功信息
+            </summary>
+            <param name="subject">主语</param>
+            <param name="message">日志内容</param>
+            <param name="additionalContent">附加内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Transpiler(System.String,System.Boolean,System.Type,System.String,System.String)">
+            <summary>
+            以 <paramref name="logLabel"/> 为主语，提交 Harmony 转译信息
+            </summary>
+            <param name="logLabel">主语</param>
+            <param name="succeeded">是否转译成功</param>
+            <param name="type">方法被转译的类</param>
+            <param name="methodName">转译方法的名称</param>
+            <param name="color"><paramref name="logLabel"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Transpiler(System.String,System.Boolean,System.String,System.String,System.String)">
+            <summary>
+            以 <paramref name="logLabel"/> 为主语，提交 Harmony 转译信息
+            </summary>
+            <param name="logLabel">主语</param>
+            <param name="succeeded">是否转译成功</param>
+            <param name="typeFullName">方法被转译的类的全名</param>
+            <param name="methodName">转译方法的名称</param>
+            <param name="color"><paramref name="logLabel"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Warning(System.String,System.String,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交警告
+            </summary>
+            <param name="subject">主语</param>
+            <param name="message">警告内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.LogHelpers.Warning(System.String,System.String,System.Object,System.String)">
+            <summary>
+            以 <paramref name="subject"/> 为主语，提交警告
+            </summary>
+            <param name="subject">主语</param>
+            <param name="message">警告内容</param>
+            <param name="additionalContent">附加内容</param>
+            <param name="color"><paramref name="subject"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.Diagnostics.ThrowHelpers">
+            <summary>
+            异常抛出的工具类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.ThrowHelpers.ThrowIfArgumentNull``1(``0,System.String)">
+            <summary>
+            当参数为 <see langword="null"/> 时引发异常
+            </summary>
+            <typeparam name="T">参数类型</typeparam>
+            <param name="argument">要检查的参数</param>
+            <param name="paramName">参数名称</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.ThrowHelpers.ThrowIfArgumentNullOrEmpty(System.String,System.String)">
+            <summary>
+            当参数为 <see langword="null"/> 或 <see cref="F:System.String.Empty"/> 时引发异常
+            </summary>
+            <param name="argument">要检查的参数</param>
+            <param name="paramName">参数名称</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.ThrowHelpers.ThrowIfArgumentNegative(System.Int32,System.String)">
+            <summary>
+            当参数为负数时引发异常
+            </summary>
+            <param name="argument">要检查的参数</param>
+            <param name="paramName">参数名称</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.ThrowHelpers.ThrowIfArgumentNotPositive(System.Int32,System.String)">
+            <summary>
+            当参数不为正数时引发异常
+            </summary>
+            <param name="argument">要检查的参数</param>
+            <param name="paramName">参数名称</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Diagnostics.ThrowHelpers.ThrowIfArgumentNotPositive(System.UInt32,System.String)">
+            <summary>
+            当参数不为正数时引发异常
+            </summary>
+            <param name="argument">要检查的参数</param>
+            <param name="paramName">参数名称</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.Dispatcher">
+            <summary>
+            提供调度任务到主线程的方法
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Dispatcher.Invoke(System.Action)">
+            <summary>
+            同步等待主线程执行指定操作
+            </summary>
+            <param name="operation">要执行的操作</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Dispatcher.Invoke``1(System.Func{``0})">
+            <summary>
+            在主线程执行指定的任务
+            </summary>
+            <typeparam name="T">返回值的类型</typeparam>
+            <param name="operation">要执行的操作</param>
+            <returns><paramref name="operation"/> 的执行结果。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Dispatcher.InvokeAsync(System.Action)">
+            <summary>
+            将指定操作交给主线程执行
+            </summary>
+            <param name="operation">要执行的操作</param>
+            <returns>表示异步操作的 <see cref="T:System.Threading.Tasks.ValueTask"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Dispatcher.InvokeAsync``1(System.Func{``0})">
+            <summary>
+            将指定操作交给主线程执行
+            </summary>
+            <typeparam name="T">返回值的类型</typeparam>
+            <param name="operation">要执行的操作</param>
+            <returns>表示异步操作的 <see cref="T:System.Threading.Tasks.ValueTask`1"/> 对象。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Initializer">
+            <summary>
+            初始化器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Initializer.IsInitialized">
+            <summary>
+            获取一个值，该值指示初始化阶段是否已经结束
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Initializer.Register(System.Action,System.String,Verse.ModContentPack)">
+            <summary>
+            注册一个初始化任务
+            </summary>
+            <param name="quest">表示任务的委托</param>
+            <param name="questName">任务名称</param>
+            <param name="source">任务来源</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.NebModBase">
+            <summary>
+            NebulaeFlood's Lib 对 <see cref="T:Verse.Mod"/> 的基础实现
+            </summary>
+            <param name="content">模组内容包</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.NebModBase.#ctor(Verse.ModContentPack)">
+            <summary>
+            NebulaeFlood's Lib 对 <see cref="T:Verse.Mod"/> 的基础实现
+            </summary>
+            <param name="content">模组内容包</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.NebModBase.SettingsCategory">
+            <summary>
+            获取当前 Mod 的设置选项名
+            </summary>
+            <returns>当前 Mod 的设置选项名。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Nebulae">
+            <summary>
+            提供 NebulaeFlood's Lib 的全局信息和共享服务
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Nebulae.Identity">
+            <summary>
+            作为标识的字符串
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.Nebulae.Harmony">
+            <summary>
+            NebulaeFlood's Lib 使用的 <see cref="T:HarmonyLib.Harmony"/> 实例
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.WeakEvents.EventHandler`2">
+            <summary>
+            表示一个事件处理方法
+            </summary>
+            <typeparam name="TSender">事件源的类型</typeparam>
+            <typeparam name="TArgs">事件参数的类型</typeparam>
+            <param name="sender">事件源</param>
+            <param name="args">事件参数</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.WeakEvents.WeakEvent`2">
+             <summary>
+             弱事件
+             </summary>
+             <typeparam name="TSender">事件源类型</typeparam>
+             <typeparam name="TArgs">事件数据类型</typeparam>
+             <remarks>
+             <para>
+             保存订阅者的弱引用，使订阅者在订阅期间可被回收。
+             </para>
+             <para>
+             对于动态创建的委托，如表达式树、动态方法等，若绑定了目标实例，
+             将无法作为 <see cref="T:Nebulae.RimWorld.WeakEvents.WeakEvent`2"/> 的处理器。
+             </para>
+             <para>
+             <b>该<see cref="T:Nebulae.RimWorld.WeakEvents.WeakEvent`2"/> 中的所有公共成员都是线程安全的。</b>
+             </para>
+             </remarks>
+             <example>
+             <![CDATA[
+                private WeakEvent<object, EventArgs> _exampleEvent = new WeakEvent<object, EventArgs>();
+            
+                public event EventHandler ExampleEvent
+                {
+                    add { _exampleEvent.Subscribe(value); }
+                    remove { _exampleEvent.Unsubscribe(value); }
+                 }
+            
+                public event EventHandler<object, EventArgs> ExampleEvent2
+                {
+                    add { _exampleEvent += value; }
+                    remove { _exampleEvent -= value; }
+                 }
+             ]]>
+             </example>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.WeakEvents.WeakEvent`2"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.Invoke(`0,`1)">
+            <summary>
+            调用所有事件处理器
+            </summary>
+            <param name="sender">事件源</param>
+            <param name="args">事件参数</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.Subscribe(Nebulae.RimWorld.WeakEvents.EventHandler{`0,`1})">
+            <summary>
+            订阅事件处理器
+            </summary>
+            <param name="handler">要订阅的处理器</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.Unsubscribe(Nebulae.RimWorld.WeakEvents.EventHandler{`0,`1})">
+            <summary>
+            取消订阅事件处理器
+            </summary>
+            <param name="handler">要取消订阅的处理器</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.Prepare">
+            <summary>
+            预先构建事件处理器调用列表缓存
+            </summary>
+            <remarks>
+            当订阅状态发生变化后，调用列表缓存会失效，
+            若期间未调用 <see cref="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.Prepare"/>，
+            将在下次调用 <see cref="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.Invoke(`0,`1)"/> 时重新构建。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.Purge">
+            <summary>
+            移除所有目标对象已被回收的事件处理器
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.op_Addition(Nebulae.RimWorld.WeakEvents.WeakEvent{`0,`1},Nebulae.RimWorld.WeakEvents.EventHandler{`0,`1})">
+            <summary>
+            添加事件处理器
+            </summary>
+            <param name="event">目标弱事件</param>
+            <param name="handler">要添加的处理器</param>
+            <returns>添加处理器后的 <paramref name="event"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvents.WeakEvent`2.op_Subtraction(Nebulae.RimWorld.WeakEvents.WeakEvent{`0,`1},Nebulae.RimWorld.WeakEvents.EventHandler{`0,`1})">
+            <summary>
+            移除事件处理器
+            </summary>
+            <param name="event">目标弱事件</param>
+            <param name="handler">要移除的处理器</param>
+            <returns>移除处理器后的 <paramref name="event"/>。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Presentation.Core.Properties.ValidateValueCallback`1">
+            <summary>
+            表示一个验证要设置给依赖属性的值的方法
+            </summary>
+            <typeparam name="T">要验证的值的类型</typeparam>
+            <param name="value">要验证的值</param>
+            <remarks>当 <paramref name="value"/> 无效时，应直接抛出包含无效原因的异常。</remarks>
+        </member>
+        <member name="T:Nebulae.Presentation.Core.Singleton`1">
+            <summary>
+            表示一个独一无二的对象
+            </summary>
+            <typeparam name="T">对象类型</typeparam>
+            <remarks>派生自 <see cref="T:Nebulae.Presentation.Core.Singleton`1"/> 的类型需要在创建实例后调用 <see cref="M:Nebulae.Presentation.Core.Singleton`1.TryRegister(`0)"/> 注册创建的实例。</remarks>
+        </member>
+        <member name="F:Nebulae.Presentation.Core.Singleton`1.Id">
+            <summary>
+            <typeparamref name="T"/> 的唯一标识
+            </summary>
+            <remarks>在并发访问情境下，该值可能并不连续，但一定是递增且唯一的。</remarks>
+        </member>
+        <member name="F:Nebulae.Presentation.Core.Singleton`1.Name">
+            <summary>
+            <typeparamref name="T"/> 的名称
+            </summary>
+        </member>
+        <member name="F:Nebulae.Presentation.Core.Singleton`1.OwnerType">
+            <summary>
+            拥有该 <typeparamref name="T"/> 的类型
+            </summary>
+        </member>
+        <member name="P:Nebulae.Presentation.Core.Singleton`1.Count">
+            <summary>
+            获取已创建的 <typeparamref name="T"/> 的数量
+            </summary>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.#ctor(System.String,System.Type)">
+            <summary>
+            为 <see cref="T:Nebulae.Presentation.Core.Singleton`1"/> 派生类实现基本初始化
+            </summary>
+            <param name="name">对象名称</param>
+            <param name="ownerType">拥有对象的类型</param>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.Exist(System.String,System.Type)">
+            <summary>
+            判断符合要求的对象是否已经存在
+            </summary>
+            <param name="name">对象名</param>
+            <param name="ownerType">拥有对象的类型</param>
+            <returns>若存在符合要求的对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.TryGet(System.String,System.Type,`0@)">
+            <summary>
+            尝试获取符合要求的对象
+            </summary>
+            <param name="name">对象名</param>
+            <param name="ownerType">拥有对象的类型</param>
+            <param name="singleton">符合要求的对象</param>
+            <returns>若存在符合要求的对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.Equals(System.Object)">
+            <summary>
+            判断指定对象是否等于当前对象
+            </summary>
+            <param name="obj">要比较的对象</param>
+            <returns>若指定的对象等于当前对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.Equals(Nebulae.Presentation.Core.Singleton{`0})">
+            <summary>
+            判断指定对象是否等于当前对象
+            </summary>
+            <param name="other">要比较的对象</param>
+            <returns>若指定的对象等于当前对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.GetHashCode">
+            <summary>
+            获取当前对象的哈希代码
+            </summary>
+            <returns>当前对象的哈希代码。</returns>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.ToString">
+            <summary>
+            获取表示当前对象的字符串
+            </summary>
+            <returns>表示当前对象的字符串。</returns>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.TryRegister(`0)">
+            <summary>
+            尝试将 <typeparamref name="T"/> 注册到全局注册表
+            </summary>
+            <param name="singleton">要注册的 <typeparamref name="T"/></param>
+            <returns>若注册成功，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+            <remarks><b>该方法是线程安全的。</b></remarks>
+        </member>
+        <member name="T:Nebulae.Presentation.Core.Singleton`1.Key">
+            <summary>
+            <see cref="T:Nebulae.Presentation.Core.Singleton`1"/> 的标识
+            </summary>
+            <remarks>
+            初始化 <see cref="T:Nebulae.Presentation.Core.Singleton`1.Key"/> 的新实例
+            </remarks>
+            <param name="name">对象名</param>
+            <param name="ownerType">拥有对象的类型</param>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.Key.#ctor(System.String,System.Type)">
+            <summary>
+            <see cref="T:Nebulae.Presentation.Core.Singleton`1"/> 的标识
+            </summary>
+            <remarks>
+            初始化 <see cref="T:Nebulae.Presentation.Core.Singleton`1.Key"/> 的新实例
+            </remarks>
+            <param name="name">对象名</param>
+            <param name="ownerType">拥有对象的类型</param>
+        </member>
+        <member name="F:Nebulae.Presentation.Core.Singleton`1.Key.Name">
+            <summary>
+            对象名称
+            </summary>
+        </member>
+        <member name="F:Nebulae.Presentation.Core.Singleton`1.Key.OwnerType">
+            <summary>
+            拥有对象的类型
+            </summary>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.Key.Equals(System.Object)">
+            <summary>
+            判断指定对象是否等于当前对象
+            </summary>
+            <param name="obj">要与当前对象进行比较的对象</param>
+            <returns>若指定的对象等于当前对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.Key.Equals(Nebulae.Presentation.Core.Singleton{`0}.Key)">
+            <summary>
+            判断指定对象是否等于当前对象
+            </summary>
+            <param name="other">要与当前对象进行比较的对象</param>
+            <returns>若指定的对象等于当前对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.Key.GetHashCode">
+            <summary>
+            获取实例的哈希代码
+            </summary>
+            <returns>该实例的哈希代码。</returns>
+        </member>
+        <member name="M:Nebulae.Presentation.Core.Singleton`1.Key.ToString">
+            <summary>
+            获取表示当前对象的字符串
+            </summary>
+            <returns>表示当前对象的字符串。</returns>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute">
+            <summary>
+            指明参数捕获指定参数传递的表达式作为字符串
+            </summary>
+        </member>
+        <member name="M:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute.#ctor(System.String)">
+            <summary>
+            初始化 <see cref="T:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute"/> 的新实例
+            </summary>
+            <param name="parameterName">目标参数的名称</param>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.CallerArgumentExpressionAttribute.ParameterName">
+            <summary>
+            获取目标参数的名称
+            </summary>
+        </member>
+    </members>
+</doc>

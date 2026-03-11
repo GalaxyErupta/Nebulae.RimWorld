@@ -1,0 +1,3866 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Nebulae.RimWorld.UI</name>
+    </assembly>
+    <members>
+        <member name="T:Nebulae.RimWorld.UI.Automation.BooleanSettingEntryAttribute">
+            <summary>
+            标记成员为 <see cref="T:System.Boolean"/> 类型的设置条目
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Automation.BooleanSettingEntryAttribute.Name">
+            <summary>
+            条目名称
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Automation.ContainsTooltipAttribute">
+            <summary>
+            标记设置条目拥有提示框
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Automation.NumberSettingEntryAttribute">
+            <summary>
+            标记成员为数值类型的设置条目
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Automation.NumberSettingEntryAttribute.DecimalPartDigit">
+            <summary>
+            小数部分的位数
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Automation.NumberSettingEntryAttribute.DisplayAsPercent">
+            <summary>
+            以百分数形式显示数值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Automation.NumberSettingEntryAttribute.MaxValue">
+            <summary>
+            最大值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Automation.NumberSettingEntryAttribute.MinValue">
+            <summary>
+            最小值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Automation.NumberSettingEntryAttribute.Name">
+            <summary>
+            条目名称
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Automation.NumberSettingEntryAttribute.SliderStep">
+            <summary>
+            最小的相邻可选值的差值
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Automation.NumberSettingEntryAttribute.#ctor(System.Single,System.Single)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Automation.NumberSettingEntryAttribute"/> 的新实例
+            </summary>
+            <param name="min">条目的最小值</param>
+            <param name="max">条目的最大值</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Automation.StandardTranslationKeyAttribute">
+            <summary>
+            标记设置类拥有统一的翻译 Key
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Automation.StandardTranslationKeyAttribute.AllContainTooltip">
+            <summary>
+            所有条目带有提示框
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Automation.StandardTranslationKeyAttribute.Key">
+            <summary>
+            统一的翻译键
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Automation.StandardTranslationKeyAttribute.#ctor(System.String,System.Boolean)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Automation.StandardTranslationKeyAttribute"/> 的新实例
+            </summary>
+            <param name="key">翻译键</param>
+            <param name="allContainTooltip">所有条目拥有提示框</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.HorizontalAlignment">
+            <summary>
+            指示控件在分配的空间的水平方向上的对齐方式
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.HorizontalAlignment.Left">
+            <summary>
+            与分配空间的左侧对齐
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.HorizontalAlignment.Right">
+            <summary>
+            与分配空间的右侧对齐
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.HorizontalAlignment.Center">
+            <summary>
+            与分配空间的中央对齐
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.HorizontalAlignment.Stretch">
+            <summary>
+            拉伸以填充分配空间的水平方向
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.VerticalAlignment">
+            <summary>
+            指示控件在分配的空间的垂直方向上的对齐方式
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.VerticalAlignment.Top">
+            <summary>
+            与分配空间的顶部对齐
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.VerticalAlignment.Bottom">
+            <summary>
+            与分配空间的底部对齐
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.VerticalAlignment.Center">
+            <summary>
+            与分配空间的中部对齐
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.VerticalAlignment.Stretch">
+            <summary>
+            拉伸以填充分配空间的垂直方向
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Border">
+            <summary>
+            边框控件，用于装饰控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Border.Background">
+            <summary>
+            背景画刷
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Border.BorderBrush">
+            <summary>
+            边框画刷
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Border.BorderThickness">
+            <summary>
+            获取或设置边框粗细
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Border.Content">
+            <summary>
+            内容控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Border.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Border"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Border.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Border.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Border.EnumerateLogicalChildren">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Border.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Border.SegmentCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Button">
+            <summary>
+            按钮控件
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Button.DefaultMouseOverBackground">
+            <summary>
+            默认的光标位于按钮上方时的按钮背景
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Button.DefaultNormalBackground">
+            <summary>
+            默认的一般状态下的按钮背景
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Button.DefaultPressedBackground">
+            <summary>
+            默认的按钮被按下时的按钮背景
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Button.DistructiveButtonComposition">
+            <summary>
+            破坏性按钮的默认混合色
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Button.CompositionColor">
+            <summary>
+            按钮激活时，按钮材质的混合色
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Button.IsTextureAtlas">
+            <summary>
+            按钮材质是否为纹理图集（图像精灵）
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Button.MouseOverBackground">
+            <summary>
+            光标位于按钮上方时的按钮背景
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Button.NormalBackground">
+            <summary>
+            一般状态下的按钮背景
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Button.PressedBackground">
+            <summary>
+            按钮被按下时的按钮背景
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Button.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Button"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Button.DrawButton(Nebulae.RimWorld.UI.Controls.ButtonStatus)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.ButtonStatus">
+            <summary>
+            按钮的 UI 状态
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ButtonStatus.Normal">
+            <summary>
+            正常状态
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ButtonStatus.Disabled">
+            <summary>
+            禁止状态
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ButtonStatus.Hovered">
+            <summary>
+            高亮状态
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ButtonStatus.Pressed">
+            <summary>
+            按下状态
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.ButtonBase">
+            <summary>
+            所有按钮控件的基类，定义了其共同特性
+            </summary>
+        </member>
+        <member name="E:Nebulae.RimWorld.UI.Controls.ButtonBase.Clicked">
+            <summary>
+            单击按钮时发生的弱事件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ButtonBase.CursorOverSound">
+            <summary>
+            当光标位于按钮上方时播放的音效
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ButtonBase.ClickSound">
+            <summary>
+            单击按钮时触发的声音
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ButtonBase.FontSize">
+            <summary>
+            获取或设置字体大小
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ButtonBase.FontSizeProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.ButtonBase.FontSize"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ButtonBase.PlayCursorOverSound">
+            <summary>
+            当光标位于按钮上方时是否播放音效
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ButtonBase.Text">
+            <summary>
+            按钮的文本
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ButtonBase.#ctor">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.UI.Controls.ButtonBase"/> 派生类实现基本初始化
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ButtonBase.DrawButton(Nebulae.RimWorld.UI.Controls.ButtonStatus)">
+            <summary>
+            绘制按钮
+            </summary>
+            <param name="status">按钮状态</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ButtonBase.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ButtonBase.OnClick">
+            <summary>
+            按钮被单击时执行的方法
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ButtonBase.OnCursorEnter">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.CheckBox">
+            <summary>
+            复选框控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.CheckBox.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.CheckBox"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.CheckBox.OnClick">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.DebugContent">
+            <summary>
+            调试内容
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.DebugContent.All">
+            <summary>
+            绘制所有预设内容
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.DebugContent.Empty">
+            <summary>
+            不绘制内容
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.DebugContent.Buttons">
+            <summary>
+            绘制调试按钮
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.DebugContent.ContentRect">
+            <summary>
+            绘制 <see cref="F:Nebulae.RimWorld.UI.Controls.Control.ContentRect"/>
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.DebugContent.ControlRect">
+            <summary>
+            绘制 <see cref="F:Nebulae.RimWorld.UI.Controls.Control.ControlRect"/>
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.DebugContent.DesiredRect">
+            <summary>
+            绘制 <see cref="F:Nebulae.RimWorld.UI.Controls.Control.DesiredRect"/>
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.DebugContent.RenderRect">
+            <summary>
+            绘制 <see cref="F:Nebulae.RimWorld.UI.Controls.Control.RenderRect"/>
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Control">
+            <summary>
+            所有控件的基类，定义了控件的共同特性
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.ContentRect">
+            <summary>
+            控件呈现内容的可见区域
+            </summary>
+            <remarks>使用前需保证已调用过 <see cref="M:Nebulae.RimWorld.UI.Controls.Control.Segment(UnityEngine.Rect)"/>。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.ContentSize">
+            <summary>
+            控件呈现内容的可见尺寸
+            </summary>
+            <remarks>使用前需保证已调用过 <see cref="M:Nebulae.RimWorld.UI.Controls.Control.Segment(UnityEngine.Rect)"/>。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.ControlRect">
+            <summary>
+            控件响应用户交互的区域
+            </summary>
+            <remarks>使用前需保证已调用过 <see cref="M:Nebulae.RimWorld.UI.Controls.Control.Segment(UnityEngine.Rect)"/>。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.ControlSize">
+            <summary>
+            控件响应用户交互的尺寸
+            </summary>
+            <remarks>使用前需保证已调用过 <see cref="M:Nebulae.RimWorld.UI.Controls.Control.Segment(UnityEngine.Rect)"/>。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.DesiredRect">
+            <summary>
+            控件需要占用的布局区域
+            </summary>
+            <remarks>使用前需保证已调用过 <see cref="M:Nebulae.RimWorld.UI.Controls.Control.Arrange(UnityEngine.Rect)"/>。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.DesiredSize">
+            <summary>
+            控件需要占用的布局尺寸
+            </summary>
+            <remarks>使用前需保证已调用过 <see cref="M:Nebulae.RimWorld.UI.Controls.Control.Measure(Nebulae.RimWorld.UI.Controls.Size)"/>。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.RenderRect">
+            <summary>
+            计算的将要绘制的区域
+            </summary>
+            <remarks>使用前需保证已调用过 <see cref="M:Nebulae.RimWorld.UI.Controls.Control.Arrange(UnityEngine.Rect)"/>。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.RenderSize">
+            <summary>
+            计算的将要绘制的尺寸
+            </summary>
+            <remarks>使用前需保证已调用过 <see cref="M:Nebulae.RimWorld.UI.Controls.Control.Measure(Nebulae.RimWorld.UI.Controls.Size)"/>。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.IsChild">
+            <summary>
+            控件是否为其他控件的逻辑子控件
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.Parent">
+            <summary>
+            控件的父控件
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.Rank">
+            <summary>
+            控件在逻辑树中的层次
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsCursorOver">
+            <summary>
+            光标是否位于控件上方
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsDragging">
+            <summary>
+            控件是否正在被拖动
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsDragOwer">
+            <summary>
+            正在拖动的控件是否正在该控件上方
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsPressing">
+            <summary>
+            光标是否在控件上方按下
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsArrangeValid">
+            <summary>
+            控件布局是否有效
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsDraggable">
+            <summary>
+            控件是否可拖动
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsEnabled">
+            <summary>
+            是否在界面中启用该控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsHitTestVisible">
+            <summary>
+            控件是否能够交互
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsIndependent">
+            <summary>
+            控件是否独立于 <see cref="P:Nebulae.RimWorld.UI.Controls.Control.LayoutManager"/>
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsMeasureValid">
+            <summary>
+            控件度量是否有效
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.IsSegmentValid">
+            <summary>
+            控件分割是否有效
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.LayoutManager">
+            <summary>
+            控件的布局管理器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.LogicalChildren">
+            <summary>
+            控件的所有逻辑子控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.Margin">
+            <summary>
+            获取或设置控件的外部边距
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.MarginProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Control.Margin"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.Name">
+            <summary>
+            控件名称
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.Opacity">
+            <summary>
+            获取或设置控件的不透明度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.OpacityProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Control.Opacity"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.Owner">
+            <summary>
+            负责呈现控件的窗口
+            </summary>
+            <remarks>当 <see cref="P:Nebulae.RimWorld.UI.Controls.Control.IsIndependent"/> 为 <see langword="true"/> 时必定为 <see langword="null"/>。</remarks>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.Padding">
+            <summary>
+            获取或设置控件内容的内部边距
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.PaddingProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Control.Padding"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.ShowTooltip">
+            <summary>
+            光标悬浮于控件上时是否显示提示框
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.Tooltip">
+            <summary>
+            提示框文字
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Control.Visibility">
+            <summary>
+            获取或设置控件的显示状态
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Control.VisibilityProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Control.Visibility"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.Arrange(UnityEngine.Rect)">
+            <summary>
+            计算控件需要占用的布局区域
+            </summary>
+            <param name="availableRect">分配给控件的区域</param>
+            <returns>控件需要占用的布局区域。</returns>
+            <remarks>需要保证调用过 <see cref="M:Nebulae.RimWorld.UI.Controls.Control.Measure(Nebulae.RimWorld.UI.Controls.Size)"/>。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.DebugDraw(Nebulae.RimWorld.UI.Controls.DebugContent)">
+            <summary>
+            绘制调试内容
+            </summary>
+            <param name="content">要绘制的调试内容</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.Draw">
+            <summary>
+            使用当前计算的布局信息绘制控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.GetParent">
+            <summary>
+            获取控件的父控件
+            </summary>
+            <returns>控件的父控件。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.InvalidateArrange">
+            <summary>
+            无效化控件排布
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.InvalidateMeasure">
+            <summary>
+            无效化控件度量
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.InvalidateSegment">
+            <summary>
+            无效化控件分割
+            </summary>
+            <remarks>将会影响 <see cref="F:Nebulae.RimWorld.UI.Controls.Control.ContentRect"/> 和 <see cref="F:Nebulae.RimWorld.UI.Controls.Control.ControlRect"/> 及其对应的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/>。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.Measure(Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            计算控件需要占用的布局尺寸
+            </summary>
+            <param name="availableSize">分配给控件的可用空间</param>
+            <returns>控件需要占用的布局尺寸。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.Segment(UnityEngine.Rect)">
+            <summary>
+            计算该控件呈现内容的可见区域
+            </summary>
+            <param name="visiableRect">允许控件显示的区域</param>
+            <returns>该控件呈现内容的可见区域。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.SetParent(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            设置控件的父控件
+            </summary>
+            <param name="parent">设置给控件的父控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.SetParentSilently(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            设置当前控件的父控件
+            </summary>
+            <param name="parent">设置给控件的父控件</param>
+            <remarks>这个方法应只用于初始化控件。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.ToString">
+            <summary>
+            获取该控件的字符串表示形式
+            </summary>
+            <returns>该控件的字符串表示形式.</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.ArrangeCore(UnityEngine.Rect)">
+            <summary>
+            计算呈现控件内容需要的区域
+            </summary>
+            <param name="availableRect">允许排布的区域</param>
+            <returns>呈现控件内容需要的区域。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.DrawCore">
+            <summary>
+            绘制控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.DrawInnerControlRect">
+            <summary>
+            绘制控件内部不是由 <see cref="T:Nebulae.RimWorld.UI.Controls.Control"/> 控制的可交互区域边界
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.EnumerateLogicalChildren">
+            <summary>
+            获取逻辑子控件
+            </summary>
+            <returns>与该控件直接关联的逻辑子控件。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.HitTestCore(UnityEngine.Rect)">
+            <summary>
+            计算控件响应用户交互的区域
+            </summary>
+            <param name="contentRect">控件呈现内容的可见区域</param>
+            <returns>控件响应用户交互的区域。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            计算呈现控件内容需要的尺寸
+            </summary>
+            <param name="availableSize">分配给控件的可用空间</param>
+            <returns>呈现控件内容需要的尺寸。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.SegmentCore(UnityEngine.Rect)">
+            <summary>
+            计算该控件呈现内容的可见区域
+            </summary>
+            <param name="visiableRect">允许控件显示的区域</param>
+            <returns>该控件呈现内容的可见区域。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnCursorEnter">
+            <summary>
+            当光标进入控件区域时执行的方法
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnCursorLeave">
+            <summary>
+            当光标离开控件区域时执行的方法
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnDragging(UnityEngine.Vector2)">
+            <summary>
+            当控件正在被拖动时执行的方法
+            </summary>
+            <param name="cursorPos">光标的坐标（和窗口在同一坐标系）</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnDragOver(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            当拖动的控件在此控件上方时执行的方法
+            </summary>
+            <param name="draggingControl">正在拖动的控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnDragStart">
+            <summary>
+            当控件开始被拖动时执行的方法
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnDragStop">
+            <summary>
+            当控件停止被拖动时执行的方法
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnDrop(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            当正在拖动的控件在此控件内被放下时执行的方法
+            </summary>
+            <param name="droppedControl">被放下的控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnIsEnabledChanged(System.Boolean)">
+            <summary>
+            当 <see cref="P:Nebulae.RimWorld.UI.Controls.Control.IsEnabled"/> 变化时执行的方法
+            </summary>
+            <param name="isEnabled">是否在界面中启用该控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnMouseButtonDown(UnityEngine.UIElements.MouseButton)">
+            <summary>
+            当鼠标按键被按下时执行的方法
+            </summary>
+            <param name="button">按下的按钮</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnMouseButtonPressing(UnityEngine.UIElements.MouseButton)">
+            <summary>
+            当鼠标按键正被按下时执行的方法
+            </summary>
+            <param name="button">按下的按钮</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnMouseButtonUp(UnityEngine.UIElements.MouseButton)">
+            <summary>
+            当鼠标按键被释放时执行的方法
+            </summary>
+            <param name="button">释放的按钮</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Control.OnPropertyChanged(Nebulae.RimWorld.UI.Data.DependencyPropertyChangedEventArgs)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.ControlRelation">
+            <summary>
+            对象与控件布局的关系
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ControlRelation.None">
+            <summary>
+            无标记
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ControlRelation.Arrange">
+            <summary>
+            与控件排布关联
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ControlRelation.Measure">
+            <summary>
+            与控件度量关联
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.UI.Controls.Control"/> 的依赖属性的元数据
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata.Relation">
+            <summary>
+            依赖属性与控件的关系
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata.#ctor(System.Object,Nebulae.RimWorld.UI.Controls.ControlRelation)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata"/> 的新实例
+            </summary>
+            <param name="defaultValue">属性默认值</param>
+            <param name="flag">依赖属性与控件的关系</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata.#ctor(System.Object,Nebulae.RimWorld.UI.Data.PropertyChangedCallback,Nebulae.RimWorld.UI.Controls.ControlRelation)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata"/> 的新实例
+            </summary>
+            <param name="defaultValue">属性默认值</param>
+            <param name="propertyChangedCallback">属性更改回调函数</param>
+            <param name="flags">属性的特殊标记</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata.#ctor(System.Object,Nebulae.RimWorld.UI.Data.CoerceValueCallback,Nebulae.RimWorld.UI.Controls.ControlRelation)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata"/> 的新实例
+            </summary>
+            <param name="defaultValue">属性默认值</param>
+            <param name="coerceValueCallback">强制转换回调函数</param>
+            <param name="flags">属性的特殊标记</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata.#ctor(System.Object,Nebulae.RimWorld.UI.Data.CoerceValueCallback,Nebulae.RimWorld.UI.Data.PropertyChangedCallback,Nebulae.RimWorld.UI.Controls.ControlRelation)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.ControlPropertyMetadata"/> 的新实例
+            </summary>
+            <param name="defaultValue">属性默认值</param>
+            <param name="coerceValueCallback">强制转换回调函数</param>
+            <param name="propertyChangedCallback">属性更改回调函数</param>
+            <param name="flags">属性的特殊标记</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Expander">
+            <summary>
+            拓展器控件
+            </summary>
+        </member>
+        <member name="E:Nebulae.RimWorld.UI.Controls.Expander.Collapsed">
+            <summary>
+            收起拓展内容时发生的弱事件
+            </summary>
+        </member>
+        <member name="E:Nebulae.RimWorld.UI.Controls.Expander.Expanded">
+            <summary>
+            展开拓展内容时发生的弱事件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Expander.Content">
+            <summary>
+            内容控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Expander.IsExpanded">
+            <summary>
+            内容是否可见
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Expander.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Expander"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Expander.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Expander.DrawButton(Nebulae.RimWorld.UI.Controls.ButtonStatus)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Expander.DrawInnerControlRect">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Expander.EnumerateLogicalChildren">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Expander.HitTestCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Expander.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Expander.SegmentCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.FocusableControl">
+            <summary>
+            可手动获取焦点的控件的基类，定义了其共同行为
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.FocusableControl.AssociatedWindow">
+            <summary>
+            该控件关联的窗口
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.FocusableControl.IsFocusing">
+            <summary>
+            控件是否已经获取焦点
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.FocusableControl.#ctor">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.UI.Controls.FocusableControl"/> 派生类实现基本初始化
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.FocusableControl.ForceFocus">
+            <summary>
+            强制获取焦点
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.FocusableControl.GetFocus">
+            <summary>
+            使控件获取焦点
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.FocusableControl.LostFocus">
+            <summary>
+            使控件丢失焦点
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.FocusableControl.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.FocusableControl.DrawControl">
+            <summary>
+            绘制可焦聚的控件
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.FrameworkControl">
+            <summary>
+            可设置更多布局属性的控件的基类，定义了其共同特性
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.FrameworkControl.Height">
+            <summary>
+            获取或设置控件高度
+            </summary>
+            <remarks>当值小于等于 1 时代表占用可用空间的高度的百分比。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.FrameworkControl.HeightProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.FrameworkControl.Height"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.FrameworkControl.HorizontalAlignment">
+            <summary>
+            获取或设置控件水平对齐方式
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.FrameworkControl.HorizontalAlignmentProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.FrameworkControl.HorizontalAlignment"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.FrameworkControl.VerticalAlignment">
+            <summary>
+            获取或设置控件垂直对齐方式
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.FrameworkControl.VerticalAlignmentProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.FrameworkControl.VerticalAlignment"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.FrameworkControl.Width">
+            <summary>
+            获取或设置
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.FrameworkControl.WidthProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.FrameworkControl.Width"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.FrameworkControl.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.FrameworkControl.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Geomerties.Line">
+            <summary>
+            线条图案
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Geomerties.Line.Color">
+            <summary>
+            线条的颜色
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Geomerties.Line.Thickness">
+            <summary>
+            获取或设置线条的粗细
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Geomerties.Line.ThicknessProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Geomerties.Line.Thickness"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Geomerties.Line.Orientation">
+            <summary>
+            获取或设置线条的方向
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Geomerties.Line.OrientationProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Geomerties.Line.Orientation"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Geomerties.Line.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Geomerties.Line"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Geomerties.Line.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Geomerties.Line.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Geomerties.Rectangle">
+            <summary>
+            矩形图案
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Geomerties.Rectangle.BorderColor">
+            <summary>
+            边框颜色
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Geomerties.Rectangle.BorderThickness">
+            <summary>
+            边框粗细
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Geomerties.Rectangle.FillColor">
+            <summary>
+            填充颜色
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Geomerties.Rectangle.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Geomerties.Rectangle"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Geomerties.Rectangle.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.IconButton">
+            <summary>
+            图标按钮
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.IconButton.DefaultIconSize">
+            <summary>
+            默认的图标尺寸
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.IconButton.CloseButtonCompositionColor">
+            <summary>
+            关闭按钮的混合色
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.IconButton.CompositionColor">
+            <summary>
+            按钮激活时，按钮材质的混合色
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.IconButton.Icon">
+            <summary>
+            按钮当前显示的图标
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.IconButton.IconSize">
+            <summary>
+            获取或设置图标的尺寸
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.IconButton.IconSizeProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.IconButton.IconSize"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.IconButton.IconHighlightable">
+            <summary>
+            按钮的图标是否可高亮
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.IconButton.ReverseContent">
+            <summary>
+            是否翻转图标和文字的位置
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.IconButton.SeparateContent">
+            <summary>
+            是否拆分图标为文字
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.IconButton.IconHitOnly">
+            <summary>
+            指示按钮是否只有图标可交互
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.IconButton.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.IconButton"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.IconButton.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.IconButton.DrawBackground(Nebulae.RimWorld.UI.Controls.ButtonStatus)">
+            <summary>
+            绘制按钮背景
+            </summary>
+            <param name="status">按钮状态</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.IconButton.DrawButton(Nebulae.RimWorld.UI.Controls.ButtonStatus)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.IconButton.HitTestCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.IconButton.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.IconButton.ContentStatus">
+            <summary>
+            按钮内容的状态
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.IconButton.ContentStatus.None">
+            <summary>
+            按钮没有设置内容
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.IconButton.ContentStatus.IconSetted">
+            <summary>
+            按钮设置了图标
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.IconButton.ContentStatus.TextSetted">
+            <summary>
+            按钮设置了文字
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.IconButton.ContentStatus.FullSetted">
+            <summary>
+            按钮设置了图标和文字
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.ImageView">
+            <summary>
+            图片控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ImageView.CompositionColor">
+            <summary>
+            图片混合色
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ImageView.ImageSource">
+            <summary>
+            获取或设置图片源
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ImageView.ImageSourceProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.ImageView.ImageSource"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ImageView.ScaleMode">
+            <summary>
+            获取或设置图片缩放模式
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ImageView.ScaleModeProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.ImageView.ScaleMode"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ImageView.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.ImageView"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ImageView.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ImageView.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Label">
+            <summary>
+            标签控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Label.Anchor">
+            <summary>
+            获取或设置文本锚点
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Label.FontSize">
+            <summary>
+            获取或设置字体大小
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Label.FontSizeProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Label.FontSize"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Label.Text">
+            <summary>
+            获取或设置标签文本
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Label.TextProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Label.Text"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Label.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Label"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Label.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Label.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Label.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.LayoutManager">
+            <summary>
+            布局管理器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.LayoutManager.DebugContent">
+            <summary>
+            要绘制的调试内容
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.LayoutManager.DebugDrawButtons">
+            <summary>
+            是否绘制调试用按钮
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.LayoutManager.DebugDrawContentRect">
+            <summary>
+            是否绘制控件可见区域
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.LayoutManager.DebugDrawDesiredRect">
+            <summary>
+            是否绘制控件布局区域
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.LayoutManager.DebugDrawHitTestRect">
+            <summary>
+            是否绘制可交互区域
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.LayoutManager.DebugDrawRenderRect">
+            <summary>
+            是否绘制控件绘制区域
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.LayoutManager.Owner">
+            <summary>
+            拥有该控件管理器的窗口
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.LayoutManager.Root">
+            <summary>
+            获取或设置根控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.#ctor(Verse.Window)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.LayoutManager"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.Draw(UnityEngine.Rect)">
+            <summary>
+            绘制控件
+            </summary>
+            <param name="clientRect">窗口的客户区</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.DrawWindowDebugButtons(UnityEngine.Rect)">
+            <summary>
+            绘制窗口调试按钮
+            </summary>
+            <param name="nonClientRect">窗口的非客户区</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.InvalidateArrange(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            无效化控件排布
+            </summary>
+            <param name="control">排布被无效化的控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.InvalidateLayout">
+            <summary>
+            无效化控件布局
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.InvalidateMeasure(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            无效化控件度量
+            </summary>
+            <param name="control">度量被无效化的控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.InvalidateSegment(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            无效化控件分割
+            </summary>
+            <param name="control">分割被无效化的控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.IsArrangeValid(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            判断控件排布是否有效
+            </summary>
+            <param name="control">要判断排布是否有效的控件</param>
+            <returns>控件排布是否有效。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.IsMeasureValid(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            判断控件度量是否有效
+            </summary>
+            <param name="control">要判断度量是否有效的控件</param>
+            <returns>控件度量是否有效。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.LayoutManager.IsSegmentValid(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            判断控件分割是否有效
+            </summary>
+            <param name="control">要判断分割是否有效的控件</param>
+            <returns>控件分割是否有效。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.NumberBox">
+            <summary>
+            专用于输入数字的文本框控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.NumberBox.DecimalPartDigit">
+            <summary>
+            小数点后最大位数
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.NumberBox.DisplayAsPercent">
+            <summary>
+            以百分比形式呈现数值
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.NumberBox.FontSize">
+            <summary>
+            获取或设置字体大小
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.NumberBox.FontSizeProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.NumberBox.FontSize"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.NumberBox.IsReadOnly">
+            <summary>
+            用户是否可编辑文字内容
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.NumberBox.Maximum">
+            <summary>
+            数字的最大值
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.NumberBox.Minimum">
+            <summary>
+            数字的最小值
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.NumberBox.Value">
+            <summary>
+            获取或设置输入数字的当前值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.NumberBox.ValueProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.NumberBox.Value"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.NumberBox.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.NumberBox"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.NumberBox.DrawControl">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.Grid">
+            <summary>
+            将控件排布在设定好的格子内的面板
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.Remain">
+            <summary>
+            表示单元格剩余尺寸
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.Grid.ColumnCount">
+            <summary>
+            列数
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.Grid.RowCount">
+            <summary>
+            行数
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Grid.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.Grid"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Grid.Set(Nebulae.RimWorld.UI.Controls.Control[])">
+            <summary>
+            清除面板并重新设置面板中的控件
+            </summary>
+            <param name="controls">要添加的控件</param>
+            <remarks>
+            必须保证输入的结构能够匹配设置的行数和列数，否则会引发未知的行为。
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Grid.SetSize(System.Single[],System.Single[])">
+            <summary>
+            设置方格的尺寸
+            </summary>
+            <param name="columnWidths">每列的宽度</param>
+            <param name="rowHeights">每行的高度</param>
+            <returns>该面板控件</returns>
+            <exception cref="T:System.ArgumentException">当行或列的数量小于 1，<see cref="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.Remain"/> 多于一个或尺寸为负时发生。</exception>
+            <remarks>
+            通过此方法设置面板的行数与列数。<para/>
+            行或列的数量不能小于 1。<para/>
+            使用 <see cref="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.Remain"/> 自动剩余尺寸，一行或一列中只能有一个 <see cref="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.Remain"/> 尺寸。<para/>
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Grid.ArrangeOverride(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Grid.MeasureOverride(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo">
+            <summary>
+            控件所在单元的信息
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.Column">
+            <summary>
+            单元所在列
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.ColumnSpan">
+            <summary>
+            单元跨越的列总数
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.Height">
+            <summary>
+            单元的高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.Row">
+            <summary>
+            单元所在行
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.RowSpan">
+            <summary>
+            单元跨越的行总数
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.Width">
+            <summary>
+            单元的宽度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.X">
+            <summary>
+            单元相对于网格左上角的 X 坐标
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.Y">
+            <summary>
+            单元相对于网格左上角的 Y 坐标
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.Rect">
+            <summary>
+            单元所在区域
+            </summary>
+            <remarks>坐标相对于网格左上角。</remarks>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.Size">
+            <summary>
+            单元的大小
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo"/> 的新实例
+            </summary>
+            <param name="row">单元所在行</param>
+            <param name="column">单元所在列</param>
+            <param name="rowSpan">单元跨越的行总数</param>
+            <param name="columnSpan">单元跨越的列总数</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo.#ctor(Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo)">
+            <summary>
+            初始化仅继承所占用行列的信息的 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo"/> 的新实例
+            </summary>
+            <param name="info">将被继承信息的 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.Grid.UnitInfo"/> 实例</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.Orientation">
+            <summary>
+            指定控件的布局方向
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Orientation.Horizontal">
+            <summary>
+            布局方向为水平方向
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Orientation.Vertical">
+            <summary>
+            布局方向为垂直方向
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.Panel">
+            <summary>
+            面板控件的基类，定义了其共同特性
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.Panel.Children">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.Panel"/> 包含的子控件
+            </summary>
+            <remarks>对于 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.Grid"/>，部分项可能为 <see langword="null"/>。</remarks>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.Panel.FilteredChildren">
+            <summary>
+            <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.Panel.Filter"/> 过滤后的子控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.Panel.Filter">
+            <summary>
+            获取或设置子控件过滤器
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.Panel.FilterProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.Panel.Filter"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.#ctor">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.Panel"/> 派生类实现基本初始化
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.InvalidateDrawableChildren">
+            <summary>
+            要求面板在下次绘制控件之前重新判断子控件是否可绘制
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.InvalidateFilter">
+            <summary>
+            要求面板在下次绘制控件之前重新过滤子控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.ArrangeOverride(UnityEngine.Rect)">
+            <summary>
+            计算排布将被绘制的子控件需要的区域
+            </summary>
+            <param name="availableRect">子控件允许排布的区域</param>
+            <returns>排布子控件占用的区域。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.EnumerateLogicalChildren">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.IsDrawable(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            判断子控件是否应该被绘制
+            </summary>
+            <param name="child">要判断的子控件</param>
+            <returns>子控件是否应该被绘制</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.MeasureOverride(Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            计算排布将被绘制的子控件需要的尺寸
+            </summary>
+            <param name="availableSize">子控件允许排布的尺寸</param>
+            <returns>排布子控件需要的尺寸。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.SegmentCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.FindDrawableChildren">
+            <summary>
+            查找当前条件下可以被绘制的子控件
+            </summary>
+            <returns>当前条件下可以被绘制的子控件</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.Panel.FindFilteredChildren">
+            <summary>
+            查找 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.Panel.Filter"/> 过滤后的子控件
+            </summary>
+            <returns><see cref="P:Nebulae.RimWorld.UI.Controls.Panels.Panel.Filter"/> 过滤后的子控件</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.Panel"/> 的子控件的有序集合
+            </summary>
+            <remarks>此集合不允许重复控件。</remarks>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.Count">
+            <summary>
+            获取集合中的控件数
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.#ctor(Nebulae.RimWorld.UI.Controls.Panels.Panel)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection"/> 的新实例
+            </summary>
+            <param name="panel">拥有此集合的 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.Panel"/></param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.Add(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            将控件添加到集合的末尾
+            </summary>
+            <param name="control">要添加到集合的控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.Clear">
+            <summary>
+            清除集合中的控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.Contains(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            确定集合是否包含特定控件
+            </summary>
+            <param name="control">要确认的控件</param>
+            <returns>如果在集合中找到了 <paramref name="control"/>，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.FindAll(System.Predicate{Nebulae.RimWorld.UI.Controls.Control})">
+            <summary>
+            获取集合中满足指定条件的所有控件
+            </summary>
+            <param name="match">判断条件</param>
+            <returns>集合中满足指定条件的所有控件。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.Insert(Nebulae.RimWorld.UI.Controls.Control,Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            将控件插入到集合中的指定控件之前
+            </summary>
+            <param name="control">要插入的控件</param>
+            <param name="index">被挤开的控件</param>
+            <returns>若插入了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>循环访问集合的枚举器。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.OverrideCollection(Nebulae.RimWorld.UI.Controls.Control[])">
+            <summary>
+            重新设置集合中的控件
+            </summary>
+            <param name="controls">要置入的控件</param>
+            <remarks>将移除所有原有控件。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.OverrideCollection``1(Nebulae.RimWorld.UI.Controls.Control[])">
+            <summary>
+            重新设置集合中的控件
+            </summary>
+            <typeparam name="TOwner">拥有该集合的控件</typeparam>
+            <param name="controls">要置入的控件</param>
+            <returns>拥有该集合的控件。</returns>
+            <remarks>将移除所有原有控件。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.Remove(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            从集合中删除指定控件
+            </summary>
+            <param name="control">要删除的控件</param>
+            <returns>若删除了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.ToArray">
+            <summary>
+            将集合中的控件复制到新数组
+            </summary>
+            <returns>包含集合中的控件副本的数组。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.PanelChildrenCollection.System#Collections#IEnumerable#GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>循环访问集合的枚举器</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.StackPanel">
+            <summary>
+            一个按照垂直或者水平方向排列子控件的面板
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.ChildMaxHeight">
+            <summary>
+            获取或设置子控件的最大高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.ChildMaxHeightProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.ChildMaxHeight"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.ChildMaxWidth">
+            <summary>
+            获取或设置子控件的最大宽度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.ChildMaxWidthProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.ChildMaxWidth"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.Orientation">
+            <summary>
+            获取或设置子控件的排列方向
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.OrientationProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.Orientation"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.StackPanel"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.Append(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            向面板末尾添加一个控件
+            </summary>
+            <param name="control">要添加的控件</param>
+            <returns>该面板控件</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.Set(Nebulae.RimWorld.UI.Controls.Control[])">
+            <summary>
+            清除面板并重新设置面板中的控件
+            </summary>
+            <param name="controls">要添加的控件</param>
+            <returns>该面板控件</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.Clear">
+            <summary>
+            清除面板中的所有控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.Insert(Nebulae.RimWorld.UI.Controls.Control,Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            将控件插入或移动到面板中的指定控件之前
+            </summary>
+            <param name="control">要插入的控件</param>
+            <param name="index">被挤开的控件</param>
+            <returns>若插入了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.Remove(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            移除面板中的指定控件
+            </summary>
+            <param name="control">要移除的控件</param>
+            <returns>若移除了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.ArrangeOverride(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.StackPanel.MeasureOverride(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingPanel">
+            <summary>
+            可虚拟化子控件的面板控件的基类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingPanel.IsDrawable(Nebulae.RimWorld.UI.Controls.Control)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel">
+            <summary>
+            一个按照垂直或者水平方向排列子控件的支持虚拟化子控件的面板
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.ChildMaxHeight">
+            <summary>
+            获取或设置子控件的最大高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.ChildMaxHeightProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.ChildMaxHeight"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.ChildMaxWidth">
+            <summary>
+            获取或设置子控件的最大宽度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.ChildMaxWidthProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.ChildMaxWidth"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.Orientation">
+            <summary>
+            获取或设置子控件的排列方向
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.OrientationProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.Orientation"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.Append(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            向面板末尾添加一个控件
+            </summary>
+            <param name="control">要添加的控件</param>
+            <returns>该面板控件</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.Set(Nebulae.RimWorld.UI.Controls.Control[])">
+            <summary>
+            清除面板并重新设置面板中的控件
+            </summary>
+            <param name="controls">要添加的控件</param>
+            <returns>该面板控件</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.Clear">
+            <summary>
+            清除面板中的所有控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.Insert(Nebulae.RimWorld.UI.Controls.Control,Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            将控件插入或移动到面板中的指定控件之前
+            </summary>
+            <param name="control">要插入的控件</param>
+            <param name="index">被挤开的控件</param>
+            <returns>若插入了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.Remove(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            移除面板中的指定控件
+            </summary>
+            <param name="control">要移除的控件</param>
+            <returns>若移除了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.ArrangeOverride(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingStackPanel.MeasureOverride(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel">
+            <summary>
+            一个将子控件排列成数行或数列的可虚拟化子控件的面板
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.ItemHeight">
+            <summary>
+            获取或设置分配给子控件的高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.ItemHeightProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.ItemHeight"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.ItemWidth">
+            <summary>
+            获取或设置分配给子控件的宽度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.ItemWidthProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.ItemWidth"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.Orientation">
+            <summary>
+            获取或设置子控件的排列方向
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.OrientationProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.Orientation"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.Append(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            向面板末尾添加一个控件
+            </summary>
+            <param name="control">要添加的控件</param>
+            <returns>该面板控件</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.Set(Nebulae.RimWorld.UI.Controls.Control[])">
+            <summary>
+            清除面板并重新设置面板中的控件
+            </summary>
+            <param name="controls">要添加的控件</param>
+            <returns>该面板控件</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.Clear">
+            <summary>
+            清除面板中的所有控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.Insert(Nebulae.RimWorld.UI.Controls.Control,Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            将控件插入或移动到面板中的指定控件之前
+            </summary>
+            <param name="control">要插入的控件</param>
+            <param name="index">被挤开的控件</param>
+            <returns>若插入了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.Remove(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            移除面板中的指定控件
+            </summary>
+            <param name="control">要移除的控件</param>
+            <returns>若移除了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.ArrangeOverride(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.VirtualizingWrapPanel.MeasureOverride(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel">
+            <summary>
+            一个将子控件排列成数行或数列的面板
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.ItemHeight">
+            <summary>
+            获取或设置分配给子控件的高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.ItemHeightProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.ItemHeight"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.ItemWidth">
+            <summary>
+            获取或设置分配给子控件的宽度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.ItemWidthProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.ItemWidth"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.Orientation">
+            <summary>
+            获取或设置子控件的排列方向
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.OrientationProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.Orientation"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.Append(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            向面板末尾添加一个控件
+            </summary>
+            <param name="control">要添加的控件</param>
+            <returns>该面板控件</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.Set(Nebulae.RimWorld.UI.Controls.Control[])">
+            <summary>
+            清除面板并重新设置面板中的控件
+            </summary>
+            <param name="controls">要添加的控件</param>
+            <returns>该面板控件</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.Clear">
+            <summary>
+            清除面板中的所有控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.Insert(Nebulae.RimWorld.UI.Controls.Control,Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            将控件插入或移动到面板中的指定控件之前
+            </summary>
+            <param name="control">要插入的控件</param>
+            <param name="index">被挤开的控件</param>
+            <returns>若插入了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.Remove(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            移除面板中的指定控件
+            </summary>
+            <param name="control">要移除的控件</param>
+            <returns>若移除了指定控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.ArrangeOverride(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Panels.WrapPanel.MeasureOverride(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.RadioButton">
+            <summary>
+            单选按钮控件
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.RadioButton.DefaultCheckedIcon">
+            <summary>
+            默认的单选按钮处于 <see cref="F:Nebulae.RimWorld.UI.ToggleStatus.Checked"/> 状态时显示的图标
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.RadioButton.DefaultIndeterminateIcon">
+            <summary>
+            默认的单选按钮处于 <see cref="F:Nebulae.RimWorld.UI.ToggleStatus.Indeterminate"/> 状态时显示的图标
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.RadioButton.DefaultUncheckedIcon">
+            <summary>
+            默认的单选按钮处于 <see cref="F:Nebulae.RimWorld.UI.ToggleStatus.Unchecked"/> 状态时显示的图标
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.RadioButton.Group">
+            <summary>
+            单选按钮所在的组
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButton.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.RadioButton"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButton.OnClick">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.RadioButtonGroup">
+            <summary>
+            表示按钮所在组的集合
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.Count">
+            <summary>
+            集合中按钮的实际数目
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.IsReadOnly">
+            <summary>
+            集合是否为只读集合
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.RadioButtonGroup"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.#ctor(System.Int32)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.RadioButtonGroup"/> 的新实例
+            </summary>
+            <param name="buttonCount">组内预计的按钮数量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.Add(Nebulae.RimWorld.UI.Controls.RadioButton)">
+            <summary>
+            将按钮添加到组
+            </summary>
+            <param name="button">要添加到组的按钮</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.Clear">
+            <summary>
+            清除组中的按钮
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.Contains(Nebulae.RimWorld.UI.Controls.RadioButton)">
+            <summary>
+            确定组中是否包含特定按钮
+            </summary>
+            <param name="button">要确认的按钮</param>
+            <returns>如果在组中找到了 <paramref name="button"/>，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.CopyTo(Nebulae.RimWorld.UI.Controls.RadioButton[],System.Int32)">
+            <summary>
+            将组的内复制到指定数组
+            </summary>
+            <param name="array">要复制到的数组</param>
+            <param name="arrayIndex"><paramref name="array"/> 中复制开始处的索引</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.GetEnumerator">
+            <summary>
+            获取循环访问组的枚举器
+            </summary>
+            <returns>循环访问组的枚举器</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.Remove(Nebulae.RimWorld.UI.Controls.RadioButton)">
+            <summary>
+            从组中删除指定按钮
+            </summary>
+            <param name="button">要删除的按钮</param>
+            <returns>若删除了指定按钮，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.RadioButtonGroup.System#Collections#IEnumerable#GetEnumerator">
+            <summary>
+            获取循环访问组的枚举器
+            </summary>
+            <returns>获取循环访问组的枚举器</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.ScrollBarVisibility">
+            <summary>
+            滚动条的可见性
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ScrollBarVisibility.Auto">
+            <summary>
+            当可见区域无法显示所有内容时显示
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ScrollBarVisibility.Hidden">
+            <summary>
+            始终隐藏
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ScrollBarVisibility.Visible">
+            <summary>
+            始终显示
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.ScrollViewer">
+            <summary>
+            滚动视图控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ScrollViewer.Content">
+            <summary>
+            内容控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ScrollViewer.HorizontalScrollBarVisibility">
+            <summary>
+            获取或设置水平滚动条可见性
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ScrollViewer.HorizontalScrollBarVisibilityProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.ScrollViewer.HorizontalScrollBarVisibility"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ScrollViewer.HorizontalScroll">
+            <summary>
+            默认使用水平滚动
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ScrollViewer.VerticalScrollBarVisibility">
+            <summary>
+            获取或设置垂直滚动条可见性
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ScrollViewer.VerticalScrollBarVisibilityProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.ScrollViewer.VerticalScrollBarVisibility"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ScrollViewer.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.ScrollViewer"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ScrollViewer.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ScrollViewer.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ScrollViewer.EnumerateLogicalChildren">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ScrollViewer.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ScrollViewer.SegmentCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Size">
+            <summary>
+            用于指定宽度和高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Size.Empty">
+            <summary>
+            <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Width"/> 和 <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Height"/> 为 0 的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/>
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Size.Height">
+            <summary>
+            获取此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的垂直长度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Size.Width">
+            <summary>
+            获取此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的水平长度
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.#ctor(System.Single,System.Single)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的新实例
+            </summary>
+            <param name="width">新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的宽度</param>
+            <param name="height">新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的高度</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.#ctor(System.Single)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的新实例
+            </summary>
+            <param name="size">新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的宽度和高度</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.#ctor(UnityEngine.Rect)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.#ctor(UnityEngine.Vector2)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.Clamp(Nebulae.RimWorld.UI.Controls.Size,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            限定此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 的 <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Width"/> 和 <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Height"/> 到指定范围
+            </summary>
+            <param name="minSize">最小值</param>
+            <param name="maxSize">最大值</param>
+            <returns>限定到范围内后的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.Round">
+            <summary>
+            按照“四舍六进五成双”的规则将此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 的 <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Width"/> 和 <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Height"/> 精确到整数
+            </summary>
+            <returns>精确到整数后的此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.Equals(System.Object)">
+            <summary>
+            判断指定对象是否等于此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 
+            </summary>
+            <param name="obj">要与此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 进行比较的对象</param>
+            <returns>如果指定的对象等于此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> ，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.Equals(Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            判断 <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Width"/> 和 <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Height"/> 是否与另一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 的实例一致
+            </summary>
+            <param name="other">用于比较的对象</param>
+            <returns>
+            如果此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 的 <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Width"/> 和 <see cref="F:Nebulae.RimWorld.UI.Controls.Size.Height"/> 与 <paramref name="other"/> 一致，
+            则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。
+            </returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.GetHashCode">
+            <summary>
+            哈希函数
+            </summary>
+            <returns>此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 的哈希代码</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.Scale(System.Single)">
+            <summary>
+            按照指定的倍率缩放 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的宽高
+            </summary>
+            <param name="scale">缩放倍率</param>
+            <returns>缩放后的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.Scale(System.Single,System.Single)">
+            <summary>
+            按照指定的倍率缩放 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构的宽高
+            </summary>
+            <param name="widthScale">宽度缩放倍率</param>
+            <param name="heightScale">高度缩放倍率</param>
+            <returns>缩放后的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 结构。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.ToString">
+            <summary>
+            返回表示此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 的字符串
+            </summary>
+            <returns>表示此 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 的字符串。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Implicit(UnityEngine.Rect)~Nebulae.RimWorld.UI.Controls.Size">
+            <summary>
+            将 <see cref="T:UnityEngine.Rect"/> 隐式转换为 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/>
+            </summary>
+            <param name="rect"><see cref="T:UnityEngine.Rect"/> 对象</param>
+            <returns>返回一个新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象，宽度和高度分别为 <paramref name="rect"/> 的宽度和高度。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Implicit(UnityEngine.Vector2)~Nebulae.RimWorld.UI.Controls.Size">
+            <summary>
+            将 <see cref="T:UnityEngine.Vector2"/> 隐式转换为 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/>
+            </summary>
+            <param name="vector"><see cref="T:UnityEngine.Vector2"/> 对象</param>
+            <returns>返回一个新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象，宽度和高度分别为 <see cref="T:UnityEngine.Vector2"/> 的 x 和 y。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Implicit(Nebulae.RimWorld.UI.Controls.Size)~UnityEngine.Vector2">
+            <summary>
+            将 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 隐式转换为 <see cref="T:UnityEngine.Vector2"/>
+            </summary>
+            <param name="size"><see cref="T:UnityEngine.Rect"/> 对象</param>
+            <returns>返回一个新的 <see cref="T:UnityEngine.Vector2"/> 对象，x 和 y 分别为 <paramref name="size"/> 的宽度和高度。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Equality(Nebulae.RimWorld.UI.Controls.Size,System.Single)">
+            <summary>
+            判断 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象的宽度和高度是否等于指定的统一长度
+            </summary>
+            <param name="size">尺寸对象。</param>
+            <param name="uniformLength">统一长度值。</param>
+            <returns>如果尺寸的宽度和高度均等于统一长度，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Inequality(Nebulae.RimWorld.UI.Controls.Size,System.Single)">
+            <summary>
+            判断 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象的宽度和高度是否不等于指定的统一长度
+            </summary>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="uniformLength">统一长度</param>
+            <returns>如果 <paramref name="size"/> 的宽度或高度不等于 <paramref name="uniformLength"/>，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Equality(System.Single,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            判断指定的统一长度是否等于 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象的宽度和高度
+            </summary>
+            <param name="uniformLength">统一长度</param>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <returns>如果 <paramref name="uniformLength"/> 等于 <paramref name="size"/> 的宽度和高度，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Inequality(System.Single,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            判断指定的统一长度是否不等于 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象的宽度和高度
+            </summary>
+            <param name="uniformLength">统一长度</param>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <returns>如果 <paramref name="uniformLength"/> 不等于 <paramref name="size"/> 的宽度或高度，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Equality(Nebulae.RimWorld.UI.Controls.Size,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            比较两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象是否相等（宽度和高度均相等）
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <returns>如果两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象的宽度和高度均相等，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Inequality(Nebulae.RimWorld.UI.Controls.Size,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            比较两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象是否不相等（宽度或高度不相等）
+            </summary>
+            <param name="left">第一个<see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="right">第二个<see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <returns>如果两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象的宽度或高度不相等，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_GreaterThan(Nebulae.RimWorld.UI.Controls.Size,System.Single)">
+            <summary>
+            判断 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象是否大于指定的统一长度（宽度和高度均大于统一长度）
+            </summary>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="uniformLength">统一长度</param>
+            <returns>如果 <paramref name="size"/> 的宽度和高度均大于 <paramref name="uniformLength"/>，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_LessThan(Nebulae.RimWorld.UI.Controls.Size,System.Single)">
+            <summary>
+            判断 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象是否小于指定的统一长度（宽度和高度均小于统一长度）
+            </summary>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="uniformLength">统一长度</param>
+            <returns>如果 <paramref name="size"/> 的宽度和高度有一项小于 <paramref name="uniformLength"/>，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_GreaterThan(System.Single,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            判断指定的统一长度是否大于 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象的宽度和高度
+            </summary>
+            <param name="uniformLength">统一长度</param>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <returns>如果 <paramref name="uniformLength"/> 大于 <paramref name="size"/> 的宽度和高度，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_LessThan(System.Single,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            判断指定的统一长度是否小于 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象的宽度和高度
+            </summary>
+            <param name="uniformLength">统一长度</param>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <returns>如果 <paramref name="uniformLength"/> 小于 <paramref name="size"/> 的宽度和高度，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_GreaterThan(Nebulae.RimWorld.UI.Controls.Size,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            比较两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象是否大于（宽度和高度均大于另一个尺寸）。
+            </summary>
+            <param name="left">第一个尺寸对象。</param>
+            <param name="right">第二个尺寸对象。</param>
+            <returns>如果第一个尺寸的宽度和高度均大于第二个尺寸，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_LessThan(Nebulae.RimWorld.UI.Controls.Size,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            比较两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象是否小于（宽度和高度均小于另一个尺寸）。
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <returns>如果 <paramref name="left"/> 的宽度和高度均小于 <paramref name="right"/>，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Addition(Nebulae.RimWorld.UI.Controls.Size,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            将两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象相加，返回新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <returns>返回两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象相加后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Subtraction(Nebulae.RimWorld.UI.Controls.Size,Nebulae.RimWorld.UI.Controls.Size)">
+            <summary>
+            将两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象相减，返回新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <returns>返回两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象相减后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Multiply(Nebulae.RimWorld.UI.Controls.Size,System.Single)">
+            <summary>
+            将 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象与指定倍数相乘，返回新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象
+            </summary>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="multiplier">乘数</param>
+            <returns>返回 <paramref name="size"/> 乘以 <paramref name="multiplier"/> 后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Division(Nebulae.RimWorld.UI.Controls.Size,System.Single)">
+            <summary>
+            将 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象与指定除数相除，返回新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象
+            </summary>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="divisor">除数</param>
+            <returns>返回 <paramref name="size"/> 除以 <paramref name="divisor"/> 后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Addition(Nebulae.RimWorld.UI.Controls.Size,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            将 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象与 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象相加，返回新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象
+            </summary>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="thickness"><see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>返回 <paramref name="size"/> 与 <paramref name="thickness"/> 相加后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Size.op_Subtraction(Nebulae.RimWorld.UI.Controls.Size,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            将 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象与 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象相减，返回新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象
+            </summary>
+            <param name="size"><see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象</param>
+            <param name="thickness"><see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>返回 <paramref name="size"/> 与 <paramref name="thickness"/> 相减后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Size"/> 对象。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Slider">
+            <summary>
+            滑块控件，用于选取数字
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Slider.SliderRailColor">
+            <summary>
+            滑轨的混合色
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Slider.SliderHandle">
+            <summary>
+            滑轨的图像
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Slider.SliderRailAtlas">
+            <summary>
+            滑块的图像
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Slider.HandleSize">
+            <summary>
+            滑块的高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Slider.RailHeight">
+            <summary>
+            滑轨的高度
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Slider.DisplayAsPercent">
+            <summary>
+            以百分比形式呈现数值
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Slider.DrawExtremeValues">
+            <summary>
+            获取或设置指示绘制最值提示的值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Slider.DrawExtremeValuesProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Slider.DrawExtremeValues"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Slider.Maximum">
+            <summary>
+            数字的最大值
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Slider.Minimum">
+            <summary>
+            数字的最小值
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Slider.Step">
+            <summary>
+            范围中每个可取值的最小间隔
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.Slider.Value">
+            <summary>
+            获取或设置输入数字的当前值
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Slider.ValueProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.Slider.Value"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Slider.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Slider"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Slider.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Slider.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Slider.HitTestCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Slider.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.TabControl">
+            <summary>
+            包含多个选项卡的控件
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TabControl.IntersectedWidth">
+            <summary>
+            选项卡之间重叠的宽度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TabControl.RowMargin">
+            <summary>
+            每行选项卡之间的间隔
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TabControl.TabHeight">
+            <summary>
+            获取或设置选项卡的统一高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TabControl.TabHeightProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.TabControl.TabHeight"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TabControl.TabWidth">
+            <summary>
+            获取或设置选项卡的统一宽度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TabControl.TabWidthProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.TabControl.TabWidth"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.TabControl"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.Append(Nebulae.RimWorld.UI.Controls.TabItem)">
+            <summary>
+            追加选项卡
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.Clear">
+            <summary>
+            移除所有选项卡
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.Insert(Nebulae.RimWorld.UI.Controls.TabItem,Nebulae.RimWorld.UI.Controls.TabItem)">
+            <summary>
+            插入选项卡
+            </summary>
+            <param name="item">要插入的选项卡</param>
+            <param name="index">被挤开的选项卡</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.Remove(Nebulae.RimWorld.UI.Controls.TabItem)">
+             <summary>
+             移除指定选项卡
+             </summary>
+            <param name="item">要移除的选项卡</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.Select(Nebulae.RimWorld.UI.Controls.TabItem)">
+            <summary>
+            选择选项卡
+            </summary>
+            <param name="item">要选择的选项卡</param>-->
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.Set(Nebulae.RimWorld.UI.Controls.TabItem[])">
+            <summary>
+            设置选项卡
+            </summary>
+            <param name="tabItems">要设置的选项卡</param>
+            <returns>该选项卡控件。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.EnumerateLogicalChildren">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabControl.SegmentCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.TabItem">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.UI.Controls.TabControl"/> 的选项卡项
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TabItem.TabAtlas">
+            <summary>
+            选项卡图集
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TabItem.Container">
+            <summary>
+            获取选项卡所属的容器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TabItem.Content">
+            <summary>
+            获取或设置选项卡内容
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TabItem.Selected">
+            <summary>
+            选项卡是否被选中
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabItem.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.TabItem"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabItem.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabItem.DrawButton(Nebulae.RimWorld.UI.Controls.ButtonStatus)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TabItem.OnClick">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.TextBlock">
+            <summary>
+            文本块控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TextBlock.Anchor">
+            <summary>
+            获取或设置文字在控件内显示的方位
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TextBlock.FontSize">
+            <summary>
+            获取或设置字体大小
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TextBlock.FontSizeProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.TextBlock.FontSize"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TextBlock.Text">
+            <summary>
+            获取或设置控件文本
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TextBlock.TextProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.TextBlock.Text"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TextBlock.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.TextBlock"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TextBlock.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TextBlock.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TextBlock.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.TextBox">
+            <summary>
+            文本框控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TextBox.FontSize">
+            <summary>
+            获取或设置字体大小
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TextBox.FontSizeProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.TextBox.FontSize"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TextBox.InputValidator">
+            <summary>
+            获取或设置验证输入文字的正则表达式
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TextBox.InputValidatorProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.TextBox.InputValidator"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TextBox.IsReadOnly">
+            <summary>
+            用户是否可编辑文字内容
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TextBox.Text">
+            <summary>
+            获取或设置控件文本
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.TextBox.TextProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.TextBox.Text"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.TextBox.WrapText">
+            <summary>
+            是否自动换行
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TextBox.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.TextBlock"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.TextBox.DrawControl">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.Thickness">
+            <summary>
+            描述边框的粗细
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Thickness.Empty">
+            <summary>
+            <see cref="F:Nebulae.RimWorld.UI.Controls.Thickness.Left"/>、<see cref="F:Nebulae.RimWorld.UI.Controls.Thickness.Top"/>、<see cref="F:Nebulae.RimWorld.UI.Controls.Thickness.Right"/> 和 <see cref="F:Nebulae.RimWorld.UI.Controls.Thickness.Bottom"/> 为 0 的 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/>
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Thickness.Left">
+            <summary>
+            获取此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 结构的左边距
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Thickness.Top">
+            <summary>
+            获取此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 结构的上边距
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Thickness.Right">
+            <summary>
+            获取此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 结构的右边距
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.Thickness.Bottom">
+            <summary>
+            获取此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 结构的下边距
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.#ctor(System.Single)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 结构的新实例
+            </summary>
+            <param name="uniformLength">边框统一尺寸</param>
+            <remarks>此结构的各边框使用统一尺寸。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.#ctor(System.Single,System.Single,System.Single,System.Single)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 结构的新实例
+            </summary>
+            <param name="left">左边框尺寸</param>
+            <param name="top">上边框尺寸</param>
+            <param name="right">右边框尺寸</param>
+            <param name="bottom">下边框尺寸</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.Equals(Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            判断指定的 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 是否等于此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/>
+            </summary>
+            <param name="other">要判断的 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/></param>
+            <returns>
+            如果此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 的 <see cref="F:Nebulae.RimWorld.UI.Controls.Thickness.Left"/>, <see cref="F:Nebulae.RimWorld.UI.Controls.Thickness.Top"/>, <see cref="F:Nebulae.RimWorld.UI.Controls.Thickness.Right"/> 和 <see cref="F:Nebulae.RimWorld.UI.Controls.Thickness.Bottom"/> 与 <paramref name="other"/> 一致，
+            则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。
+            </returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.Equals(System.Object)">
+            <summary>
+            判断指定的对象是否等于此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/>
+            </summary>
+            <param name="obj">要判断的对象</param>
+            <returns>如果指定的对象等于此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> ，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.GetHashCode">
+            <summary>
+            获取此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 的哈希代码
+            </summary>
+            <returns>此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 的哈希代码</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.Normalize">
+            <summary>
+            规范化此 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/>
+            </summary>
+            <returns>规范后的该 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.ToString">
+            <summary>
+            返回表示当前对象的字符串
+            </summary>
+            <returns>表示当前对象的字符串</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Implicit(System.Single)~Nebulae.RimWorld.UI.Controls.Thickness">
+            <summary>
+            将一个作为统一长度的 <see cref="T:System.Single"/> 隐式转换为 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象
+            </summary>
+            <param name="uniformLength">统一长度</param>
+            <returns>返回一个新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象，其四个边的值均为 <paramref name="uniformLength"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Equality(Nebulae.RimWorld.UI.Controls.Thickness,System.Single)">
+            <summary>
+            判断 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边是否等于指定的统一长度
+            </summary>
+            <param name="thickness"><see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="uniformLength">统一长度</param>
+            <returns>如果 <paramref name="thickness"/> 的四个边均等于 <paramref name="uniformLength"/>，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Inequality(Nebulae.RimWorld.UI.Controls.Thickness,System.Single)">
+            <summary>
+            判断 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边是否不等于指定的统一长度
+            </summary>
+            <param name="thickness"><see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="uniformLength">统一长度</param>
+            <returns>如果 <paramref name="thickness"/> 的任意边不等于 <paramref name="uniformLength"/>，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Equality(System.Single,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            判断指定的统一长度是否等于 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边。
+            </summary>
+            <param name="uniformLength">统一长度</param>
+            <param name="thickness"><see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>如果 <paramref name="uniformLength"/> 等于 <paramref name="thickness"/> 的四个边，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Inequality(System.Single,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            判断指定的统一长度是否不等于 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边。
+            </summary>
+            <param name="uniformLength">统一长度</param>
+            <param name="thickness"><see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>如果 <paramref name="uniformLength"/> 与 <paramref name="thickness"/> 的任意边不相等，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Equality(Nebulae.RimWorld.UI.Controls.Thickness,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            比较两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象是否相等（四个边的值均相等）。
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>如果两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边值均相等，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Inequality(Nebulae.RimWorld.UI.Controls.Thickness,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            比较两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象是否不相等（任意一个边的值不相等）。
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>如果两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的任意边值不相等，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_GreaterThan(Nebulae.RimWorld.UI.Controls.Thickness,System.Single)">
+            <summary>
+            判断 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边是否均大于指定的统一长度。
+            </summary>
+            <param name="thickness"> <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="uniformLength">统一长度</param>
+            <returns>如果 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边均大于 <paramref name="uniformLength"/>，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_LessThan(Nebulae.RimWorld.UI.Controls.Thickness,System.Single)">
+            <summary>
+            判断 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边是否均小于指定的统一长度。
+            </summary>
+            <param name="thickness"> <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="uniformLength">统一长度</param>
+            <returns>如果 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象有一边边小于 <paramref name="uniformLength"/>，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_GreaterThan(System.Single,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            判断指定的统一长度是否大于 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边。
+            </summary>
+            <param name="uniformLength">统一长度</param>
+            <param name="thickness"> <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>如果 <paramref name="uniformLength"/> 大于 <paramref name="thickness"/> 的四个边，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_LessThan(System.Single,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            判断指定的统一长度是否小于 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象的四个边。
+            </summary>
+            <param name="uniformLength">统一长度</param>
+            <param name="thickness"> <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>如果 <paramref name="uniformLength"/> 小于 <paramref name="thickness"/> 的四个边，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_GreaterThan(Nebulae.RimWorld.UI.Controls.Thickness,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            比较两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象是否大于（四个边的值均大于另一个对象）。
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>如果 <paramref name="left"/> 的四个边均大于 <paramref name="right"/> 的边，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_LessThan(Nebulae.RimWorld.UI.Controls.Thickness,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            比较两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象是否小于（四个边的值均小于另一个对象）。
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>如果 <paramref name="left"/> 的四个边均小于 <paramref name="right"/> 的边，则返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Addition(Nebulae.RimWorld.UI.Controls.Thickness,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            为两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象相加，返回新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>返回两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象相加后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Subtraction(Nebulae.RimWorld.UI.Controls.Thickness,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            为两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象相减，返回新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象
+            </summary>
+            <param name="left">第一个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="right">第二个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>返回两个 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象相减后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Multiply(Nebulae.RimWorld.UI.Controls.Thickness,System.Single)">
+            <summary>
+            将 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象与指定倍数相乘，返回新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象
+            </summary>
+            <param name="thickness"> <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="multiplier">乘数</param>
+            <returns>返回 <paramref name="thickness"/> 乘以 <paramref name="multiplier"/> 后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Division(Nebulae.RimWorld.UI.Controls.Thickness,System.Single)">
+            <summary>
+            将 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象与指定除数相除，返回新的 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象
+            </summary>
+            <param name="thickness"> <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <param name="divisor">除数。</param>
+            <returns>返回 <paramref name="thickness"/> 除以 <paramref name="divisor"/> 后的新 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Addition(UnityEngine.Rect,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            将 <see cref="T:UnityEngine.Rect"/> 对象与 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 相加，返回新的矩形对象。
+            </summary>
+            <param name="rect"><see cref="T:UnityEngine.Rect"/> 对象</param>
+            <param name="thickness"> <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>返回添加 <paramref name="thickness"/> 后的 <see cref="T:UnityEngine.Rect"/> 对象。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.Thickness.op_Subtraction(UnityEngine.Rect,Nebulae.RimWorld.UI.Controls.Thickness)">
+            <summary>
+            将 <see cref="T:UnityEngine.Rect"/> 对象与 <see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 相减，返回新的矩形对象。
+            </summary>
+            <param name="rect"><see cref="T:UnityEngine.Rect"/> 对象</param>
+            <param name="thickness"><see cref="T:Nebulae.RimWorld.UI.Controls.Thickness"/> 对象</param>
+            <returns>返回减去 <paramref name="thickness"/> 后的 新<see cref="T:UnityEngine.Rect"/> 对象。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.ToggleButton">
+            <summary>
+            可切换状态的按钮的基类，定义了其共同特性
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Controls.ToggleButton.Status">
+            <summary>
+            获取或设置按钮的状态
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Controls.ToggleButton.StatusProperty">
+            <summary>
+            标识 <see cref="P:Nebulae.RimWorld.UI.Controls.ToggleButton.Status"/> 依赖属性。
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ToggleButton.#ctor(UnityEngine.Texture2D,UnityEngine.Texture2D,UnityEngine.Texture2D)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.ToggleButton"/> 的新实例
+            </summary>
+            <param name="checkedIcon"></param>
+            <param name="indeterminateIcon"></param>
+            <param name="uncheckedIcon"></param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.ToggleButton.DrawBackground(Nebulae.RimWorld.UI.Controls.ButtonStatus)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Controls.UserControl">
+            <summary>
+            用户控件
+            </summary>
+            <remarks>方便使用控件组成新控件。需要在构造函数中手动调用 <see cref="M:Nebulae.RimWorld.UI.Controls.UserControl.Initialize"/> 方法。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.UserControl.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Controls.UserControl"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.UserControl.ResetContent">
+            <summary>
+            重置页面内容
+            </summary>
+            <remarks>将会移除内容控件及其子控件的所有绑定关系。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.UserControl.ArrangeCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.UserControl.CreateContent">
+            <summary>
+            创建内容控件
+            </summary>
+            <returns>页面的内容。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.UserControl.DrawCore">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.UserControl.EnumerateLogicalChildren">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.UserControl.Initialize">
+            <summary>
+            初始化控件
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.UserControl.MeasureCore(Nebulae.RimWorld.UI.Controls.Size)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Controls.UserControl.SegmentCore(UnityEngine.Rect)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.ToggleStatus">
+            <summary>
+            指示复选框的状态
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.ToggleStatus.Unchecked">
+            <summary>
+            未选中
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.ToggleStatus.Checked">
+            <summary>
+            选中
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.ToggleStatus.Indeterminate">
+            <summary>
+            未确定
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Visibility">
+            <summary>
+            指示控件的显示状态
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Visibility.Visible">
+            <summary>
+            显示控件
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Visibility.Hidden">
+            <summary>
+            不显示控件，但是在布局中为控件保留空间
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Visibility.Collapsed">
+            <summary>
+            不显示控件，并且不在布局中为它保留空间
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Converters.ToggleStatusConverter">
+            <summary>
+            <see cref="T:Nebulae.RimWorld.UI.ToggleStatus"/> 和 <see cref="T:System.Boolean"/> 之间的转换器
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Converters.ToggleStatusConverter.Instance">
+            <summary>
+            该转换器的实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Converters.ToggleStatusConverter.Convert(System.Object,System.Globalization.CultureInfo)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Converters.ToggleStatusConverter.ConvertBack(System.Object,System.Globalization.CultureInfo)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.INebulaeMod">
+            <summary>
+            定义一个使用 <see cref="T:Nebulae.RimWorld.UI.Controls.Control"/> 作为设置窗口的 Mod
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.INebulaeMod.GetSettingWindow">
+            <summary>
+            获取设置窗口
+            </summary>
+            <returns>Mod 的设置窗口</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.IModSettingsEventListener`1">
+            <summary>
+            定义一个 Mod 设置事件的订阅者
+            </summary>
+            <typeparam name="T">Mod 设置类的类型</typeparam>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.IModSettingsEventListener`1.HandleModSettingsUpdated(Verse.Mod,`0)">
+            <summary>
+            当 Mod 设置更新时调用的方法
+            </summary>
+            <param name="mod">设置被更新的 Mod</param>
+            <param name="settings">新的设置内容</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.NebulaeMod`1">
+            <summary>
+            使用 <see cref="T:Nebulae.RimWorld.UI.Controls.Control"/> 作为设置窗口的内容的 Mod 基类
+            </summary>
+            <typeparam name="T">Mod 设置类的类型</typeparam>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.NebulaeMod`1.CategoryLabel">
+            <summary>
+            显示在 Mod 选项的标签名称
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.NebulaeMod`1.SettingsEvent">
+            <summary>
+            Mod 设置事件管理器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.NebulaeMod`1.Settings">
+            <summary>
+            Mod 设置的数据
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.NebulaeMod`1.SettingWindow">
+            <summary>
+            Mod 设置窗口
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.#ctor(Verse.ModContentPack)">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.UI.NebulaeMod`1"/> 及其派生类实现基本初始化
+            </summary>
+            <param name="content">Mod 内容</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.DoSettingsWindowContents(UnityEngine.Rect)">
+            <summary>
+            在窗口控件上方绘制的内容
+            </summary>
+            <param name="clientRect">允许绘制的区域</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.GetSettingWindow">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.HandleUIEvent(Nebulae.RimWorld.UI.UIEventType)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.InitializeSettingWindow">
+            <summary>
+            初始化设置窗口
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.SettingsCategory">
+            <summary>
+            显示在 Mod 选项的标签名称
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.WriteSettings">
+            <summary>
+            保存 Mos 设置
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.CreateContent">
+            <summary>
+            创建 Mod 设置窗口的内容
+            </summary>
+            <returns>Mod 设置窗口的内容</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.CreateSettingWindow">
+            <summary>
+            创建 Mod 设置窗口
+            </summary>
+            <returns>Mod 设置窗口</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.NebulaeMod`1.ModSettingsEventManager">
+            <summary>
+            Mod 设置事件管理器
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.NebulaeMod`1.ModSettingsEventManager.Invoke(Verse.Mod,`0)">
+            <summary>
+            调用所有订阅者的事件处理方法
+            </summary>
+            <param name="mod">设置被更新的 Mod</param>
+            <param name="settings">新的设置内容</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.StartUpQuestManager">
+            <summary>
+            当资源完全加载时执行的操作的管理器
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.StartUpQuestManager.AddQuest(System.Action)">
+            <summary>
+            添加要在资源加载完毕时执行的操作
+            </summary>
+            <param name="action">资源加载完毕时执行的操作</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.UIEventType">
+            <summary>
+            UI 事件的类型
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.UIEventType.LanguageChanged">
+            <summary>
+            语言被更改
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.UIEventType.ScaleChanged">
+            <summary>
+            缩放系数被更改
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.UIPatch">
+            <summary>
+            原版 UI 补丁
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.UIPatch.HarmonyInstance">
+            <summary>
+            原版 UI Patch
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.UIPatch.UIEvent">
+            <summary>
+            原版 UI 事件管理器
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.IUIEventListener">
+            <summary>
+            通过 <see cref="T:Nebulae.RimWorld.UI.UIPatch"/> 创建的原版 UI 事件的订阅者
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.IUIEventListener.HandleUIEvent(Nebulae.RimWorld.UI.UIEventType)">
+            <summary>
+            原版 UI 事件的处理器
+            </summary>
+            <param name="type">UI 事件的类型</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.UIEventManager">
+            <summary>
+            UI 事件管理器
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.UIEventManager.Invoke(Nebulae.RimWorld.UI.UIEventType)">
+            <summary>
+            调用所有订阅者的事件处理方法
+            </summary>
+            <param name="eventType">事件类型</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Utilities.BrushUtility">
+            <summary>
+            画刷工具类
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.BrushUtility.Grey">
+            <summary>
+            灰色画刷
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.BrushUtility.Transparent">
+            <summary>
+            透明画刷
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.BrushUtility.ToBrush(UnityEngine.Color)">
+            <summary>
+            将 <see cref="T:UnityEngine.Color"/> 转化为纯色画刷
+            </summary>
+            <param name="color">要转化的颜色</param>
+            <returns><paramref name="color"/> 对应颜色的纯色画刷。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Utilities.LogicalTreeUtility">
+            <summary>
+            控件树工具类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.LogicalTreeUtility.GetLogicalRoot(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            获取控件所在控件树的根控件
+            </summary>
+            <param name="control">位于控件树上的控件</param>
+            <returns><paramref name="control"/> 所在控件树的根控件。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.LogicalTreeUtility.GetParent``1(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            获取控件特定类型的父控件
+            </summary>
+            <typeparam name="T">父控件的类型</typeparam>
+            <param name="control">要获取父控件的控件</param>
+            <returns>控件的特定类型的父控件，若不存在，则返回 <see langword="null"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.LogicalTreeUtility.GetParent(Nebulae.RimWorld.UI.Controls.Control,System.Int32)">
+            <summary>
+            获取控件的指定代数的父控件
+            </summary>
+            <param name="control">要获取父控件的控件</param>
+            <param name="depth">指定的代数</param>
+            <returns>控件的指定代数的父控件，若不存在，则返回 <see langword="null"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.LogicalTreeUtility.IsChildOf(Nebulae.RimWorld.UI.Controls.Control,Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            判断指定控件是否为该控件的父控件
+            </summary>
+            <param name="control">要判断父控件的控件</param>
+            <param name="target">可能为 <paramref name="control"/> 的父控件的控件</param>
+            <returns>如果 <paramref name="target"/> 为 <paramref name="control"/> 的父控件，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.LogicalTreeUtility.ShowInfo(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            显示以目标控件为根控件的控件树上的所有控件的信息
+            </summary>
+            <param name="root">目标控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.LogicalTreeUtility.Unbind(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            解除以目标控件为根控件的控件树上的所有绑定关系
+            </summary>
+            <param name="root">目标控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.LogicalTreeUtility.Unbind(Nebulae.RimWorld.UI.Controls.LayoutManager)">
+            <summary>
+            解除控件树上的所有绑定关系
+            </summary>
+            <param name="manager">目标控件树</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.LogicalTreeUtility.Unbind(Nebulae.RimWorld.UI.Windows.ControlWindow)">
+            <summary>
+            解除窗口的控件树上的所有绑定关系
+            </summary>
+            <param name="window">目标窗口</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Utilities.ModSettingLayoutUtility">
+            <summary>
+            Mod 设置页面布局帮助类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.ModSettingLayoutUtility.CreateBooleanEntry``1(``0,System.String,System.String,System.String)">
+            <summary>
+            为 <see cref="T:System.Boolean"/> 类型的设置选项创建一个 <see cref="T:Nebulae.RimWorld.UI.Controls.CheckBox"/>
+            </summary>
+            <typeparam name="T">Mod 设置的类型</typeparam>
+            <param name="settings">Mod 设置类的实例</param>
+            <param name="entryName">设置选项对应的字段名</param>
+            <param name="label">选项的标签文字</param>
+            <param name="tooltip">选项的提示框文字</param>
+            <returns>指定条目对应的 <see cref="T:Nebulae.RimWorld.UI.Controls.CheckBox"/> 的实例。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <typeparamref name="T"/> 中找到名为 <paramref name="entryName"/> 的字段时发生。</exception>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.ModSettingLayoutUtility.CreateEntries``1(``0,System.Boolean)">
+            <summary>
+            为预设的设置条目创建对应的控件
+            </summary>
+            <param name="settings">预设了条目的设置类</param>
+            <param name="virtualize">使用虚拟化面板</param>
+            <returns>包含了设置控件的面板控件。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.ModSettingLayoutUtility.CreateNumberEntry``1(``0,System.String,System.String,System.String,System.Single,System.Single,System.Int32,System.Single,System.Boolean)">
+            <summary>
+            为 <see cref="T:System.Single"/> 类型的设置选项创建一个带有输入和滑动两种修改方式的布局
+            </summary>
+            <typeparam name="T">Mod 设置的类型</typeparam>
+            <param name="settings">Mod 设置类的实例</param>
+            <param name="entryName">设置选项对应的字段名</param>
+            <param name="label">选项的标签文字</param>
+            <param name="tooltip">选项的提示框文字</param>
+            <param name="minValue">选项的最小值</param>
+            <param name="maxValue">选项的最大值</param>
+            <param name="decimalPartDigit">小数部分的位数</param>
+            <param name="silderStep">最小的相邻可选值的差值</param>
+            <param name="displayAsPercent">是否以小数形式显示值</param>
+            <returns>指定条目对应的带有输入和滑动两种修改方式的布局。</returns>
+            <exception cref="T:System.MissingFieldException">当无法在 <typeparamref name="T"/> 中找到名为 <paramref name="entryName"/> 的字段时发生。</exception>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Utilities.MouseUtility">
+            <summary>
+            鼠标帮助类
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.MouseUtility.AnyPressing">
+            <summary>
+            当前是否有控件被按下
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.MouseUtility.CursorPosition">
+            <summary>
+            光标在 UI 系统中的坐标（和窗口在同一坐标系）
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.MouseUtility.HoveredControl">
+            <summary>
+            正位于光标下方的控件
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.MouseUtility.HoveredWindow">
+            <summary>
+            正位于光标下方的窗口
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.MouseUtility.IsHitTesting">
+            <summary>
+            正在进行点击测试
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.MouseUtility.IsPressing">
+            <summary>
+            正在按下鼠标按钮
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Utilities.UIUtility">
+            <summary>
+            界面工具类
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.UIUtility.ContentRectBorderBrush">
+            <summary>
+            <see cref="F:Nebulae.RimWorld.UI.Controls.Control.ContentRect"/> 边框颜色
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.UIUtility.DesiredRectBorderBrush">
+            <summary>
+            <see cref="F:Nebulae.RimWorld.UI.Controls.Control.DesiredRect"/> 边框颜色
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.UIUtility.ControlRectBorderBrush">
+            <summary>
+            可交互区域边框颜色
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Utilities.UIUtility.RederRectBorderBrush">
+            <summary>
+            <see cref="F:Nebulae.RimWorld.UI.Controls.Control.RenderRect"/> 边框颜色
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Utilities.UIUtility.SourceInitialized">
+            <summary>
+            UI 界面资源是否已完全加载
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.AlignToArea(Nebulae.RimWorld.UI.Controls.Size,UnityEngine.Rect,Nebulae.RimWorld.UI.Controls.HorizontalAlignment,Nebulae.RimWorld.UI.Controls.VerticalAlignment)">
+            <summary>
+            计算按照指定对齐方式放置到指定区域后的矩形
+            </summary>
+            <param name="rectSize">要放置的矩形大小</param>
+            <param name="availableArea">放置的区域</param>
+            <param name="horizontalAlignment">水平方向对齐方式</param>
+            <param name="verticalAlignment">垂直方向对齐方式</param>
+            <returns>放置后的矩形。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.CalculateLineSize(System.String,Verse.GameFont)">
+            <summary>
+            计算文字排成一行需要的尺寸
+            </summary>
+            <param name="text">文字内容</param>
+            <param name="fontSize">字体尺寸</param>
+            <returns>文字排成一行需要的尺寸。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawAt(Nebulae.RimWorld.UI.Controls.Control,UnityEngine.Rect,System.Single)">
+            <summary>
+            在一个新位置绘制控件的副本
+            </summary>
+            <param name="control">要绘制的控件</param>
+            <param name="renderRect">绘制副本的位置</param>
+            <param name="opacity">副本的不透明度</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawBorder(UnityEngine.Rect,UnityEngine.Texture2D)">
+            <summary>
+            绘制边框
+            </summary>
+            <param name="renderRect">绘制边框的区域</param>
+            <param name="borderBrush">边框画刷</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawBorder(UnityEngine.Rect,UnityEngine.Color)">
+            <summary>
+            绘制边框
+            </summary>
+            <param name="renderRect">绘制边框的区域</param>
+            <param name="borderColor">边框颜色</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawBorder(UnityEngine.Rect,Nebulae.RimWorld.UI.Controls.Thickness,UnityEngine.Texture2D)">
+            <summary>
+            绘制边框
+            </summary>
+            <param name="renderRect">绘制边框的区域</param>
+            <param name="borderThickness">边框粗细</param>
+            <param name="borderBrush">边框画刷</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawBorder(UnityEngine.Rect,Nebulae.RimWorld.UI.Controls.Thickness,UnityEngine.Color)">
+            <summary>
+            绘制边框
+            </summary>
+            <param name="renderRect">绘制边框的区域</param>
+            <param name="borderThickness">边框粗细</param>
+            <param name="borderColor">边框颜色</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawLine(UnityEngine.Rect,UnityEngine.Color)">
+            <summary>
+            绘制线段
+            </summary>
+            <param name="renderRect">绘制线段的位置</param>
+            <param name="lineColor">线段颜色</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawLines(UnityEngine.Texture2D,UnityEngine.Rect[])">
+            <summary>
+            绘制多条线段
+            </summary>
+            <param name="brush">线段画刷</param>
+            <param name="renderRects">绘制线段的位置</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawLines(UnityEngine.Color,UnityEngine.Rect[])">
+            <summary>
+            绘制多条线段
+            </summary>
+            <param name="lineColor">线段颜色</param>
+            <param name="renderRects">绘制线段的位置</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawRectangle(UnityEngine.Rect,UnityEngine.Color)">
+            <summary>
+            绘制矩形
+            </summary>
+            <param name="renderRect">绘制矩形的区域</param>
+            <param name="fillColor">矩形颜色</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawRectangle(UnityEngine.Rect,UnityEngine.Texture2D,UnityEngine.Texture2D)">
+            <summary>
+            绘制有边框的矩形
+            </summary>
+            <param name="renderRect">绘制矩形的区域</param>
+            <param name="background">背景画刷</param>
+            <param name="borderBrush">边框画刷</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawRectangle(UnityEngine.Rect,UnityEngine.Texture2D,UnityEngine.Color)">
+            <summary>
+            绘制有边框的矩形
+            </summary>
+            <param name="renderRect">绘制矩形的区域</param>
+            <param name="background">背景画刷</param>
+            <param name="borderColor">边框颜色</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawRectangle(UnityEngine.Rect,UnityEngine.Color,UnityEngine.Color)">
+            <summary>
+            绘制有边框的矩形
+            </summary>
+            <param name="renderRect">绘制矩形的区域</param>
+            <param name="fillColor">矩形颜色</param>
+            <param name="borderColor">边框颜色</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawRectangle(UnityEngine.Rect,UnityEngine.Texture2D,Nebulae.RimWorld.UI.Controls.Thickness,UnityEngine.Texture2D)">
+            <summary>
+            绘制有边框的矩形
+            </summary>
+            <param name="renderRect">绘制矩形的区域</param>
+            <param name="background">背景画刷</param>
+            <param name="borderThickness">边框粗细</param>
+            <param name="borderBrush">边框画刷</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawRectangle(UnityEngine.Rect,UnityEngine.Color,Nebulae.RimWorld.UI.Controls.Thickness,UnityEngine.Color)">
+            <summary>
+            绘制有边框的矩形
+            </summary>
+            <param name="renderRect">绘制矩形的区域</param>
+            <param name="fillColor">矩形颜色</param>
+            <param name="borderThickness">边框粗细</param>
+            <param name="borderColor">边框颜色</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.DrawInputBox(UnityEngine.Rect,System.String,Verse.GameFont,System.Boolean,System.Boolean)">
+            <summary>
+            绘制输入框
+            </summary>
+            <param name="renderRect">绘制控件的位置</param>
+            <param name="text">输入框内的文字</param>
+            <param name="fontSize">字体尺寸</param>
+            <param name="isReadOnly">输入框是否为只读状态</param>
+            <param name="wrapText">输入框文字是否自动换行</param>
+            <returns>用户输入后的文字。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.IntersectWith(UnityEngine.Rect,UnityEngine.Rect)">
+            <summary>
+            计算两个矩形的交集
+            </summary>
+            <param name="rect">第一个矩形</param>
+            <param name="anotherRect">第二个矩形</param>
+            <returns>俩个矩形的交集。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.Offset(UnityEngine.Rect,System.Single,System.Single)">
+            <summary>
+            对矩形坐标应用偏移
+            </summary>
+            <param name="rect">要偏移坐标的矩形</param>
+            <param name="offsetX">X 坐标偏移量</param>
+            <param name="offsetY">Y 坐标偏移量</param>
+            <returns>坐标偏移后的矩形。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.Reverse(Nebulae.RimWorld.UI.Controls.HorizontalAlignment)">
+            <summary>
+            翻转水平排布方式
+            </summary>
+            <param name="align">要翻转的排布方式</param>
+            <returns>翻转后的排布方式</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.Reverse(Nebulae.RimWorld.UI.Controls.VerticalAlignment)">
+            <summary>
+            翻转垂直排布方式
+            </summary>
+            <param name="align">要翻转的排布方式</param>
+            <returns>翻转后的排布方式</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.ReverseIf(Nebulae.RimWorld.UI.Controls.HorizontalAlignment,System.Boolean)">
+            <summary>
+            如果满足条件，翻转水平排布方式
+            </summary>
+            <param name="align">要翻转的排布方式</param>
+            <param name="condition">是否满足条件</param>
+            <returns>翻转后的排布方式</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.ReverseIf(Nebulae.RimWorld.UI.Controls.VerticalAlignment,System.Boolean)">
+            <summary>
+            如果满足条件，翻转垂直排布方式
+            </summary>
+            <param name="align">要翻转的排布方式</param>
+            <param name="condition">是否满足条件</param>
+            <returns>翻转后的排布方式</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.ShowPreview(Nebulae.RimWorld.UI.Controls.Control,System.Single,System.Single,System.Single)">
+            <summary>
+            显示控件预览
+            </summary>
+            <param name="control">要显示预览的控件</param>
+            <param name="xOffset">预览窗口在 x 坐标的偏移量</param>
+            <param name="yOffset">预览窗口在 y 坐标的偏移量</param>
+            <param name="opacity">预览的不透明度</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Utilities.UIUtility.ShowPreview(Nebulae.RimWorld.UI.Controls.Control,Nebulae.RimWorld.UI.Controls.Size,System.Single,System.Single,System.Single)">
+            <summary>
+            显示控件预览
+            </summary>
+            <param name="control">要显示预览的控件</param>
+            <param name="bounds">预览窗口大小</param>
+            <param name="xOffset">预览窗口在 x 坐标的偏移量</param>
+            <param name="yOffset">预览窗口在 y 坐标的偏移量</param>
+            <param name="opacity">预览的不透明度</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Windows.ControlWindow">
+            <summary>
+            使用 <see cref="T:Nebulae.RimWorld.UI.Controls.Control"/> 进行内容呈现的窗口
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Windows.ControlWindow.DefaultCloseButtonDesiredHeight">
+            <summary>
+            默认的关闭按钮（X）要占用的高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Windows.ControlWindow.DefaultWindowHeight">
+            <summary>
+            默认的窗口高度
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.UI.Windows.ControlWindow.DefaultWindowWidth">
+            <summary>
+            默认的窗口宽度
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.ClientRect">
+            <summary>
+            窗口的客户区域
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.Content">
+            <summary>
+            内容控件
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.InitialSize">
+            <summary>
+            窗口初始的大小
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.InitialHeight">
+            <summary>
+            窗口的初始高度
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.LayoutManager">
+            <summary>
+            窗口控件布局管理器
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.IsOpen">
+            <summary>
+            窗口是否正在呈现
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.InitialWidth">
+            <summary>
+            窗口的初始宽度
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.NonClientRect">
+            <summary>
+            窗口的非客户区
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.Padding">
+            <summary>
+            窗口内容边距
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ControlWindow.Margin">
+            <summary>
+            窗口内容边距
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ControlWindow.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Windows.ControlWindow"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ControlWindow.CloseWindow(Nebulae.RimWorld.UI.Controls.ButtonBase,System.EventArgs)">
+            <summary>
+            点击 <see cref="T:Nebulae.RimWorld.UI.Controls.ButtonBase"/> 后关闭窗口的 <see cref="E:Nebulae.RimWorld.UI.Controls.ButtonBase.Clicked"/> 事件处理器
+            </summary>
+            <param name="button">被点击的按钮</param>
+            <param name="args">事件数据</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ControlWindow.Show">
+            <summary>
+            开始呈现窗口
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ControlWindow.DoWindowContents(UnityEngine.Rect)">
+            <summary>
+            绘制窗口内容
+            </summary>
+            <param name="inRect">窗口允许绘制的区域</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ControlWindow.HandleUIEvent(Nebulae.RimWorld.UI.UIEventType)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ControlWindow.PostClose">
+            <summary>
+            当窗口关闭时引发的操作
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ControlWindow.PostOpen">
+            <summary>
+            当窗口打开时执行的操作
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Windows.DebugWindow">
+            <summary>
+            用于显示控件信息的窗口
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.DebugWindow.PostClose">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.DebugWindow.ShowWindow(Nebulae.RimWorld.UI.Controls.Control)">
+            <summary>
+            显示控件树信息
+            </summary>
+            <param name="root">根控件</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.DebugWindow.SetInitialSizeAndPosition">
+            <inheritdoc/>
+        </member>
+        <member name="T:Nebulae.RimWorld.UI.Windows.ModSettingWindow">
+            <summary>
+            使用 <see cref="T:Nebulae.RimWorld.UI.Controls.Control"/> 进行内容呈现的 Mod 设置窗口的基类
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.UI.Windows.ModSettingWindow.AssociatedMod">
+            <summary>
+            与窗口关联的 Mod
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ModSettingWindow.#ctor(Verse.Mod)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.UI.Windows.ModSettingWindow"/> 的新实例
+            </summary>
+            <param name="associatedMod">与窗口关联的 Mod</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ModSettingWindow.LateWindowOnGUI(UnityEngine.Rect)">
+            <summary>
+            在 <see cref="P:Nebulae.RimWorld.UI.Windows.ControlWindow.Content"/> 上方进行绘制
+            </summary>
+            <param name="inRect">允许绘制的区域</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.UI.Windows.ModSettingWindow.PreClose">
+            <summary>
+            当窗口将要关闭时执行的操作
+            </summary>
+        </member>
+    </members>
+</doc>

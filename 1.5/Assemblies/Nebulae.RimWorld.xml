@@ -1,0 +1,688 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Nebulae.RimWorld</name>
+    </assembly>
+    <members>
+        <member name="T:Nebulae.RimWorld.IWeakCollection">
+            <summary>
+            定义一个通过弱引用管理对象的集合
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.IWeakCollection.Clear">
+            <summary>
+            取消所有管理
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.IWeakCollection.Purge">
+            <summary>
+            清理已经被回收的被管理对象
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.AwaitUtility">
+            <summary>
+            等待帮助类
+            </summary>
+            <remarks>包含了一些异步任务。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.AwaitUtility.WaitForSecondsAsync(System.Single,System.Boolean)">
+            <summary>
+            等待指定秒
+            </summary>
+            <param name="seconds">要等待秒数</param>
+            <param name="useGameTickRate">等待时间是否受游戏速度影响</param>
+            <remarks>当 <paramref name="useGameTickRate"/> 为 <see langword="true"/> 时，等待时间仅受开始等待时的游戏速度影响。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.AwaitUtility.WaitForTicksAsync(System.Int32,System.Boolean)">
+            <summary>
+            等待指定 Tick 数
+            </summary>
+            <param name="ticks">要等待的 Tick 数</param>
+            <param name="useGameTickRate">等待时间是否受游戏速度影响</param>
+            <remarks>当 <paramref name="useGameTickRate"/> 为 <see langword="true"/> 时，等待时间仅受开始等待时的游戏速度影响。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.AwaitUtility.WaitForUnpauseAsync">
+            <summary>
+            等待游戏结束暂停
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.LogUtility">
+            <summary>
+            日志帮助类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.LogUtility.Dump(System.Object)">
+            <summary>
+            将 <paramref name="obj"/> 提交为日志
+            </summary>
+            <param name="obj">要提交为日志的对象</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.LogUtility.Error(System.String,System.String)">
+            <summary>
+            以 <paramref name="logLabel"/> 为主语，提交错误
+            </summary>
+            <param name="logLabel">主语</param>
+            <param name="message">错误内容</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.LogUtility.Message(System.String,System.Object,System.String)">
+            <summary>
+            以 <paramref name="logLabel"/> 为主语，提交日志
+            </summary>
+            <param name="logLabel">主语</param>
+            <param name="obj">日志内容</param>
+            <param name="color"><paramref name="logLabel"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.LogUtility.Message(System.String,System.String,System.String)">
+            <summary>
+            以 <paramref name="logLabel"/> 为主语，提交日志
+            </summary>
+            <param name="logLabel">主语</param>
+            <param name="message">日志内容</param>
+            <param name="color"><paramref name="logLabel"/> 要设置的颜色。格式详见 Unity 富文本。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.LogUtility.Warning(System.String,System.String)">
+            <summary>
+            以 <paramref name="logLabel"/> 为主语，提交警告
+            </summary>
+            <param name="logLabel">主语</param>
+            <param name="message">警告内容</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.NumberUtility">
+            <summary>
+            数字类型的帮助类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.NumberUtility.Ceiling(System.Single)">
+            <summary>
+            对数字向上取整
+            </summary>
+            <param name="value">要取整的数</param>
+            <returns>向上取整后的数字</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.NumberUtility.Clamp(System.Single,System.Single,System.Single)">
+            <summary>
+            限定数字到指定范围
+            </summary>
+            <param name="value">要限定的数</param>
+            <param name="min">数的最小值</param>
+            <param name="max">数的最大值</param>
+            <returns>限定后的数字</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.NumberUtility.Clamp(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            限定数字到指定范围
+            </summary>
+            <param name="value">要限定的数</param>
+            <param name="min">数的最小值</param>
+            <param name="max">数的最大值</param>
+            <returns>限定后的数字</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.NumberUtility.Clamp``1(``0,``0,``0)">
+            <summary>
+            限定数字到指定范围
+            </summary>
+            <typeparam name="T">数字类型</typeparam>
+            <param name="value">要限定的数</param>
+            <param name="min">数的最小值</param>
+            <param name="max">数的最大值</param>
+            <returns>限定后的数字</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.NumberUtility.Floor(System.Single)">
+            <summary>
+            对数字向下取整
+            </summary>
+            <param name="value">要取整的数</param>
+            <returns>向下取整后的数字</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.NumberUtility.IsInfinity(System.Single)">
+            <summary>
+            判断数字是否为无穷
+            </summary>
+            <param name="value">要判断的数</param>
+            <returns>数字是否为无穷</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.NumberUtility.IsInRange``1(``0,``0,``0)">
+            <summary>
+            判断数字是否在指定范围内
+            </summary>
+            <typeparam name="T">数字类型</typeparam>
+            <param name="value">要判断的数</param>
+            <param name="min">范围的最小值</param>
+            <param name="max">范围的最大值</param>
+            <returns>数字是否在指定范围内</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.NumberUtility.Prase(System.String,System.Single)">
+            <summary>
+            将字符串转化为浮点数
+            </summary>
+            <param name="str">要转换的字符串</param>
+            <param name="defaultValue">转换失败时返回的默认值</param>
+            <returns>转换后的数字</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.NumberUtility.ReplaceInfinityWith(System.Single,System.Single)">
+            <summary>
+            将无穷替换为指定值
+            </summary>
+            <param name="value">可能被替换的数</param>
+            <param name="specificValue">替换无穷的数</param>
+            <returns>如果 <paramref name="value"/> 为无穷，返回 <paramref name="specificValue"/>；反之则返回 <paramref name="value"/>。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.GlobalTargetSelector">
+            <summary>
+            获取 <see cref="T:RimWorld.Planet.GlobalTargetInfo"/> 时判断当前对象是否可选中的委托
+            </summary>
+            <param name="target">当前的目标位置</param>
+            <returns>当前对象是否可选中。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.GlobalTargetValidator">
+            <summary>
+            获取 <see cref="T:Verse.LocalTargetInfo"/> 时验证目标的委托
+            </summary>
+            <param name="target">当前的目标位置</param>
+            <returns>当前目标是否为可用目标。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.LocalTargettingUIDrawer">
+            <summary>
+            获取 <see cref="T:Verse.LocalTargetInfo"/> 时绘制 UI 的委托
+            </summary>
+            <param name="target">当前的目标位置</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.LocalTargetHeighlighter">
+            <summary>
+            获取 <see cref="T:Verse.LocalTargetInfo"/> 时绘制高亮的委托
+            </summary>
+            <param name="target">当前的目标位置</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.LocalTargetMouseAttachedLabelGenerator">
+            <summary>
+            获取 <see cref="T:Verse.LocalTargetInfo"/> 时生成附加标签的委托
+            </summary>
+            <param name="target">当前的目标位置</param>
+            <returns>光标旁显示的标签</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.LocalTargetValidator">
+            <summary>
+            获取 <see cref="T:Verse.LocalTargetInfo"/> 时验证目标的委托
+            </summary>
+            <param name="target">当前的目标位置</param>
+            <param name="showMessage">是否提示不可用的原因</param>
+            <returns>当前目标是否为可用目标。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.TargetUtility">
+            <summary>
+            获取地图或世界地图的位置的工具类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TargetUtility.GetGlobalTarget(Nebulae.RimWorld.Utilities.GlobalTargetSelector,Nebulae.RimWorld.Utilities.GlobalTargetValidator,System.Action,System.Func{RimWorld.Planet.GlobalTargetInfo,System.String},UnityEngine.Texture2D,System.Boolean,System.Boolean)">
+            <summary>
+            选取世界地图内的位置
+            </summary>
+            <param name="targetSelector">判断对象是否可选的委托</param>
+            <param name="targetValidator">验证对象是否可用的委托</param>
+            <param name="customUIDrawer">绘制选取位置时的 UI 的委托</param>
+            <param name="attachedLabelGenerator">生成附加标签的委托</param>
+            <param name="mouseAttachedIcon">附加图标</param>
+            <param name="canTargetTiles">空地块（即没有任何基地等 <see cref="T:RimWorld.Planet.WorldObject"/>）是否可选中</param>
+            <param name="quitWorldUIAtLast">结束选取后是否关闭世界地图</param>
+            <returns>世界地图的指定位置。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TargetUtility.SelectGlobalTarget(System.Action{RimWorld.Planet.GlobalTargetInfo},Nebulae.RimWorld.Utilities.GlobalTargetSelector,Nebulae.RimWorld.Utilities.GlobalTargetValidator,System.Action,System.Func{RimWorld.Planet.GlobalTargetInfo,System.String},UnityEngine.Texture2D,System.Boolean,System.Boolean)">
+            <summary>
+            选取世界地图内的位置
+            </summary>
+            <param name="onSelected">结束选取后的执行的委托</param>
+            <param name="targetSelector">判断对象是否可选的委托</param>
+            <param name="targetValidator">验证对象是否可用的委托</param>
+            <param name="customUIDrawer">绘制选取位置时的 UI 的委托</param>
+            <param name="attachedLabelGenerator">生成附加标签的委托</param>
+            <param name="mouseAttachedIcon">附加图标</param>
+            <param name="canTargetTiles">空地块（即没有任何基地等 <see cref="T:RimWorld.Planet.WorldObject"/>）是否可选中</param>
+            <param name="quitWorldUIAtLast">结束选取后是否关闭世界地图</param>
+            <returns>世界地图的指定位置。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TargetUtility.GetLocalTarget(RimWorld.TargetingParameters,Nebulae.RimWorld.Utilities.LocalTargetValidator,Nebulae.RimWorld.Utilities.LocalTargetMouseAttachedLabelGenerator,Nebulae.RimWorld.Utilities.LocalTargettingUIDrawer,Nebulae.RimWorld.Utilities.LocalTargetHeighlighter,Verse.Pawn,UnityEngine.Texture2D)">
+            <summary>
+            选取地图内的位置
+            </summary>
+            <param name="parameters">允许选择的对象类型</param>
+            <param name="targetValidator">验证对象是否可用的委托</param>
+            <param name="attachedLabelGenerator">生成附加标签的委托</param>
+            <param name="customUIDrawer">绘制选取位置时的 UI 的委托</param>
+            <param name="heighlighter">绘制选取位置时的高亮的委托</param>
+            <param name="caster">要求选取位置的对象</param>
+            <param name="mouseAttachedIcon">附加图标</param>
+            <returns>地图内的指定位置。</returns>
+            <exception cref="T:System.ArgumentNullException">当 <paramref name="parameters"/> 为 <see langword="null"/> 时发生。</exception>
+            <remarks>右键取消时返回 <see cref="P:Verse.LocalTargetInfo.Invalid"/>。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TargetUtility.SelectLocalTarget(RimWorld.TargetingParameters,System.Action{Verse.LocalTargetInfo},Nebulae.RimWorld.Utilities.LocalTargetValidator,Nebulae.RimWorld.Utilities.LocalTargetMouseAttachedLabelGenerator,Nebulae.RimWorld.Utilities.LocalTargettingUIDrawer,Nebulae.RimWorld.Utilities.LocalTargetHeighlighter,Verse.Pawn,UnityEngine.Texture2D)">
+            <summary>
+            选取地图内的位置
+            </summary>
+            <param name="parameters">允许选择的对象类型</param>
+            <param name="onSelected">结束选取后的执行的委托</param>
+            <param name="targetValidator">验证对象是否可用的委托</param>
+            <param name="attachedLabelGenerator">生成附加标签的委托</param>
+            <param name="customUIDrawer">绘制选取位置时的 UI 的委托</param>
+            <param name="heighlighter">绘制选取位置时的高亮的委托</param>
+            <param name="caster">要求选取位置的对象</param>
+            <param name="mouseAttachedIcon">附加图标</param>
+            <exception cref="T:System.ArgumentNullException">当 <paramref name="parameters"/> 或 <paramref name="onSelected"/> 为 <see langword="null"/> 时发生。</exception>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.TextUtility">
+            <summary>
+            文本帮助类
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TextUtility.CalculateLength(System.String,Verse.GameFont)">
+            <summary>
+            计算文本排成一行的长度
+            </summary>
+            <param name="text">文本内容</param>
+            <param name="fontSize">字体尺寸</param>
+            <returns>文本排成一行的长度</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TextUtility.CalculateHeight(System.String,System.Single,Verse.GameFont)">
+            <summary>
+            计算文本在一定长度下排布后的高度
+            </summary>
+            <param name="text">文本内容</param>
+            <param name="availableLength">文本允许的最大长度</param>
+            <param name="fontSize">字体尺寸</param>
+            <returns>文本排列后的高度</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TextUtility.CalculateLineCount(System.String,System.Single,Verse.GameFont)">
+            <summary>
+            计算文本在一定长度下排布后的行数
+            </summary>
+            <param name="text">文本内容</param>
+            <param name="availableLength">文本允许的最大长度</param>
+            <param name="fontSize">字体尺寸</param>
+            <returns>文本的行数</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TextUtility.Colorize(System.String,System.String)">
+            <summary>
+            设置文本颜色
+            </summary>
+            <param name="text">要设置的文本</param>
+            <param name="color">要设置的颜色。格式详见 Unity 富文本。</param>
+            <returns>设置好颜色的文本</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TextUtility.GetHeight(Verse.GameFont)">
+            <summary>
+            获取字体的高度
+            </summary>
+            <param name="fontSize">要获取高度的字体</param>
+            <returns>字体的高度</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TextUtility.TranslateAndResolve(System.String)">
+            <summary>
+            翻译键并修复富文本
+            </summary>
+            <returns>翻译后的文字</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.ITickAvailable">
+            <summary>
+            定义一个可借助 <see cref="T:Nebulae.RimWorld.Utilities.TickUtility"/> 每隔 <see cref="P:Nebulae.RimWorld.Utilities.TickUtility.IntervalTick"/> 刻执行一次指定方法的对象
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.ITickAvailable.ProcessTick">
+            <summary>
+            每隔 <see cref="P:Nebulae.RimWorld.Utilities.TickUtility.IntervalTick"/> 刻执行一次的方法
+            </summary>
+            <returns>是否将该对象移出 Tick 队列。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.ITickAvailable.OnTickStart">
+            <summary>
+            当该对象被添加到 Tick 队列时执行的方法
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.ITickAvailable.OnTickStopped">
+            <summary>
+            当该对象被移出 Tick 队列时执行的方法
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.Utilities.TickUtility">
+            <summary>
+            游戏刻帮助类
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.Utilities.TickUtility.IntervalTick">
+            <summary>
+            每次 Tick 的间隔
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TickUtility.StartTick(Nebulae.RimWorld.Utilities.ITickAvailable)">
+            <summary>
+            将指定对象添加至 Tick 队列
+            </summary>
+            <param name="obj">要添加到 Tick 队列的对象</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TickUtility.StopTick(Nebulae.RimWorld.Utilities.ITickAvailable)">
+            <summary>
+            将指定对象移出 Tick 队列
+            </summary>
+            <param name="obj">要从 Tick 队列移出的对象</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.Utilities.TickUtility.Time(System.Int32@)">
+            <summary>
+            计算剩余的刻数，并判断是否小于零
+            </summary>
+            <param name="ticksLeft">剩余的刻数</param>
+            <returns>如果剩余的刻数小于零，返回 <see langword="true"/>；否则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.WeakEvent`2">
+            <summary>
+            定义一个弱事件。
+            此类型的所有方法是线程安全的。
+            </summary>
+            <typeparam name="TSender">事件源类型。</typeparam>
+            <typeparam name="TArgs">事件参数类型。如果不知道事件参数的类型，可以查看委托定义中事件参数的定义。</typeparam>
+        </member>
+        <member name="F:Nebulae.RimWorld.WeakEvent`2._locker">
+            <summary>
+            提供线程安全的锁。
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.WeakEvent`2._relatedInstances">
+            <summary>
+            保留所有已订阅了弱事件的对象的弱引用实例。
+            <para>
+            例如，某对象用了 a.Changed += this.a_Changed; 来注册事件，那么这里将保存 this 的实例。
+            </para>
+            <para>
+            这是因为，对于以上订阅，a_Changed 是一个方法，这里编译器会利用隐式转换将方法转换为事件对应的 EventHandler 的新实例。
+            由于每次转换都会生成不同的实例，所以如果保留此实例后依然弱引用，将会被 GC 回收。
+            因此我们需要保留原始的对象实例，来保证事件注册的生命周期与原始对象的生命周期相同。
+            </para>
+            </summary>
+        </member>
+        <member name="F:Nebulae.RimWorld.WeakEvent`2._handlers">
+            <summary>
+            包含所有事件订阅的原始对象到当前已订阅的事件处理函数的弱引用关系。
+            </summary>
+            <remarks>
+            注意，这里使用的是 <see cref="T:System.Runtime.CompilerServices.ConditionalWeakTable`2"/> 类型。
+            它可以存储一组键值对，但键和值均不是强引用的。但注意，它不是字典，不可枚举不可遍历！
+            如果键没有被回收，那么值一定不会被回收；如果键被回收，那么值在没有被引用的情况也会被回收。
+            另外，如果你不能传入 Key 的实例，你绝无可能找到 Value！
+            另请参见：https://blog.walterlv.com/post/conditional-weak-table.html
+            </remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvent`2.Add(System.MulticastDelegate,System.Action{`0,`1})">
+            <summary>
+            订阅弱事件处理函数。
+            </summary>
+            <param name="originalHandler">原始处理函数，请始终传入 <c>value</c>。</param>
+            <param name="castedHandler">可被隐式转换为 Action 的方法组，请始终传入 <c>value.Invoke</c>。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvent`2.Remove(System.MulticastDelegate)">
+            <summary>
+            注销弱事件处理函数。
+            </summary>
+            <param name="originalHandler">原始处理函数，请始终传入 <c>value</c>。</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEvent`2.Invoke(`0,`1)">
+            <summary>
+            引发弱事件，并传入事件引发源和事件参数。
+            </summary>
+            <param name="sender">事件引发源。</param>
+            <param name="e">事件参数。</param>
+            <returns>
+            如果在引发事件后发现已经没有任何对象订阅了此事件，则返回 false，这表明可以着手回收事件中继了。
+            相反，如果返回了 true，说明还有存活的对象正在订阅此事件。
+            </returns>
+        </member>
+        <member name="T:Nebulae.RimWorld.WeakEvent`2.WeakEventHandler">
+            <summary>
+            用于关联每一个订阅弱事件的事件处理函数。
+            <para>
+            对于一次形如 Target.Changed += Target_Changed 的事件注册，编译器会隐式将方法组 Target_Changed 转换成新的事件处理函数实例；我们需要代替的，就是这个新的事件处理函数实例。
+            </para>
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.WeakEvent`2.WeakEventHandler.Target">
+            <summary>
+            获取此弱事件处理器关联的目标对象。
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.WeakEvent`2.WeakEventHandler.MethodHandlers">
+            <summary>
+            获取此弱事件处理器关联的目标方法或方法组，以及所有基于此方法组转换而得的可以直接调用的委托。
+            在实际上引发事件的时候，应该使用此转换后的实例，以避免使用原始事件处理函数导致的反射、IL 生成等耗性能的执行。
+            </summary>
+        </member>
+        <member name="T:Nebulae.RimWorld.WeakEvent`1">
+            <summary>
+            定义一个弱事件。
+            此类型的所有方法是线程安全的。
+            </summary>
+            <typeparam name="TArgs">事件参数类型。如果不知道事件参数的类型，可以查看委托定义中事件参数的定义。</typeparam>
+        </member>
+        <member name="T:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1">
+            <summary>
+            通过订阅者直接引发操作的弱事件管理器
+            </summary>
+            <typeparam name="T">管理的对象类型</typeparam>
+            <remarks>实现此类后，根据自定义的统一方法实现相应的调用方法。</remarks>
+        </member>
+        <member name="F:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1._subscribers">
+            <summary>
+            事件的订阅者
+            </summary>
+        </member>
+        <member name="P:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1.Count">
+            <summary>
+            管理对象的存活个数
+            </summary>
+            <remarks>每次访问都会遍历一次存活对象，不建议频繁访问。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1.#ctor">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1"/> 派生类实现基本初始化
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1.#ctor(System.Int32)">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1"/> 派生类实现基本初始化
+            </summary>
+            <param name="capcity">期望管理的对象数量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1.#ctor(System.Collections.Generic.IEnumerable{`0})">
+            <summary>
+            为 <see cref="T:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1"/> 派生类实现基本初始化
+            </summary>
+            <param name="subscribers">需要管理的对象</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1.GetSubcribers">
+            <summary>
+            获取存活的可管理对象
+            </summary>
+            <returns>存活的可管理对象。</returns>
+            <remarks>返回的序列为订阅序列的倒序。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1.Manage(`0)">
+            <summary>
+            管理指定对象
+            </summary>
+            <param name="subscriber">要添加的对象</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1.Clear">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1.Purge">
+            <inheritdoc/>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakEventManagers.WeakEventManager`1.Remove(`0)">
+            <summary>
+            取消管理指定对象
+            </summary>
+            <param name="subscriber">取消管理的对象</param>
+        </member>
+        <member name="T:Nebulae.RimWorld.WeakList`1">
+            <summary>
+            弱引用集合
+            </summary>
+            <typeparam name="T">存储的对象类型</typeparam>
+            <remarks>无法存放为 <see langword="null"/> 的对象。</remarks>
+        </member>
+        <member name="P:Nebulae.RimWorld.WeakList`1.Count">
+            <summary>
+            集合中实际的对象个数
+            </summary>
+            <remarks>每次访问都会遍历一次集合，不建议频繁访问。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.WeakList`1"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.#ctor(System.Int32)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.WeakList`1"/> 的新实例
+            </summary>
+            <param name="capcity">集合的初始容量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.#ctor(System.Collections.Generic.IEnumerable{`0})">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.WeakList`1"/> 的新实例
+            </summary>
+            <param name="items">集合的初始元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.Add(`0)">
+            <summary>
+            将指定对象添加到集合
+            </summary>
+            <param name="item">要添加的对象</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.Clear">
+            <summary>
+            移除集合中的所有对象
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.Contains(`0)">
+            <summary>
+            判断集合内是否含有指定对象
+            </summary>
+            <param name="item">要判断的集合是否拥有的对象</param>
+            <returns>若集合中存在对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.ForEach(System.Action{`0})">
+            <summary>
+            对集合中的每个对象执行指定操作
+            </summary>
+            <param name="action">要执行的操作</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>用于循环访问集合的枚举器</returns>
+            <remarks>此方法设计用于方便对集合内容进行访问，使用时注意不要破坏当前引用关系，</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.Purge">
+            <summary>
+            清理集合内已经被回收的对象
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.Remove(`0)">
+            <summary>
+            移除集合内的指定对象
+            </summary>
+            <param name="item">要移除的对象</param>
+            <returns>若从集合中移除了对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakList`1.System#Collections#IEnumerable#GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>用于循环访问集合的枚举器</returns>
+            <remarks>此方法设计用于方便对集合内容进行访问，使用时注意不要破坏当前引用关系，</remarks>
+        </member>
+        <member name="T:Nebulae.RimWorld.WeakSet`1">
+            <summary>
+            弱引用集合，其中的对象不会重复
+            </summary>
+            <typeparam name="T">存储的对象类型</typeparam>
+            <remarks>无法存放为 <see langword="null"/> 的对象。</remarks>
+        </member>
+        <member name="P:Nebulae.RimWorld.WeakSet`1.Count">
+            <summary>
+            集合中实际的对象个数
+            </summary>
+            <remarks>每次访问都会遍历一次集合，不建议频繁访问。</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.#ctor">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.WeakSet`1"/> 的新实例
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.#ctor(System.Int32)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.WeakSet`1"/> 的新实例
+            </summary>
+            <param name="capcity">集合的初始容量</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.#ctor(System.Collections.Generic.IEnumerable{`0})">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.WeakList`1"/> 的新实例
+            </summary>
+            <param name="items">集合的初始元素</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.Add(`0)">
+            <summary>
+            将指定对象添加到集合
+            </summary>
+            <param name="item">要添加的对象</param>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.Clear">
+            <summary>
+            移除集合中的所有对象
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.Contains(`0)">
+            <summary>
+            判断集合内是否含有指定对象
+            </summary>
+            <param name="item">要判断的集合是否拥有的对象</param>
+            <returns>若集合中存在对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>用于循环访问集合的枚举器</returns>
+            <remarks>此方法设计用于方便对集合内容进行访问，使用时注意不要破坏当前引用关系，</remarks>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.Purge">
+            <summary>
+            清理集合内已经被回收的对象
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.Remove(`0)">
+            <summary>
+            移除集合内的指定对象
+            </summary>
+            <param name="item">要移除的对象</param>
+            <returns>若从集合中移除了对象，返回 <see langword="true"/>；反之则返回 <see langword="false"/>。</returns>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.System#Collections#IEnumerable#GetEnumerator">
+            <summary>
+            获取循环访问集合的枚举器
+            </summary>
+            <returns>用于循环访问集合的枚举器</returns>
+            <remarks>此方法设计用于方便对集合内容进行访问，使用时注意不要破坏当前引用关系，</remarks>
+        </member>
+        <member name="T:Nebulae.RimWorld.WeakSet`1.Entry">
+            <summary>
+            集合的条目
+            </summary>
+        </member>
+        <member name="M:Nebulae.RimWorld.WeakSet`1.Entry.#ctor(`0)">
+            <summary>
+            初始化 <see cref="T:Nebulae.RimWorld.WeakSet`1.Entry"/> 的新实例
+            </summary>
+            <param name="target"></param>
+        </member>
+    </members>
+</doc>
